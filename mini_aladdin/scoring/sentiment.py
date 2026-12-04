@@ -1,1 +1,71 @@
-IiIi6IiG5oOF6Z2i5omT5YiGKOadg+mHjTE1JSk65aqS5L2T5oOF5oSfICsg6IiG6K6654Ot5bqm5Y+Y5YyWKOmcgOaxguaWh+ahoyA3LjMp44CCCgrlqpLkvZPmg4XmhJ86TExNIOWQjuerr+S4ieWIhuexuyzlvpfliIYgPSjmraPpnaLmlbAt6LSf6Z2i5pWwKS/mgLvmlbAg5pig5bCE5YiwIDAtMTAwOwrng63luqY66L+RN+aXpeaXpeWdh+aPkOWPiumHjyB2cyDov5EzMOaXpeaXpeWdhyzlvILluLjmlL7ph48oPjPlgI0p5LiU6LSf6Z2i5Li75a+85YiZ5omj5YiGOwrnoJTmiqXmgIHluqYv6YeN5aSn6LSf6Z2i5LqL5Lu25a2Q6aG55b6F5pWw5o2u5rqQ5o6l5YWlLOadg+mHjeW9kuS4gOWIsOWJjeS4pOmhueOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBkYXRldGltZSBhcyBkdAoKZnJvbSAudXRpbHMgaW1wb3J0IGNsYW1wCgpTVUJfVyA9IHsibWVkaWEiOiAwLjcsICJoZWF0IjogMC4zfQoKCmRlZiBzY29yZV9zZW50aW1lbnQobmV3czogbGlzdFtkaWN0XSwgdG9kYXk6IGR0LmRhdGUsCiAgICAgICAgICAgICAgICAgICAgbG9va2JhY2tfZGF5czogaW50ID0gMTQsIGhlYXRfc2hvcnQ6IGludCA9IDcsIGhlYXRfbG9uZzogaW50ID0gMzApIC0+IGRpY3Q6CiAgICAiIiJuZXdzOiBbeyJwdWJfZGF0ZSI6ICJZWVlZLU1NLUREIC4uLiIsICJsYWJlbCI6ICJwb3NpdGl2ZXxuZXV0cmFsfG5lZ2F0aXZlIn0sIC4uLl0KCiAgICBsYWJlbCDnlLEgTExNIOWQjuerr+agh+azqChtb2NrIOWQjuerr+WFqOmDqCBuZXV0cmFsLOaKpeWRiuagh+azqCnjgIIKICAgICIiIgogICAgaWYgbm90IG5ld3M6CiAgICAgICAgcmV0dXJuIHsic2NvcmUiOiA1MC4wLCAiYXZhaWxhYmxlIjogRmFsc2UsCiAgICAgICAgICAgICAgICAiZGV0YWlsIjogeyJub3RlIjogIuaXoOS4quiCoeaWsOmXu+aVsOaNriznu7TluqbkuI3orqHlhaXnu7zlkIjliIYifX0KCiAgICBkZWYgZGF5c19hZ28oaXRlbTogZGljdCkgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHRyeToKICAgICAgICAgICAgZCA9IGR0LmRhdGUuZnJvbWlzb2Zvcm1hdChzdHIoaXRlbVsicHViX2RhdGUiXSlbOjEwXSkKICAgICAgICAgICAgcmV0dXJuICh0b2RheSAtIGQpLmRheXMKICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgcmV0dXJuIE5vbmUKCiAgICBkYXRlZCA9IFsoZGF5c19hZ28obiksIG4pIGZvciBuIGluIG5ld3NdCiAgICBkYXRlZCA9IFsoYSwgbikgZm9yIGEsIG4gaW4gZGF0ZWQgaWYgYSBpcyBub3QgTm9uZSBhbmQgYSA+PSAwXQoKICAgICMg5aqS5L2T5oOF5oSfOmxvb2tiYWNrIOeql+WPo+WGheS4ieWIhuexu+iuoeaVsDvnqpflj6PlhoXml6DmlrDpl7vml7YgbWVkaWEg57y65aSxLAogICAgIyDlj6rmjInng63luqbmiZPliIblubbph43lvZLkuIAo5pen5Luj56CB57uZIDUwIOWNoOS9jSzkuI7ng63luqbliqDmnYPlkI7miorml6DoiIbmg4Xmi4nliLAgNDQg5YiGLAogICAgIyDov53lj40i57y65aSx4omg5Lit5oCnIikKICAgIHdpbmRvdyA9IFtuIGZvciBhLCBuIGluIGRhdGVkIGlmIGEgPD0gbG9va2JhY2tfZGF5c10KICAgIHBvcyA9IHN1bSgxIGZvciBuIGluIHdpbmRvdyBpZiBuLmdldCgibGFiZWwiKSA9PSAicG9zaXRpdmUiKQogICAgbmVnID0gc3VtKDEgZm9yIG4gaW4gd2luZG93IGlmIG4uZ2V0KCJsYWJlbCIpID09ICJuZWdhdGl2ZSIpCiAgICB0b3RhbCA9IGxlbih3aW5kb3cpCiAgICBtZWRpYSA9IGNsYW1wKDUwLjAgKyAocG9zIC0gbmVnKSAvIHRvdGFsICogNTAuMCkgaWYgdG90YWwgPiAwIGVsc2UgTm9uZQoKICAgICMg54Ot5bqmOuefreeql+aXpeWdhyB2cyDplb/nqpfml6XlnYcKICAgIHNob3J0X24gPSBzdW0oMSBmb3IgYSwgXyBpbiBkYXRlZCBpZiBhIDw9IGhlYXRfc2hvcnQpCiAgICBsb25nX24gPSBzdW0oMSBmb3IgYSwgXyBpbiBkYXRlZCBpZiBhIDw9IGhlYXRfbG9uZykKICAgIHNob3J0X2F2ZyA9IHNob3J0X24gLyBoZWF0X3Nob3J0CiAgICBsb25nX2F2ZyA9IGxvbmdfbiAvIGhlYXRfbG9uZwogICAgcmF0aW8gPSBzaG9ydF9hdmcgLyBsb25nX2F2ZyBpZiBsb25nX2F2ZyA+IDAgZWxzZSAxLjAKICAgIG5lZ2F0aXZlX2RvbWluYW50ID0gdG90YWwgPiAwIGFuZCBuZWcgPiBwb3MKICAgIGlmIHJhdGlvID4gMyBhbmQgbmVnYXRpdmVfZG9taW5hbnQ6CiAgICAgICAgaGVhdCA9IDIwLjAgICAgICMg5byC5bi45pS+6YeP5LiU6LSf6Z2i5Li75a+8OumjjumZqeS/oeWPtwogICAgZWxpZiByYXRpbyA+IDM6CiAgICAgICAgaGVhdCA9IDcwLjAgICAgICMg5pS+6YeP5L2G6Z2e6LSf6Z2iOuWFs+azqOW6puaPkOWNhwogICAgZWxzZToKICAgICAgICBoZWF0ID0gY2xhbXAoNTAuMCArIChyYXRpbyAtIDEuMCkgKiAyMC4wLCAyMCwgODApCgogICAgaWYgbWVkaWEgaXMgTm9uZToKICAgICAgICBzY29yZSA9IGhlYXQKICAgIGVsc2U6CiAgICAgICAgc2NvcmUgPSBtZWRpYSAqIFNVQl9XWyJtZWRpYSJdICsgaGVhdCAqIFNVQl9XWyJoZWF0Il0KICAgIHJldHVybiB7InNjb3JlIjogcm91bmQoc2NvcmUsIDIpLCAiYXZhaWxhYmxlIjogVHJ1ZSwKICAgICAgICAgICAgImRldGFpbCI6IHsibWVkaWFfc2NvcmUiOiByb3VuZChtZWRpYSwgMikgaWYgbWVkaWEgaXMgbm90IE5vbmUgZWxzZSBOb25lLAogICAgICAgICAgICAgICAgICAgICAgICJoZWF0X3Njb3JlIjogcm91bmQoaGVhdCwgMiksCiAgICAgICAgICAgICAgICAgICAgICAgInBvcyI6IHBvcywgIm5lZyI6IG5lZywgInRvdGFsXzE0ZCI6IHRvdGFsLAogICAgICAgICAgICAgICAgICAgICAgICJoZWF0X3JhdGlvIjogcm91bmQocmF0aW8sIDIpLAogICAgICAgICAgICAgICAgICAgICAgICJub3RlIjogKCIxNOaXpeeql+WPo+WGheaXoOaWsOmXuyzlqpLkvZPmg4XmhJ/nvLrlpLEs5Y+q5oyJ54Ot5bqm5omT5YiGIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIG1lZGlhIGlzIE5vbmUgZWxzZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICLnoJTmiqXmgIHluqYv6YeN5aSn6LSf6Z2i5LqL5Lu25a2Q6aG55b6F5o6l5YWlLOadg+mHjeW9kuS4gOWIsOaDheaEnyvng63luqYiKX19Cg==
+"""舆情面打分(权重15%):媒体情感 + 舆论热度变化(需求文档 7.3)。
+
+媒体情感:LLM 后端三分类,得分 =(正面数-负面数)/总数 映射到 0-100;
+热度:近7日日均提及量 vs 近30日日均,异常放量(>3倍)且负面主导则扣分;
+研报态度/重大负面事件子项待数据源接入,权重归一到前两项。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+
+from .utils import clamp
+
+SUB_W = {"media": 0.7, "heat": 0.3}
+
+
+def score_sentiment(news: list[dict], today: dt.date,
+                    lookback_days: int = 14, heat_short: int = 7, heat_long: int = 30) -> dict:
+    """news: [{"pub_date": "YYYY-MM-DD ...", "label": "positive|neutral|negative"}, ...]
+
+    label 由 LLM 后端标注(mock 后端全部 neutral,报告标注)。
+    """
+    if not news:
+        return {"score": 50.0, "available": False,
+                "detail": {"note": "无个股新闻数据,维度不计入综合分"}}
+
+    def days_ago(item: dict) -> float | None:
+        try:
+            d = dt.date.fromisoformat(str(item["pub_date"])[:10])
+            return (today - d).days
+        except ValueError:
+            return None
+
+    dated = [(days_ago(n), n) for n in news]
+    dated = [(a, n) for a, n in dated if a is not None and a >= 0]
+
+    # 媒体情感:lookback 窗口内三分类计数;窗口内无新闻时 media 缺失,
+    # 只按热度打分并重归一(旧代码给 50 占位,与热度加权后把无舆情拉到 44 分,
+    # 违反"缺失≠中性")
+    window = [n for a, n in dated if a <= lookback_days]
+    pos = sum(1 for n in window if n.get("label") == "positive")
+    neg = sum(1 for n in window if n.get("label") == "negative")
+    total = len(window)
+    media = clamp(50.0 + (pos - neg) / total * 50.0) if total > 0 else None
+
+    # 热度:短窗日均 vs 长窗日均
+    short_n = sum(1 for a, _ in dated if a <= heat_short)
+    long_n = sum(1 for a, _ in dated if a <= heat_long)
+    short_avg = short_n / heat_short
+    long_avg = long_n / heat_long
+    ratio = short_avg / long_avg if long_avg > 0 else 1.0
+    negative_dominant = total > 0 and neg > pos
+    if ratio > 3 and negative_dominant:
+        heat = 20.0     # 异常放量且负面主导:风险信号
+    elif ratio > 3:
+        heat = 70.0     # 放量但非负面:关注度提升
+    else:
+        heat = clamp(50.0 + (ratio - 1.0) * 20.0, 20, 80)
+
+    if media is None:
+        score = heat
+    else:
+        score = media * SUB_W["media"] + heat * SUB_W["heat"]
+    return {"score": round(score, 2), "available": True,
+            "detail": {"media_score": round(media, 2) if media is not None else None,
+                       "heat_score": round(heat, 2),
+                       "pos": pos, "neg": neg, "total_14d": total,
+                       "heat_ratio": round(ratio, 2),
+                       "note": ("14日窗口内无新闻,媒体情感缺失,只按热度打分"
+                                if media is None else
+                                "研报态度/重大负面事件子项待接入,权重归一到情感+热度")}}

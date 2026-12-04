@@ -1,1 +1,73 @@
-IiIiTExNIOivhOWIhuWQjuerr+aKveixoeWfuuexuyArIOe7n+S4gCBKU09OIHNjaGVtYSjpnIDmsYLmlofmoaPnrKwgNiDoioIp44CCCgrkuJrliqHku6PnoIHlj6rkvp3otZYgQmFzZVNjb3JlcizliIfmjaLmqKHlnovlj6rmlLkgY29uZmlnLOS4jeaUueS7o+eggSjnrZbnlaXmqKHlvI8p44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGhhc2hsaWIKZnJvbSBhYmMgaW1wb3J0IEFCQywgYWJzdHJhY3RtZXRob2QKZnJvbSBkYXRhY2xhc3NlcyBpbXBvcnQgYXNkaWN0LCBkYXRhY2xhc3MKClRBU0tTID0gKCJzZW50aW1lbnQiLCAicG9saWN5X3JlbGV2YW5jZSIsICJyZXBvcnRfcmlzayIpCkxBQkVMUyA9ICgicG9zaXRpdmUiLCAibmV1dHJhbCIsICJuZWdhdGl2ZSIsICJuL2EiKQoKCmRlZiB2YWxpZGF0ZV9sbG1fb3V0cHV0KGRhdGE6IGRpY3QpIC0+IGRpY3Q6CiAgICAiIiJMTE0g6L+U5Zue5YC855qE57uf5LiA6KeE5pW0OuWdj+i+k+WHuiByYWlzZSDotbDph43or5Us57ud5LiN6Z2Z6buY5Zu65YyW44CCCgogICAgLSBsYWJlbCDkuI3lnKjnmb3lkI3ljZUo5aaC5qih5Z6L5Zue5LqGIuWIqeWlvSIvIlBvc2l0aXZlIiktPiBWYWx1ZUVycm9yLOi1sOmHjeivlToKICAgICAgc2VudGltZW50IOiuoeaVsOWPquiupOeyvuehruWMuemFjSznmb3lkI3ljZXlpJbnmoQgbGFiZWwg5Lya6KKr5b2TIuaXoumdnuato+S5n+mdnui0nyIKICAgICAg6Z2Z6buY5oyJ5Lit5oCn6K6hKOWuoeiuoeWPkeeOsCk7CiAgICAtIHNjb3JlL2NvbmZpZGVuY2Ug6LaK55WMIC0+IOmSs+WItuWIsCBbMCwxMDBdL1swLDFdOwogICAgLSBOYU4vSW5mKGpzb24g5o6l5Y+X6KO4IE5hTiDlrZfpnaLph48sZmxvYXQoKSDkvJrmiJDlip8pLT4g6KeG5Li66Kej5p6Q5aSx6LSlLAogICAgICDlkKbliJkgTmFOIOS8mui/myBsbG1fc2NvcmVzIOe8k+WtmOW5tuWbuuWMluOAggogICAgIiIiCiAgICBpbXBvcnQgbWF0aAoKICAgIGxhYmVsID0gc3RyKGRhdGEuZ2V0KCJsYWJlbCIsICIiKSkKICAgIGlmIGxhYmVsIG5vdCBpbiBMQUJFTFM6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIkxMTSBsYWJlbCDkuI3lnKjnmb3lkI3ljZU6IHtsYWJlbCFyfSIpCiAgICB0cnk6CiAgICAgICAgc2NvcmUgPSBmbG9hdChkYXRhWyJzY29yZSJdKQogICAgICAgIGNvbmZpZGVuY2UgPSBmbG9hdChkYXRhWyJjb25maWRlbmNlIl0pCiAgICBleGNlcHQgKEtleUVycm9yLCBUeXBlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIkxMTSDov5Tlm57nvLrlsJEgc2NvcmUvY29uZmlkZW5jZSIpIGZyb20gTm9uZQogICAgaWYgbm90IChtYXRoLmlzZmluaXRlKHNjb3JlKSBhbmQgbWF0aC5pc2Zpbml0ZShjb25maWRlbmNlKSk6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiTExNIOi/lOWbnuWQqyBOYU4vSW5mIikKICAgIHJldHVybiB7InNjb3JlIjogbWluKG1heChzY29yZSwgMC4wKSwgMTAwLjApLAogICAgICAgICAgICAibGFiZWwiOiBsYWJlbCwKICAgICAgICAgICAgImNvbmZpZGVuY2UiOiBtaW4obWF4KGNvbmZpZGVuY2UsIDAuMCksIDEuMCksCiAgICAgICAgICAgICJyZWFzb24iOiBzdHIoZGF0YS5nZXQoInJlYXNvbiIsICIiKSlbOjEwMF19CgoKQGRhdGFjbGFzcwpjbGFzcyBMTE1TY29yZToKICAgIHRhc2s6IHN0cgogICAgc2NvcmU6IGZsb2F0ICAgICAgICAgICMgMC0xMDAKICAgIGxhYmVsOiBzdHIgICAgICAgICAgICAjIHBvc2l0aXZlIHwgbmV1dHJhbCB8IG5lZ2F0aXZlIHwgbi9hCiAgICBjb25maWRlbmNlOiBmbG9hdCAgICAgIyAwLjAtMS4wCiAgICByZWFzb246IHN0ciAgICAgICAgICAgIyDkuIDlj6Xor53nkIbnlLEoPD01MOWtlykKICAgIG1vZGVsOiBzdHIgICAgICAgICAgICAjIOWQjuerr+agh+ivhivniYjmnKwKICAgIHByb21wdF92ZXJzaW9uOiBzdHIgICAjIHJ1YnJpYyDniYjmnKzlj7cKICAgIGlucHV0X2hhc2g6IHN0ciAgICAgICAjIOi+k+WFpeaWh+acrCBzaGEyNTYg5YmNMTbkvY0KCiAgICBkZWYgdG9fZGljdChzZWxmKSAtPiBkaWN0OgogICAgICAgIHJldHVybiBhc2RpY3Qoc2VsZikKCgpkZWYgaW5wdXRfaGFzaCh0ZXh0OiBzdHIpIC0+IHN0cjoKICAgIHJldHVybiBoYXNobGliLnNoYTI1Nih0ZXh0LmVuY29kZSgidXRmLTgiKSkuaGV4ZGlnZXN0KClbOjE2XQoKCmNsYXNzIEJhc2VTY29yZXIoQUJDKToKICAgICIiIuaJgOacieWQjuerr+W/hemhu+WunueOsOaJuemHj+aOpeWPoyBzY29yZV9iYXRjaOOAgiIiIgoKICAgIG5hbWU6IHN0ciA9ICJiYXNlIgoKICAgIEBhYnN0cmFjdG1ldGhvZAogICAgZGVmIHNjb3JlX2JhdGNoKHNlbGYsIHRleHRzOiBsaXN0W3N0cl0sIHRhc2s6IHN0cikgLT4gbGlzdFtMTE1TY29yZV06CiAgICAgICAgLi4uCgogICAgZGVmIHNjb3JlX29uZShzZWxmLCB0ZXh0OiBzdHIsIHRhc2s6IHN0cikgLT4gTExNU2NvcmU6CiAgICAgICAgcmV0dXJuIHNlbGYuc2NvcmVfYmF0Y2goW3RleHRdLCB0YXNrKVswXQo=
+"""LLM 评分后端抽象基类 + 统一 JSON schema(需求文档第 6 节)。
+
+业务代码只依赖 BaseScorer,切换模型只改 config,不改代码(策略模式)。
+"""
+
+from __future__ import annotations
+
+import hashlib
+from abc import ABC, abstractmethod
+from dataclasses import asdict, dataclass
+
+TASKS = ("sentiment", "policy_relevance", "report_risk")
+LABELS = ("positive", "neutral", "negative", "n/a")
+
+
+def validate_llm_output(data: dict) -> dict:
+    """LLM 返回值的统一规整:坏输出 raise 走重试,绝不静默固化。
+
+    - label 不在白名单(如模型回了"利好"/"Positive")-> ValueError,走重试:
+      sentiment 计数只认精确匹配,白名单外的 label 会被当"既非正也非负"
+      静默按中性计(审计发现);
+    - score/confidence 越界 -> 钳制到 [0,100]/[0,1];
+    - NaN/Inf(json 接受裸 NaN 字面量,float() 会成功)-> 视为解析失败,
+      否则 NaN 会进 llm_scores 缓存并固化。
+    """
+    import math
+
+    label = str(data.get("label", ""))
+    if label not in LABELS:
+        raise ValueError(f"LLM label 不在白名单: {label!r}")
+    try:
+        score = float(data["score"])
+        confidence = float(data["confidence"])
+    except (KeyError, TypeError, ValueError):
+        raise ValueError("LLM 返回缺少 score/confidence") from None
+    if not (math.isfinite(score) and math.isfinite(confidence)):
+        raise ValueError("LLM 返回含 NaN/Inf")
+    return {"score": min(max(score, 0.0), 100.0),
+            "label": label,
+            "confidence": min(max(confidence, 0.0), 1.0),
+            "reason": str(data.get("reason", ""))[:100]}
+
+
+@dataclass
+class LLMScore:
+    task: str
+    score: float          # 0-100
+    label: str            # positive | neutral | negative | n/a
+    confidence: float     # 0.0-1.0
+    reason: str           # 一句话理由(<=50字)
+    model: str            # 后端标识+版本
+    prompt_version: str   # rubric 版本号
+    input_hash: str       # 输入文本 sha256 前16位
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+def input_hash(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+
+
+class BaseScorer(ABC):
+    """所有后端必须实现批量接口 score_batch。"""
+
+    name: str = "base"
+
+    @abstractmethod
+    def score_batch(self, texts: list[str], task: str) -> list[LLMScore]:
+        ...
+
+    def score_one(self, text: str, task: str) -> LLMScore:
+        return self.score_batch([text], task)[0]

@@ -1,1 +1,23 @@
-IiIiTW9jayDlkI7nq6865pegIEFQSSBrZXkg5pe255qE5Y2g5L2N5a6e546wLOS4gOW+i+i/lOWbnuS4reaApyA1MCDliIbjgIIKCueUqOmAlDoxKSDlvIDlj5Ev5rWL6K+V6Zi25q616LeR6YCa5rWB56iLOzIpIHB5dGVzdCDnmoTnoa7lrprmgKfnlKjkvovjgIIK6IiG5oOFL+aUv+etlue7tOW6pueUqOWug+aXtizmiqXlkYrkvJrmoIfms6giTExNIOWQjuerr+acquWQr+eUqCznu7TluqbkuLrkuK3mgKfljaDkvY0i44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSAuYmFzZSBpbXBvcnQgQmFzZVNjb3JlciwgTExNU2NvcmUsIGlucHV0X2hhc2gKCgpjbGFzcyBNb2NrU2NvcmVyKEJhc2VTY29yZXIpOgogICAgbmFtZSA9ICJtb2NrIgogICAgbW9kZWxfaWQgPSAibW9jay12MCIKICAgIHByb21wdF92ZXJzaW9uID0gInJ1YnJpYy12MCIKCiAgICBkZWYgc2NvcmVfYmF0Y2goc2VsZiwgdGV4dHM6IGxpc3Rbc3RyXSwgdGFzazogc3RyKSAtPiBsaXN0W0xMTVNjb3JlXToKICAgICAgICByZXR1cm4gWwogICAgICAgICAgICBMTE1TY29yZSh0YXNrPXRhc2ssIHNjb3JlPTUwLjAsIGxhYmVsPSJuZXV0cmFsIiwgY29uZmlkZW5jZT0xLjAsCiAgICAgICAgICAgICAgICAgICAgIHJlYXNvbj0ibW9ja+WQjuerr+WNoOS9jTrmnKrlkK/nlKjnnJ/lrp5MTE0iLCBtb2RlbD1zZWxmLm1vZGVsX2lkLAogICAgICAgICAgICAgICAgICAgICBwcm9tcHRfdmVyc2lvbj1zZWxmLnByb21wdF92ZXJzaW9uLCBpbnB1dF9oYXNoPWlucHV0X2hhc2godCkpCiAgICAgICAgICAgIGZvciB0IGluIHRleHRzCiAgICAgICAgXQo=
+"""Mock 后端:无 API key 时的占位实现,一律返回中性 50 分。
+
+用途:1) 开发/测试阶段跑通流程;2) pytest 的确定性用例。
+舆情/政策维度用它时,报告会标注"LLM 后端未启用,维度为中性占位"。
+"""
+
+from __future__ import annotations
+
+from .base import BaseScorer, LLMScore, input_hash
+
+
+class MockScorer(BaseScorer):
+    name = "mock"
+    model_id = "mock-v0"
+    prompt_version = "rubric-v0"
+
+    def score_batch(self, texts: list[str], task: str) -> list[LLMScore]:
+        return [
+            LLMScore(task=task, score=50.0, label="neutral", confidence=1.0,
+                     reason="mock后端占位:未启用真实LLM", model=self.model_id,
+                     prompt_version=self.prompt_version, input_hash=input_hash(t))
+            for t in texts
+        ]

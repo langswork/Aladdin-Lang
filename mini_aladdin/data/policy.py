@@ -1,1 +1,77 @@
-IiIi5pS/562W5paH5pys5oqT5Y+WOuaWsOmXu+iBlOaSreWFqOaWhyjlrpjmlrnmlL/nrZblj6PlvoTnmoTlj6/pnaDku6PnkIYp44CCCgrmlL/lupznvZHnq5ko5Zu95Yqh6ZmiL+W3peS/oemDqC/lj5HmlLnlp5Qp5YWs5ZGK5oqT5Y+W5b6F5ZCO57ut6KGl5YWFOwrmlrDpl7vogZTmkq3mjqXlj6PpgJDml6Xmi4nlj5bovoPmhaIo5q+P5aSp57qmMzDnp5IpLOm7mOiupOWbnua6ryBjb25maWcucG9saWN5Lm5ld3NfZGF5cyDlpKksCuW3suWFpeW6k+aXpeacn+iHquWKqOi3s+i/hzvotoXov4fkuIDlkajnmoTnqbrmoaPnlLEgYmFja2ZpbGxfZGF5cy9iYWNrZmlsbF9wZXJfcnVuIOmAkOatpeihpeWbnuOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBkYXRldGltZSBhcyBkdAppbXBvcnQgbG9nZ2luZwoKaW1wb3J0IGFrc2hhcmUgYXMgYWsKCmZyb20gLi5jb25maWcgaW1wb3J0IGxvYWRfY29uZmlnCmZyb20gLi5kYiBpbXBvcnQgZ2V0X2RiCmZyb20gLl9uZXQgaW1wb3J0IFBPTElDWV9USU1FT1VULCBjYWxsX3dpdGhfdGltZW91dAoKbG9nID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgoKZGVmIG1pc3NpbmdfZGF0ZXMoZXhpc3Rpbmc6IHNldFtzdHJdLCB0b2RheTogZHQuZGF0ZSwKICAgICAgICAgICAgICAgICAgZGF5czogaW50ID0gNywgYmFja2ZpbGxfZGF5czogaW50ID0gOTAsIGJhY2tmaWxsX3Blcl9ydW46IGludCA9IDUpIC0+IGxpc3Rbc3RyXToKICAgICIiIuimgeaLieWPlueahOaXpeacnyA9IOW4uOinhOeql+WPo+e8uuWksSArIOabtOaXqeepuuahoyjmnIDov5HkvJjlhYgs5oyJ5q+P6L2u5LiK6ZmQ5oiq5patKeOAggoKICAgIOe6r+WHveaVsCzkvr/kuo7mtYvor5XjgILluLjop4Tnqpflj6PlpJbnmoTnvLrlpLHml6XmnJ865pyN5Yqh5YGc6LeR6LaF6L+HIG5ld3NfZGF5cyDlpKnml7YsCiAgICDnqbrmoaPmsLjov5zkuI3kvJrooqvluLjop4Tnqpflj6Plho3or7fmsYLliLAs6Z2g5Zue5aGr56qX5Y+j6YCQ5q2l6KGl5ZueLOS4jiA5MCDlpKnor4TliIbnqpflj6Plr7npvZDjgIIKICAgICIiIgogICAgdG9kbyA9IFtdCiAgICBmb3IgaSBpbiByYW5nZSgxLCBkYXlzICsgMSk6CiAgICAgICAgZHMgPSAodG9kYXkgLSBkdC50aW1lZGVsdGEoZGF5cz1pKSkuaXNvZm9ybWF0KCkKICAgICAgICBpZiBkcyBub3QgaW4gZXhpc3Rpbmc6CiAgICAgICAgICAgIHRvZG8uYXBwZW5kKGRzKQogICAgc3RhbGUgPSBbXQogICAgZm9yIGkgaW4gcmFuZ2UoZGF5cyArIDEsIGJhY2tmaWxsX2RheXMgKyAxKToKICAgICAgICBkcyA9ICh0b2RheSAtIGR0LnRpbWVkZWx0YShkYXlzPWkpKS5pc29mb3JtYXQoKQogICAgICAgIGlmIGRzIG5vdCBpbiBleGlzdGluZzoKICAgICAgICAgICAgc3RhbGUuYXBwZW5kKGRzKQogICAgdG9kbyArPSBzdGFsZVs6YmFja2ZpbGxfcGVyX3J1bl0KICAgIHJldHVybiB0b2RvCgoKZGVmIHN5bmNfcG9saWN5X2V2ZW50cyhjZmc6IGRpY3QgfCBOb25lID0gTm9uZSkgLT4gaW50OgogICAgY2ZnID0gY2ZnIG9yIGxvYWRfY29uZmlnKCkKICAgIGRheXMgPSBjZmdbInBvbGljeSJdLmdldCgibmV3c19kYXlzIiwgNykKICAgIGJhY2tmaWxsX2RheXMgPSBjZmdbInBvbGljeSJdLmdldCgiYmFja2ZpbGxfZGF5cyIsIDkwKQogICAgYmFja2ZpbGxfcGVyX3J1biA9IGNmZ1sicG9saWN5Il0uZ2V0KCJiYWNrZmlsbF9wZXJfcnVuIiwgNSkKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBhZGRlZCA9IDAKICAgICAgICBleGlzdGluZyA9IHtyWyJwdWJfZGF0ZSJdIGZvciByIGluIGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCBESVNUSU5DVCBwdWJfZGF0ZSBGUk9NIHBvbGljeV9ldmVudHMgV0hFUkUgc291cmNlPSfmlrDpl7vogZTmkq0nIil9CiAgICAgICAgdG9kbyA9IG1pc3NpbmdfZGF0ZXMoZXhpc3RpbmcsIGR0LmRhdGUudG9kYXkoKSwgZGF5cywgYmFja2ZpbGxfZGF5cywgYmFja2ZpbGxfcGVyX3J1bikKICAgICAgICBmb3IgZHMgaW4gdG9kbzoKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgZGYgPSBjYWxsX3dpdGhfdGltZW91dChhay5uZXdzX2NjdHYsIGRhdGU9ZHMucmVwbGFjZSgiLSIsICIiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZW91dD1QT0xJQ1lfVElNRU9VVCwgd2hhdD1mIuaWsOmXu+iBlOaSrXtkc30iKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMSAtIOWNleaXpeWksei0peS4jemYu+aWrQogICAgICAgICAgICAgICAgbG9nLndhcm5pbmcoIuaWsOmXu+iBlOaSrSAlcyDmi4nlj5blpLHotKU6ICVzIiwgZHMsIGUpCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBmb3IgXywgcm93IGluIGRmLml0ZXJyb3dzKCk6CiAgICAgICAgICAgICAgICBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICAgICAgICAgIklOU0VSVCBJTlRPIHBvbGljeV9ldmVudHModGl0bGUsIHNvdXJjZSwgcHViX2RhdGUsIHVybCwgcmF3X3RleHQpIFZBTFVFUyg/LD8sPyw/LD8pIiwKICAgICAgICAgICAgICAgICAgICAoc3RyKHJvdy5nZXQoInRpdGxlIiwgIiIpKSwgIuaWsOmXu+iBlOaSrSIsIGRzLCAiIiwgc3RyKHJvdy5nZXQoImNvbnRlbnQiLCAiIikpKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGFkZGVkICs9IDEKICAgICAgICAgICAgY29ubi5jb21taXQoKQogICAgICAgICAgICBsb2cuaW5mbygi5paw6Ze76IGU5pKtICVzIOWFpeW6kyAlZCDmnaEiLCBkcywgbGVuKGRmKSkKICAgIHJldHVybiBhZGRlZAoKCmRlZiBsb2FkX3BvbGljeV9ldmVudHMoZGF5czogaW50ID0gOTApIC0+IGxpc3RbZGljdF06CiAgICBjdXRvZmYgPSAoZHQuZGF0ZS50b2RheSgpIC0gZHQudGltZWRlbHRhKGRheXM9ZGF5cykpLmlzb2Zvcm1hdCgpCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgcm93cyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCB0aXRsZSwgc291cmNlLCBwdWJfZGF0ZSwgcmF3X3RleHQgRlJPTSBwb2xpY3lfZXZlbnRzIFdIRVJFIHB1Yl9kYXRlID49ID8iLCAoY3V0b2ZmLCkKICAgICAgICApLmZldGNoYWxsKCkKICAgIHJldHVybiBbZGljdChyKSBmb3IgciBpbiByb3dzXQo=
+"""政策文本抓取:新闻联播全文(官方政策口径的可靠代理)。
+
+政府网站(国务院/工信部/发改委)公告抓取待后续补充;
+新闻联播接口逐日拉取较慢(每天约30秒),默认回溯 config.policy.news_days 天,
+已入库日期自动跳过;超过一周的空档由 backfill_days/backfill_per_run 逐步补回。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import logging
+
+import akshare as ak
+
+from ..config import load_config
+from ..db import get_db
+from ._net import POLICY_TIMEOUT, call_with_timeout
+
+log = logging.getLogger(__name__)
+
+
+def missing_dates(existing: set[str], today: dt.date,
+                  days: int = 7, backfill_days: int = 90, backfill_per_run: int = 5) -> list[str]:
+    """要拉取的日期 = 常规窗口缺失 + 更早空档(最近优先,按每轮上限截断)。
+
+    纯函数,便于测试。常规窗口外的缺失日期:服务停跑超过 news_days 天时,
+    空档永远不会被常规窗口再请求到,靠回填窗口逐步补回,与 90 天评分窗口对齐。
+    """
+    todo = []
+    for i in range(1, days + 1):
+        ds = (today - dt.timedelta(days=i)).isoformat()
+        if ds not in existing:
+            todo.append(ds)
+    stale = []
+    for i in range(days + 1, backfill_days + 1):
+        ds = (today - dt.timedelta(days=i)).isoformat()
+        if ds not in existing:
+            stale.append(ds)
+    todo += stale[:backfill_per_run]
+    return todo
+
+
+def sync_policy_events(cfg: dict | None = None) -> int:
+    cfg = cfg or load_config()
+    days = cfg["policy"].get("news_days", 7)
+    backfill_days = cfg["policy"].get("backfill_days", 90)
+    backfill_per_run = cfg["policy"].get("backfill_per_run", 5)
+    with get_db() as conn:
+        added = 0
+        existing = {r["pub_date"] for r in conn.execute(
+            "SELECT DISTINCT pub_date FROM policy_events WHERE source='新闻联播'")}
+        todo = missing_dates(existing, dt.date.today(), days, backfill_days, backfill_per_run)
+        for ds in todo:
+            try:
+                df = call_with_timeout(ak.news_cctv, date=ds.replace("-", ""),
+                                       timeout=POLICY_TIMEOUT, what=f"新闻联播{ds}")
+            except Exception as e:  # noqa: BLE001 - 单日失败不阻断
+                log.warning("新闻联播 %s 拉取失败: %s", ds, e)
+                continue
+            for _, row in df.iterrows():
+                conn.execute(
+                    "INSERT INTO policy_events(title, source, pub_date, url, raw_text) VALUES(?,?,?,?,?)",
+                    (str(row.get("title", "")), "新闻联播", ds, "", str(row.get("content", ""))),
+                )
+                added += 1
+            conn.commit()
+            log.info("新闻联播 %s 入库 %d 条", ds, len(df))
+    return added
+
+
+def load_policy_events(days: int = 90) -> list[dict]:
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    with get_db() as conn:
+        rows = conn.execute(
+            "SELECT title, source, pub_date, raw_text FROM policy_events WHERE pub_date >= ?", (cutoff,)
+        ).fetchall()
+    return [dict(r) for r in rows]

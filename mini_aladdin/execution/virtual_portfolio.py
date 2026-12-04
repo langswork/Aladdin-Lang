@@ -1,1 +1,450 @@
-IiIi6Jma5ouf5oyB5LuT566h55CGKFBoYXNlNCk65qih5ouf5Lmw5YWl5Y2W5Ye6LOmqjOivgeezu+e7n+aOqOiNkOWQiOeQhuaAp+OAggoKLSDliJ3lp4votYTph5E6IGNvbmZpZy5wb3J0Zm9saW8udGFyZ2V0X2NhcGl0YWwgKOm7mOiupDEwMOS4hykKLSDmjInmnIDmlrDmlLbnm5jku7fmiJDkuqQo5qih5ouf5biC5Lu35Y2VKQotIOWNleelqOS7k+S9jeS4iumZkDogY29uZmlnLnBvcnRmb2xpby5tYXhfcG9zaXRpb25fcGN0Ci0g5omL57ut6LS5OiDkuIcyLjUoMC4wMjUlKSzmnIDkvY415YWDCi0g5a6e5pe26K6h566X5oyB5LuT55uI5LqPCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGRhdGV0aW1lIGFzIGR0CmltcG9ydCBsb2dnaW5nCmZyb20gdHlwaW5nIGltcG9ydCBBbnkKCmZyb20gLi5jb25maWcgaW1wb3J0IGxvYWRfY29uZmlnCmZyb20gLi5kYiBpbXBvcnQgZ2V0X2RiCgpsb2cgPSBsb2dnaW5nLmdldExvZ2dlcihfX25hbWVfXykKCkNPTU1JU1NJT05fUkFURSA9IDAuMDAwMjUgICMg5LiHMi41Ck1JTl9DT01NSVNTSU9OID0gNS4wICAgICAgICMg5pyA5L2ONeWFgwpTVEFNUF9UQVhfUkFURSA9IDAuMDAwNSAgICAjIOWNluWHuuWNsOiKseeojiAwLjA1JSjljZXovrnmlLYp44CC5o+Q5Li65bi46YePOuaMgeS7k+mhteeahOadg+ebiuabsue6vwogICAgICAgICAgICAgICAgICAgICAgICAgICAjIOWbnuaOqOWNluWHuuWIsOi0pumHkemineaXtuimgeeUqOWQjOS4gOS4qui0ueeOhyzlkKbliJnmm7Lnur/kvJrpq5jkvLDnjrDph5HjgIIKVVNfRlhfUkFURSA9IDcuMjUgICAgICAgICAgIyDnvo7lhYPihpLkurrmsJHluIHmipjnrpfnjofjgILomZrmi5/otKbmiLfnu5/kuIDku6XkurrmsJHluIHorqHku7csCiAgICAgICAgICAgICAgICAgICAgICAgICAgICMg576O6IKh6KGM5oOFKGRhaWx5X3F1b3RlcynmmK/nvo7lhYMs5Lyw5YC8L+aIkOS6pC/nm4jkuo/lhajpg6jmjInmraTmipjnrpfjgIIKSEtfRlhfUkFURSA9IDAuOTIgICAgICAgICAgIyDmuK/luIHihpLkurrmsJHluIHmipjnrpfnjoco5riv6IKh6KGM5oOF5Li65riv5biB6K6h5Lu3KeOAggoKCmRlZiBfbWFya2V0X21hcCgpIC0+IGRpY3Rbc3RyLCBzdHJdOgogICAgIiIi6IKh56Wo5Luj56CBIOKGkiDluILlnLooYV9zaGFyZS91cyks5Y+W6IeqIGNvbmZpZyBzdG9ja19wb29s44CCIiIiCiAgICBjZmcgPSBsb2FkX2NvbmZpZygpCiAgICByZXR1cm4ge3NbImNvZGUiXTogcy5nZXQoIm1hcmtldCIsICJhX3NoYXJlIikgZm9yIHMgaW4gY2ZnLmdldCgic3RvY2tfcG9vbCIsIFtdKX0KCgpkZWYgX2Z4KGNvZGU6IHN0cikgLT4gZmxvYXQ6CiAgICAiIiLor6XogqHnpajnmoTooYzmg4XluIHnp43ihpLkurrmsJHluIHmipjnrpfns7vmlbAo576O6IKhPee+juWFg+axh+eOhyzmuK/ogqE95riv5biB5rGH546HLOWQpuWImSAxKeOAgiIiIgogICAgbWt0ID0gX21hcmtldF9tYXAoKS5nZXQoY29kZSkKICAgIGlmIG1rdCA9PSAidXMiOgogICAgICAgIHJldHVybiBVU19GWF9SQVRFCiAgICBpZiBta3QgPT0gImhrIjoKICAgICAgICByZXR1cm4gSEtfRlhfUkFURQogICAgcmV0dXJuIDEuMAoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMg6LSm5oi3566h55CGCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpkZWYgaW5pdF9hY2NvdW50KGluaXRpYWxfY2FwaXRhbDogZmxvYXQgfCBOb25lID0gTm9uZSkgLT4gZGljdDoKICAgICIiIuWIneWni+WMluaIluiOt+WPluiZmuaLn+i0puaItyjluYLnrYkp44CCIiIiCiAgICBjZmcgPSBsb2FkX2NvbmZpZygpCiAgICBjYXBpdGFsID0gaW5pdGlhbF9jYXBpdGFsIG9yIGNmZ1sicG9ydGZvbGlvIl1bInRhcmdldF9jYXBpdGFsIl0KICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICByb3cgPSBjb25uLmV4ZWN1dGUoIlNFTEVDVCAqIEZST00gdmlydHVhbF9hY2NvdW50IFdIRVJFIGlkPTEiKS5mZXRjaG9uZSgpCiAgICAgICAgaWYgbm90IHJvdzoKICAgICAgICAgICAgY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgIklOU0VSVCBJTlRPIHZpcnR1YWxfYWNjb3VudChpZCwgaW5pdGlhbF9jYXBpdGFsLCBjYXNoKSBWQUxVRVMoMSw/LD8pIiwKICAgICAgICAgICAgICAgIChjYXBpdGFsLCBjYXBpdGFsKSkKICAgICAgICAgICAgY29ubi5jb21taXQoKQogICAgICAgICAgICByb3cgPSBjb25uLmV4ZWN1dGUoIlNFTEVDVCAqIEZST00gdmlydHVhbF9hY2NvdW50IFdIRVJFIGlkPTEiKS5mZXRjaG9uZSgpCiAgICByZXR1cm4gZGljdChyb3cpCgoKZGVmIGdldF9hY2NvdW50KCkgLT4gZGljdDoKICAgICIiIuiOt+WPluW9k+WJjei0puaIt+eKtuaAgeOAgiIiIgogICAgcmV0dXJuIGluaXRfYWNjb3VudCgpCgoKZGVmIHJlc2V0X2FjY291bnQoaW5pdGlhbF9jYXBpdGFsOiBmbG9hdCB8IE5vbmUgPSBOb25lKSAtPiBkaWN0OgogICAgIiIi6YeN572u6LSm5oi3KOa4heS7kyArIOaBouWkjeWIneWni+i1hOmHkSnjgIIiIiIKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBjb25uLmV4ZWN1dGUoIkRFTEVURSBGUk9NIHZpcnR1YWxfdHJhZGVzIikKICAgICAgICBjb25uLmV4ZWN1dGUoIkRFTEVURSBGUk9NIHBvc2l0aW9ucyIpCiAgICAgICAgY29ubi5leGVjdXRlKCJERUxFVEUgRlJPTSB2aXJ0dWFsX2FjY291bnQiKQogICAgICAgIGNvbm4uY29tbWl0KCkKICAgIHJldHVybiBpbml0X2FjY291bnQoaW5pdGlhbF9jYXBpdGFsKQoKCmRlZiBhZGp1c3RfY2FwaXRhbChuZXdfY2FwaXRhbDogZmxvYXQpIC0+IGRpY3Q6CiAgICAiIiLosIPmlbTotKbmiLfotYTph5Eo5L+d55WZ546w5pyJ5oyB5LuTLOWPquaUueeOsOmHkeW3ruminSnjgIIiIiIKICAgIGlmIG5ld19jYXBpdGFsIDw9IDA6CiAgICAgICAgcmV0dXJuIHsic3VjY2VzcyI6IEZhbHNlLCAibWVzc2FnZSI6ICLotYTph5Hlv4XpobsgPiAwIn0KICAgIHBvcyA9IGdldF9wb3NpdGlvbnMoKQogICAgbWFya2V0X3ZhbHVlID0gcG9zWyJzdW1tYXJ5Il1bInRvdGFsX21hcmtldF92YWx1ZSJdCiAgICBpZiBuZXdfY2FwaXRhbCA8IG1hcmtldF92YWx1ZToKICAgICAgICByZXR1cm4geyJzdWNjZXNzIjogRmFsc2UsCiAgICAgICAgICAgICAgICAibWVzc2FnZSI6IGYi5paw6LWE6YeRIMKle25ld19jYXBpdGFsOiwuMGZ9IOS4jei2s+S7peimhuebluW9k+WJjeaMgeS7k+W4guWAvCDCpXttYXJrZXRfdmFsdWU6LC4wZn0ifQogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIGN1ciA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlVQREFURSB2aXJ0dWFsX2FjY291bnQgU0VUIGluaXRpYWxfY2FwaXRhbD0/LCBjYXNoPWNhc2grPywgdXBkYXRlZF9hdD1kYXRldGltZSgnbm93JykgIgogICAgICAgICAgICAiV0hFUkUgaWQ9MSIsCiAgICAgICAgICAgIChuZXdfY2FwaXRhbCwgbmV3X2NhcGl0YWwgLSBwb3NbInN1bW1hcnkiXVsidG90YWxfYXNzZXRzIl0pKQogICAgICAgIGNvbm4uY29tbWl0KCkKICAgICAgICBpZiBjdXIucm93Y291bnQgPT0gMDoKICAgICAgICAgICAgIyB2aXJ0dWFsX2FjY291bnQg5pegIGlkPTEg6KGMKOWFqOaWsOW6k+ebtOaOpeiwg+aOpeWPoyk6VVBEQVRFIOW9seWTjSAwIOihjCwKICAgICAgICAgICAgIyDml6fku6PnoIHku43ov5Tlm54i6LCD5pW05oiQ5YqfIizor6/lr7zosIPnlKjmlrkKICAgICAgICAgICAgcmV0dXJuIHsic3VjY2VzcyI6IEZhbHNlLCAibWVzc2FnZSI6ICLotKbmiLfmnKrliJ3lp4vljJYs6K+35YWI5omn6KGMIGluaXRfYWNjb3VudCgpIn0KICAgIG5ld19wb3MgPSBnZXRfcG9zaXRpb25zKCkKICAgIHJldHVybiB7InN1Y2Nlc3MiOiBUcnVlLAogICAgICAgICAgICAibWVzc2FnZSI6IGYi4pyFIOi1hOmHkeW3suiwg+aVtOS4uiDCpXtuZXdfY2FwaXRhbDosLjBmfSjlj6/nlKjnjrDph5EgwqV7bmV3X3Bvc1snc3VtbWFyeSddWydjYXNoJ106LC4wZn0pIiwKICAgICAgICAgICAgImFjY291bnQiOiBkaWN0KG5ld19wb3NbImFjY291bnQiXSksCiAgICAgICAgICAgICJzdW1tYXJ5IjogbmV3X3Bvc1sic3VtbWFyeSJdfQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMg6I635Y+W5pyA5paw5Lu35qC8CiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpkZWYgX2xhdGVzdF9wcmljZShjb2RlOiBzdHIpIC0+IGZsb2F0IHwgTm9uZToKICAgICIiIuiOt+WPluiCoeelqOacgOaWsOaUtuebmOS7t+OAgiIiIgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIHJvdyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCBjbG9zZSBGUk9NIGRhaWx5X3F1b3RlcyBXSEVSRSBjb2RlPT8gT1JERVIgQlkgdHJhZGVfZGF0ZSBERVNDIExJTUlUIDEiLAogICAgICAgICAgICAoY29kZSwpKS5mZXRjaG9uZSgpCiAgICByZXR1cm4gZmxvYXQocm93WyJjbG9zZSJdKSBpZiByb3cgZWxzZSBOb25lCgoKZGVmIF9sYXRlc3RfdHJhZGVfZGF0ZShjb2RlOiBzdHIpIC0+IHN0cjoKICAgICIiIuiOt+WPluacgOaWsOS6pOaYk+aXpeOAgiIiIgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIHJvdyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCB0cmFkZV9kYXRlIEZST00gZGFpbHlfcXVvdGVzIFdIRVJFIGNvZGU9PyBPUkRFUiBCWSB0cmFkZV9kYXRlIERFU0MgTElNSVQgMSIsCiAgICAgICAgICAgIChjb2RlLCkpLmZldGNob25lKCkKICAgIHJldHVybiByb3dbInRyYWRlX2RhdGUiXSBpZiByb3cgZWxzZSBkdC5kYXRlLnRvZGF5KCkuaXNvZm9ybWF0KCkKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOaMgeS7k+iuoeeulwojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKZGVmIGdldF9wb3NpdGlvbnMoKSAtPiBkaWN0OgogICAgIiIi6I635Y+W5a6M5pW05oyB5LuT54q25oCBOiB7cG9zaXRpb25zOiBbLi4uXSwgYWNjb3VudDogey4uLn0sIHN1bW1hcnk6IHsuLi59feOAgiIiIgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIGFjY291bnQgPSBkaWN0KGNvbm4uZXhlY3V0ZSgiU0VMRUNUICogRlJPTSB2aXJ0dWFsX2FjY291bnQgV0hFUkUgaWQ9MSIpLmZldGNob25lKCkKICAgICAgICAgICAgICAgICAgICAgICBvciB7ImluaXRpYWxfY2FwaXRhbCI6IDAsICJjYXNoIjogMH0pCiAgICAgICAgcG9zX3Jvd3MgPSBjb25uLmV4ZWN1dGUoIlNFTEVDVCAqIEZST00gcG9zaXRpb25zIE9SREVSIEJZIGNvZGUiKS5mZXRjaGFsbCgpCgogICAgICAgICMg5om56YeP5p+l6K+i5omA5pyJ5oyB5LuT55qE5pyA5paw6K+E5YiGKOWNleasoeafpeivoizpgb/lhY0gTisxKQogICAgICAgIGNvZGVzID0gW3BbImNvZGUiXSBmb3IgcCBpbiBwb3Nfcm93c10KICAgICAgICBzY29yZXNfbWFwOiBkaWN0W3N0ciwgZGljdF0gPSB7fQogICAgICAgIGlmIGNvZGVzOgogICAgICAgICAgICBwbGFjZWhvbGRlcnMgPSAiLCIuam9pbigiPyIgZm9yIF8gaW4gY29kZXMpCiAgICAgICAgICAgIHNjb3JlX3Jvd3MgPSBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICAgICBmIlNFTEVDVCBzLmNvZGUsIHMuY29tcG9zaXRlLCBzLnNpZ25hbCBGUk9NIHNjb3JlcyBzICIKICAgICAgICAgICAgICAgIGYiSk9JTiAoU0VMRUNUIGNvZGUsIE1BWCh0cmFkZV9kYXRlKSBtZCBGUk9NIHNjb3JlcyBHUk9VUCBCWSBjb2RlKSB0ICIKICAgICAgICAgICAgICAgIGYiT04gcy5jb2RlPXQuY29kZSBBTkQgcy50cmFkZV9kYXRlPXQubWQgIgogICAgICAgICAgICAgICAgZiJXSEVSRSBzLmNvZGUgSU4gKHtwbGFjZWhvbGRlcnN9KSIsCiAgICAgICAgICAgICAgICBjb2RlcwogICAgICAgICAgICApLmZldGNoYWxsKCkKICAgICAgICAgICAgc2NvcmVzX21hcCA9IHtyWyJjb2RlIl06IHsiY29tcG9zaXRlIjogclsiY29tcG9zaXRlIl0sICJzaWduYWwiOiByWyJzaWduYWwiXX0KICAgICAgICAgICAgICAgICAgICAgICAgICBmb3IgciBpbiBzY29yZV9yb3dzfQoKICAgICAgICAjIOaJuemHj+afpeivouiCoeelqOWQjeensAogICAgICAgIG5hbWVzX21hcDogZGljdFtzdHIsIHN0cl0gPSB7fQogICAgICAgIGlmIGNvZGVzOgogICAgICAgICAgICBuYW1lX3Jvd3MgPSBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICAgICBmIlNFTEVDVCBjb2RlLCBuYW1lIEZST00gc3RvY2tzIFdIRVJFIGNvZGUgSU4gKHtwbGFjZWhvbGRlcnN9KSIsIGNvZGVzCiAgICAgICAgICAgICkuZmV0Y2hhbGwoKQogICAgICAgICAgICBuYW1lc19tYXAgPSB7clsiY29kZSJdOiByWyJuYW1lIl0gZm9yIHIgaW4gbmFtZV9yb3dzfQoKICAgICAgICAjIOaJuemHj+afpeacgOaWsOS4pOaXpeaUtuebmOS7tyjljZXmnaHnqpflj6Plh73mlbAs5pu/5Luj5q+P6IKh5LiA5qyhIF9sYXRlc3RfcHJpY2UgKyDkuIDmrKEgcHJldiDmn6Xor6IpCiAgICAgICAgbGF0ZXN0X21hcDogZGljdFtzdHIsIGZsb2F0XSA9IHt9CiAgICAgICAgcHJldl9tYXA6IGRpY3Rbc3RyLCBmbG9hdF0gPSB7fQogICAgICAgIGlmIGNvZGVzOgogICAgICAgICAgICBxdW90ZV9yb3dzID0gY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgZiJTRUxFQ1QgY29kZSwgY2xvc2UsIHJuIEZST00gKFNFTEVDVCBjb2RlLCBjbG9zZSwgIgogICAgICAgICAgICAgICAgZiJST1dfTlVNQkVSKCkgT1ZFUiAoUEFSVElUSU9OIEJZIGNvZGUgT1JERVIgQlkgdHJhZGVfZGF0ZSBERVNDKSBybiAiCiAgICAgICAgICAgICAgICBmIkZST00gZGFpbHlfcXVvdGVzIFdIRVJFIGNvZGUgSU4gKHtwbGFjZWhvbGRlcnN9KSkgV0hFUkUgcm4gPD0gMiIsCiAgICAgICAgICAgICAgICBjb2RlcywKICAgICAgICAgICAgKS5mZXRjaGFsbCgpCiAgICAgICAgICAgIGZvciByIGluIHF1b3RlX3Jvd3M6CiAgICAgICAgICAgICAgICBpZiByWyJybiJdID09IDE6CiAgICAgICAgICAgICAgICAgICAgbGF0ZXN0X21hcFtyWyJjb2RlIl1dID0gclsiY2xvc2UiXQogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBwcmV2X21hcFtyWyJjb2RlIl1dID0gclsiY2xvc2UiXQoKICAgIHBvc2l0aW9ucyA9IFtdCiAgICB0b3RhbF9jb3N0ID0gMC4wCiAgICB0b3RhbF92YWx1ZSA9IDAuMAogICAgZm9yIHAgaW4gcG9zX3Jvd3M6CiAgICAgICAgaGFzX3F1b3RlID0gcFsiY29kZSJdIGluIGxhdGVzdF9tYXAKICAgICAgICBweCA9IGxhdGVzdF9tYXAuZ2V0KHBbImNvZGUiXSkgb3IgcFsiYXZnX2Nvc3QiXQogICAgICAgIGZ4ID0gX2Z4KHBbImNvZGUiXSkKICAgICAgICAjIOe7n+S4gOaKmOaIkOS6uuawkeW4gTrnvo7ogqHooYzmg4XmmK/nvo7lhYMs5oiQ5pys5Lu35Lmf5piv5Lq65rCR5biB6K6h5Lu3OwogICAgICAgICMg5peg5Lu75L2V6KGM5oOF6K6w5b2V5pe25Zue6YCA5Yiw5oiQ5pys5Lu3KOS6uuawkeW4gSks5oyB5LuT5LiN5b6X5LuO6aG16Z2i6Z2Z6buY5raI5aSxCiAgICAgICAgcHhfY255ID0gcHggKiBmeCBpZiBoYXNfcXVvdGUgZWxzZSBweAogICAgICAgIGNvc3QgPSBwWyJzaGFyZXMiXSAqIHBbImF2Z19jb3N0Il0KICAgICAgICB2YWx1ZSA9IHBbInNoYXJlcyJdICogcHhfY255CiAgICAgICAgcG5sID0gdmFsdWUgLSBjb3N0CiAgICAgICAgcG5sX3BjdCA9IChweF9jbnkgLyBwWyJhdmdfY29zdCJdIC0gMSkgKiAxMDAgaWYgcFsiYXZnX2Nvc3QiXSA+IDAgZWxzZSAwCiAgICAgICAgdG90YWxfY29zdCArPSBjb3N0CiAgICAgICAgdG90YWxfdmFsdWUgKz0gdmFsdWUKCiAgICAgICAgc2MgPSBzY29yZXNfbWFwLmdldChwWyJjb2RlIl0sIHt9KQogICAgICAgICMg5pio5pel5pS255uY5Lu3KOeul+W9k+aXpeebiOS6jykKICAgICAgICBwcmV2X3B4ID0gcHJldl9tYXAuZ2V0KHBbImNvZGUiXSkKICAgICAgICBkYWlseV9wbmwgPSByb3VuZCgocHggLSBwcmV2X3B4KSAqIGZ4ICogaW50KHBbInNoYXJlcyJdKSwgMikgaWYgcHggYW5kIHByZXZfcHggZWxzZSBOb25lCiAgICAgICAgZGFpbHlfcGN0ID0gcm91bmQoKHB4IC8gcHJldl9weCAtIDEpICogMTAwLCAyKSBpZiBweCBhbmQgcHJldl9weCBhbmQgcHJldl9weCA+IDAgZWxzZSBOb25lCgogICAgICAgIHBvc2l0aW9ucy5hcHBlbmQoewogICAgICAgICAgICAiY29kZSI6IHBbImNvZGUiXSwKICAgICAgICAgICAgIm5hbWUiOiBuYW1lc19tYXAuZ2V0KHBbImNvZGUiXSwgcFsiY29kZSJdKSwKICAgICAgICAgICAgInNoYXJlcyI6IGludChwWyJzaGFyZXMiXSksCiAgICAgICAgICAgICJhdmdfY29zdCI6IHJvdW5kKHBbImF2Z19jb3N0Il0sIDIpLAogICAgICAgICAgICAiY3VycmVudF9wcmljZSI6IHJvdW5kKHB4X2NueSwgMiksCiAgICAgICAgICAgICJwcmV2X3ByaWNlIjogcm91bmQocHJldl9weCAqIGZ4LCAyKSBpZiBwcmV2X3B4IGVsc2UgTm9uZSwKICAgICAgICAgICAgImNvc3RfdmFsdWUiOiByb3VuZChjb3N0LCAyKSwKICAgICAgICAgICAgIm1hcmtldF92YWx1ZSI6IHJvdW5kKHZhbHVlLCAyKSwKICAgICAgICAgICAgInBubCI6IHJvdW5kKHBubCwgMiksCiAgICAgICAgICAgICJwbmxfcGN0Ijogcm91bmQocG5sX3BjdCwgMiksCiAgICAgICAgICAgICJkYWlseV9wbmwiOiBkYWlseV9wbmwsCiAgICAgICAgICAgICJkYWlseV9wY3QiOiBkYWlseV9wY3QsCiAgICAgICAgICAgICJvcGVuZWRfYXQiOiBwWyJvcGVuZWRfYXQiXSwKICAgICAgICAgICAgImNvbXBvc2l0ZSI6IHNjLmdldCgiY29tcG9zaXRlIiksCiAgICAgICAgICAgICJzaWduYWwiOiBzYy5nZXQoInNpZ25hbCIpLAogICAgICAgIH0pCgogICAgIyDmjpLluo8657u85ZCI6K+E5YiG6ZmN5bqPCiAgICBwb3NpdGlvbnMuc29ydChrZXk9bGFtYmRhIHA6IHAuZ2V0KCJjb21wb3NpdGUiKSBvciAwLCByZXZlcnNlPVRydWUpCgogICAgdG90YWxfcG5sID0gdG90YWxfdmFsdWUgLSB0b3RhbF9jb3N0CiAgICB0b3RhbF9wbmxfcGN0ID0gKHRvdGFsX3ZhbHVlIC8gdG90YWxfY29zdCAtIDEpICogMTAwIGlmIHRvdGFsX2Nvc3QgPiAwIGVsc2UgMAoKICAgIHN1bW1hcnkgPSB7CiAgICAgICAgImluaXRpYWxfY2FwaXRhbCI6IGFjY291bnRbImluaXRpYWxfY2FwaXRhbCJdLAogICAgICAgICJjYXNoIjogcm91bmQoYWNjb3VudFsiY2FzaCJdLCAyKSwKICAgICAgICAidG90YWxfY29zdCI6IHJvdW5kKHRvdGFsX2Nvc3QsIDIpLAogICAgICAgICJ0b3RhbF9tYXJrZXRfdmFsdWUiOiByb3VuZCh0b3RhbF92YWx1ZSwgMiksCiAgICAgICAgInRvdGFsX2Fzc2V0cyI6IHJvdW5kKGFjY291bnRbImNhc2giXSArIHRvdGFsX3ZhbHVlLCAyKSwKICAgICAgICAidG90YWxfcG5sIjogcm91bmQodG90YWxfcG5sLCAyKSwKICAgICAgICAidG90YWxfcG5sX3BjdCI6IHJvdW5kKHRvdGFsX3BubF9wY3QsIDIpLAogICAgICAgICJwb3NpdGlvbl9jb3VudCI6IGxlbihwb3NpdGlvbnMpLAogICAgfQogICAgcmV0dXJuIHsicG9zaXRpb25zIjogcG9zaXRpb25zLCAiYWNjb3VudCI6IGFjY291bnQsICJzdW1tYXJ5Ijogc3VtbWFyeX0KCgpkZWYgX2dldF9uYW1lKGNvZGU6IHN0cikgLT4gc3RyOgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIHJvdyA9IGNvbm4uZXhlY3V0ZSgiU0VMRUNUIG5hbWUgRlJPTSBzdG9ja3MgV0hFUkUgY29kZT0/IiwgKGNvZGUsKSkuZmV0Y2hvbmUoKQogICAgcmV0dXJuIHJvd1sibmFtZSJdIGlmIHJvdyBlbHNlIGNvZGUKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOS5sOWFpSAvIOWNluWHugojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKZGVmIF9nZXRfcG9zaXRpb25fZm9yKGNvZGU6IHN0cikgLT4gZGljdCB8IE5vbmU6CiAgICAiIiLlv6vpgJ/mn6Xor6LljZXlj6rogqHnpajmjIHku5Mo5LuF5L6bIGJ1eS9zZWxsIOS9v+eUqCks6YG/5YWN5YWo6YePIGdldF9wb3NpdGlvbnMoKeOAgiIiIgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIHJvdyA9IGNvbm4uZXhlY3V0ZSgiU0VMRUNUICogRlJPTSBwb3NpdGlvbnMgV0hFUkUgY29kZT0/IiwgKGNvZGUsKSkuZmV0Y2hvbmUoKQogICAgaWYgbm90IHJvdzoKICAgICAgICByZXR1cm4gTm9uZQogICAgcCA9IGRpY3Qocm93KQogICAgcHggPSBfbGF0ZXN0X3ByaWNlKGNvZGUpCiAgICAjIOWPquS+nei1liBwb3NpdGlvbnMg6KGo5Yik5pat5piv5ZCm5oyB5LuTO+aXoOihjOaDheaXtuaMieaIkOacrOS7tyjkurrmsJHluIEp5L2c546w5Lu35Y2g5L2NLAogICAgIyDlkKbliJkgYnV5IOS8muivr+i1sCBJTlNFUlQg5YiG5pSv5pKe5Li76ZSu44CBc2VsbCDkvJror6/miqUi5pyq5oyB5pyJIgogICAgcHhfY255ID0gcHggKiBfZngoY29kZSkgaWYgcHggaXMgbm90IE5vbmUgZWxzZSBwWyJhdmdfY29zdCJdCiAgICByZXR1cm4gewogICAgICAgICJjb2RlIjogcFsiY29kZSJdLCAic2hhcmVzIjogaW50KHBbInNoYXJlcyJdKSwgImF2Z19jb3N0IjogcFsiYXZnX2Nvc3QiXSwKICAgICAgICAiY3VycmVudF9wcmljZSI6IHJvdW5kKHB4X2NueSwgMiksCiAgICAgICAgIm1hcmtldF92YWx1ZSI6IHJvdW5kKGludChwWyJzaGFyZXMiXSkgKiBweF9jbnksIDIpLAogICAgfQoKCmRlZiBidXkoY29kZTogc3RyLCBzaGFyZXM6IGludCwgcHJpY2U6IGZsb2F0IHwgTm9uZSA9IE5vbmUsCiAgICAgICAgIG5vdGU6IHN0ciA9ICIiKSAtPiBkaWN0W3N0ciwgQW55XToKICAgICIiIuaooeaLn+S5sOWFpeiCoeelqOOAggoKICAgIC0gc2hhcmVzOiDkubDlhaXogqHmlbAo5pW055m+6IKhKQogICAgLSBwcmljZTogTm9uZSDliJnmjInmnIDmlrDmlLbnm5jku7fmiJDkuqQKICAgICIiIgogICAgaWYgc2hhcmVzIDw9IDA6CiAgICAgICAgcmV0dXJuIHsic3VjY2VzcyI6IEZhbHNlLCAibWVzc2FnZSI6ICLogqHmlbDlv4XpobsgPiAwIn0KICAgIGlmIHNoYXJlcyAlIDEwMCAhPSAwOgogICAgICAgIHJldHVybiB7InN1Y2Nlc3MiOiBGYWxzZSwgIm1lc3NhZ2UiOiAiQeiCoeW/hemhu+S7peaVtOeZvuiCoSgxMDDnmoTlgI3mlbAp5Lmw5YWlIn0KCiAgICBweCA9IHByaWNlIG9yIChfbGF0ZXN0X3ByaWNlKGNvZGUpIG9yIDApICogX2Z4KGNvZGUpICAjIOacquaMh+WumuS7t+aXtuaMieacgOaWsOaUtuebmCznvo7ogqHDl+axh+eOh+aKmOS6uuawkeW4gQogICAgaWYgcHggaXMgTm9uZSBvciBweCA8PSAwOgogICAgICAgIHJldHVybiB7InN1Y2Nlc3MiOiBGYWxzZSwgIm1lc3NhZ2UiOiBmIuaXoOazleiOt+WPliB7Y29kZX0g5pyA5paw5Lu35qC8In0KCiAgICBjZmcgPSBsb2FkX2NvbmZpZygpCiAgICBtYXhfcGN0ID0gY2ZnWyJwb3J0Zm9saW8iXVsibWF4X3Bvc2l0aW9uX3BjdCJdCiAgICBuYW1lID0gX2dldF9uYW1lKGNvZGUpCiAgICBhbW91bnQgPSBzaGFyZXMgKiBweAogICAgY29tbWlzc2lvbiA9IG1heChhbW91bnQgKiBDT01NSVNTSU9OX1JBVEUsIE1JTl9DT01NSVNTSU9OKQogICAgdG90YWxfY29zdCA9IGFtb3VudCArIGNvbW1pc3Npb24KCiAgICAjIOW/q+mAn+afpeivoijkuI3miavlhajph4/mjIHku5MpCiAgICBhY2MgPSBnZXRfYWNjb3VudCgpCiAgICBpZiBhY2NbImNhc2giXSA8IHRvdGFsX2Nvc3Q6CiAgICAgICAgcmV0dXJuIHsic3VjY2VzcyI6IEZhbHNlLAogICAgICAgICAgICAgICAgIm1lc3NhZ2UiOiBmIueOsOmHkeS4jei2szrpnIDopoEgwqV7dG90YWxfY29zdDosLjJmfSjlkKvmiYvnu63otLl7Y29tbWlzc2lvbjouMmZ9KSwiCiAgICAgICAgICAgICAgICAgICAgICAgICAgIGYi5Y+v55SoIMKle2FjY1snY2FzaCddOiwuMmZ9In0KCiAgICBleGlzdGluZyA9IF9nZXRfcG9zaXRpb25fZm9yKGNvZGUpCiAgICBjdXJyZW50X3ZhbHVlID0gZXhpc3RpbmdbIm1hcmtldF92YWx1ZSJdIGlmIGV4aXN0aW5nIGVsc2UgMAogICAgbmV3X3ZhbHVlID0gY3VycmVudF92YWx1ZSArIGFtb3VudAogICAgIyDmgLvotYTkuqcgPSDnjrDph5EgKyDlhajmjIHku5PluILlgLwo6L276YePU1FMLOS4jei1sGdldF9wb3NpdGlvbnPlhajmtYHnqIspCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgcm93cyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCBwLmNvZGUsIHAuc2hhcmVzLCBwLmF2Z19jb3N0LCAoU0VMRUNUIGNsb3NlIEZST00gZGFpbHlfcXVvdGVzICIKICAgICAgICAgICAgIldIRVJFIGNvZGU9cC5jb2RlIE9SREVSIEJZIHRyYWRlX2RhdGUgREVTQyBMSU1JVCAxKSBhcyBweCBGUk9NIHBvc2l0aW9ucyBwIgogICAgICAgICkuZmV0Y2hhbGwoKQogICAgdG90YWxfbWFya2V0ID0gc3VtKAogICAgICAgIHJbInNoYXJlcyJdICogKHJbInB4Il0gKiBfZngoclsiY29kZSJdKSBpZiByWyJweCJdIGVsc2UgclsiYXZnX2Nvc3QiXSkKICAgICAgICBmb3IgciBpbiByb3dzIGlmIHJbInB4Il0gb3IgclsiYXZnX2Nvc3QiXSkKICAgIHRvdGFsX2Fzc2V0cyA9IGFjY1siY2FzaCJdICsgdG90YWxfbWFya2V0CiAgICBtYXhfYWxsb3dlZCA9IHRvdGFsX2Fzc2V0cyAqIG1heF9wY3QKICAgIHdhcm5fbXNnID0gIiIKICAgIGlmIG5ld192YWx1ZSA+IG1heF9hbGxvd2VkOgogICAgICAgIHdhcm5fbXNnID0gKGYiIOKaoO+4jyDku5PkvY0ge25ld192YWx1ZS9tYXgodG90YWxfYXNzZXRzLDEpKjEwMDouMGZ9JSA+IOW7uuiuruS4iumZkCB7bWF4X3BjdCoxMDA6LjBmfSUiKQoKICAgIHRyYWRlX2RhdGUgPSBfbGF0ZXN0X3RyYWRlX2RhdGUoY29kZSkKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBjb25uLmV4ZWN1dGUoIlVQREFURSB2aXJ0dWFsX2FjY291bnQgU0VUIGNhc2g9Y2FzaC0/LCB1cGRhdGVkX2F0PWRhdGV0aW1lKCdub3cnKSAiCiAgICAgICAgICAgICAgICAgICAgICJXSEVSRSBpZD0xIiwgKHRvdGFsX2Nvc3QsKSkKICAgICAgICBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICJJTlNFUlQgSU5UTyB2aXJ0dWFsX3RyYWRlcyhjb2RlLCBuYW1lLCBkaXJlY3Rpb24sIHByaWNlLCBzaGFyZXMsIGFtb3VudCwgIgogICAgICAgICAgICAiY29tbWlzc2lvbiwgdHJhZGVfZGF0ZSwgbm90ZSkgVkFMVUVTKD8sPyw/LD8sPyw/LD8sPyw/KSIsCiAgICAgICAgICAgIChjb2RlLCBuYW1lLCAiYnV5IiwgcHgsIHNoYXJlcywgYW1vdW50LCByb3VuZChjb21taXNzaW9uLCAyKSwgdHJhZGVfZGF0ZSwgbm90ZSkpCiAgICAgICAgaWYgZXhpc3Rpbmc6CiAgICAgICAgICAgIG5ld19zaGFyZXMgPSBleGlzdGluZ1sic2hhcmVzIl0gKyBzaGFyZXMKICAgICAgICAgICAgbmV3X2F2ZyA9ICgoZXhpc3RpbmdbImF2Z19jb3N0Il0gKiBleGlzdGluZ1sic2hhcmVzIl0gKyBhbW91bnQpIC8gbmV3X3NoYXJlcwogICAgICAgICAgICAgICAgICAgICAgIGlmIG5ld19zaGFyZXMgPiAwIGVsc2UgcHgpCiAgICAgICAgICAgIGNvbm4uZXhlY3V0ZSgiVVBEQVRFIHBvc2l0aW9ucyBTRVQgc2hhcmVzPT8sIGF2Z19jb3N0PT8sIG9wZW5lZF9hdD0/IFdIRVJFIGNvZGU9PyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAobmV3X3NoYXJlcywgcm91bmQobmV3X2F2ZywgNCksIHRyYWRlX2RhdGUsIGNvZGUpKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGNvbm4uZXhlY3V0ZSgiSU5TRVJUIElOVE8gcG9zaXRpb25zKGNvZGUsIHNoYXJlcywgYXZnX2Nvc3QsIG9wZW5lZF9hdCkgVkFMVUVTKD8sPyw/LD8pIiwKICAgICAgICAgICAgICAgICAgICAgICAgIChjb2RlLCBzaGFyZXMsIHJvdW5kKHB4LCA0KSwgdHJhZGVfZGF0ZSkpCiAgICAgICAgY29ubi5jb21taXQoKQoKICAgIHJldHVybiB7InN1Y2Nlc3MiOiBUcnVlLCAibWVzc2FnZSI6IGYi4pyFIOS5sOWFpSB7bmFtZX0ge3NoYXJlc33ogqEgQMKle3B4Oi4yZn0sIgogICAgICAgICAgICBmIuaIkOS6pCDCpXthbW91bnQ6LC4yZn0s5omL57ut6LS5IMKle2NvbW1pc3Npb246LjJmfXt3YXJuX21zZ30iLAogICAgICAgICAgICAidHJhZGUiOiB7ImNvZGUiOiBjb2RlLCAibmFtZSI6IG5hbWUsICJkaXJlY3Rpb24iOiAiYnV5IiwgInByaWNlIjogcm91bmQocHgsIDIpLAogICAgICAgICAgICAgICAgICAgICAgInNoYXJlcyI6IHNoYXJlcywgImFtb3VudCI6IHJvdW5kKGFtb3VudCwgMiksCiAgICAgICAgICAgICAgICAgICAgICAiY29tbWlzc2lvbiI6IHJvdW5kKGNvbW1pc3Npb24sIDIpfX0KCgpkZWYgc2VsbChjb2RlOiBzdHIsIHNoYXJlczogaW50IHwgTm9uZSA9IE5vbmUsIHByaWNlOiBmbG9hdCB8IE5vbmUgPSBOb25lLAogICAgICAgICAgbm90ZTogc3RyID0gIiIpIC0+IGRpY3Rbc3RyLCBBbnldOgogICAgIiIi5qih5ouf5Y2W5Ye66IKh56Wo44CCCgogICAgLSBzaGFyZXM6IE5vbmUg5oiWIDAg5YiZ5YWo6YOo5Y2W5Ye6CiAgICAtIHByaWNlOiBOb25lIOWImeaMieacgOaWsOaUtuebmOS7t+aIkOS6pAogICAgIiIiCiAgICBweCA9IHByaWNlIG9yIChfbGF0ZXN0X3ByaWNlKGNvZGUpIG9yIDApICogX2Z4KGNvZGUpICAjIOacquaMh+WumuS7t+aXtuaMieacgOaWsOaUtuebmCznvo7ogqHDl+axh+eOh+aKmOS6uuawkeW4gQogICAgaWYgcHggaXMgTm9uZSBvciBweCA8PSAwOgogICAgICAgIHJldHVybiB7InN1Y2Nlc3MiOiBGYWxzZSwgIm1lc3NhZ2UiOiBmIuaXoOazleiOt+WPliB7Y29kZX0g5pyA5paw5Lu35qC8In0KCiAgICBuYW1lID0gX2dldF9uYW1lKGNvZGUpCiAgICBleGlzdGluZyA9IF9nZXRfcG9zaXRpb25fZm9yKGNvZGUpCiAgICBpZiBub3QgZXhpc3Rpbmc6CiAgICAgICAgcmV0dXJuIHsic3VjY2VzcyI6IEZhbHNlLCAibWVzc2FnZSI6IGYi5pyq5oyB5pyJIHtuYW1lfSh7Y29kZX0pIn0KCiAgICBzZWxsX3NoYXJlcyA9IHNoYXJlcyBpZiBzaGFyZXMgYW5kIHNoYXJlcyA+IDAgZWxzZSBleGlzdGluZ1sic2hhcmVzIl0KICAgIGlmIHNlbGxfc2hhcmVzID4gZXhpc3RpbmdbInNoYXJlcyJdOgogICAgICAgIHJldHVybiB7InN1Y2Nlc3MiOiBGYWxzZSwgIm1lc3NhZ2UiOiBmIuWNluWHuuiCoeaVsCB7c2VsbF9zaGFyZXN9ID4g5oyB5LuTIHtleGlzdGluZ1snc2hhcmVzJ119In0KCiAgICBhbW91bnQgPSBzZWxsX3NoYXJlcyAqIHB4CiAgICBjb21taXNzaW9uID0gbWF4KGFtb3VudCAqIENPTU1JU1NJT05fUkFURSwgTUlOX0NPTU1JU1NJT04pCiAgICBzdGFtcF90YXggPSBhbW91bnQgKiBTVEFNUF9UQVhfUkFURSAgIyBB6IKh5Y2W5Ye65Y2w6Iqx56iOCiAgICBuZXRfYW1vdW50ID0gYW1vdW50IC0gY29tbWlzc2lvbiAtIHN0YW1wX3RheAogICAgcmVhbGl6ZWRfcG5sID0gKHB4IC0gZXhpc3RpbmdbImF2Z19jb3N0Il0pICogc2VsbF9zaGFyZXMKCiAgICB0cmFkZV9kYXRlID0gX2xhdGVzdF90cmFkZV9kYXRlKGNvZGUpCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgY29ubi5leGVjdXRlKCJVUERBVEUgdmlydHVhbF9hY2NvdW50IFNFVCBjYXNoPWNhc2grPywgdXBkYXRlZF9hdD1kYXRldGltZSgnbm93JykgIgogICAgICAgICAgICAgICAgICAgICAiV0hFUkUgaWQ9MSIsIChuZXRfYW1vdW50LCkpCiAgICAgICAgY29ubi5leGVjdXRlKAogICAgICAgICAgICAiSU5TRVJUIElOVE8gdmlydHVhbF90cmFkZXMoY29kZSwgbmFtZSwgZGlyZWN0aW9uLCBwcmljZSwgc2hhcmVzLCBhbW91bnQsICIKICAgICAgICAgICAgImNvbW1pc3Npb24sIHRyYWRlX2RhdGUsIG5vdGUpIFZBTFVFUyg/LD8sPyw/LD8sPyw/LD8sPykiLAogICAgICAgICAgICAoY29kZSwgbmFtZSwgInNlbGwiLCBweCwgc2VsbF9zaGFyZXMsIGFtb3VudCwgcm91bmQoY29tbWlzc2lvbiwgMiksIHRyYWRlX2RhdGUsCiAgICAgICAgICAgICBub3RlIG9yIGYi5a6e546w55uI5LqPIMKle3JlYWxpemVkX3BubDosLjJmfSIpKQogICAgICAgIHJlbWFpbmluZyA9IGV4aXN0aW5nWyJzaGFyZXMiXSAtIHNlbGxfc2hhcmVzCiAgICAgICAgaWYgcmVtYWluaW5nIDw9IDA6CiAgICAgICAgICAgIGNvbm4uZXhlY3V0ZSgiREVMRVRFIEZST00gcG9zaXRpb25zIFdIRVJFIGNvZGU9PyIsIChjb2RlLCkpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgY29ubi5leGVjdXRlKCJVUERBVEUgcG9zaXRpb25zIFNFVCBzaGFyZXM9Pywgb3BlbmVkX2F0PT8gV0hFUkUgY29kZT0/IiwKICAgICAgICAgICAgICAgICAgICAgICAgIChyZW1haW5pbmcsIHRyYWRlX2RhdGUsIGNvZGUpKQogICAgICAgIGNvbm4uY29tbWl0KCkKCiAgICByZXR1cm4geyJzdWNjZXNzIjogVHJ1ZSwKICAgICAgICAgICAgIm1lc3NhZ2UiOiBmIuKchSDljZblh7oge25hbWV9IHtzZWxsX3NoYXJlc33ogqEgQMKle3B4Oi4yZn0sIgogICAgICAgICAgICAgICAgICAgICAgIGYi5Yiw6LSmIMKle25ldF9hbW91bnQ6LC4yZn0o5omL57ut6LS5e2NvbW1pc3Npb246LjJmfSDljbDoirHnqI57c3RhbXBfdGF4Oi4yZn0pLCIKICAgICAgICAgICAgICAgICAgICAgICBmIuWunueOsOebiOS6jyDCpXtyZWFsaXplZF9wbmw6LC4yZn0iLAogICAgICAgICAgICAidHJhZGUiOiB7ImNvZGUiOiBjb2RlLCAibmFtZSI6IG5hbWUsICJkaXJlY3Rpb24iOiAic2VsbCIsICJwcmljZSI6IHJvdW5kKHB4LCAyKSwKICAgICAgICAgICAgICAgICAgICAgICJzaGFyZXMiOiBzZWxsX3NoYXJlcywgImFtb3VudCI6IHJvdW5kKGFtb3VudCwgMiksCiAgICAgICAgICAgICAgICAgICAgICAiY29tbWlzc2lvbiI6IHJvdW5kKGNvbW1pc3Npb24sIDIpLCAic3RhbXBfdGF4Ijogcm91bmQoc3RhbXBfdGF4LCAyKSwKICAgICAgICAgICAgICAgICAgICAgICJyZWFsaXplZF9wbmwiOiByb3VuZChyZWFsaXplZF9wbmwsIDIpfX0KCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOS6pOaYk+WOhuWPsgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKZGVmIHRyYWRlX2hpc3RvcnkoY29kZTogc3RyIHwgTm9uZSA9IE5vbmUsIGxpbWl0OiBpbnQgPSA1MCkgLT4gbGlzdFtkaWN0XToKICAgICIiIuiOt+WPluS6pOaYk+WOhuWPsizmlK/mjIHmjInogqHnpajnrZvpgInjgIIiIiIKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBpZiBjb2RlOgogICAgICAgICAgICByb3dzID0gY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgIlNFTEVDVCAqIEZST00gdmlydHVhbF90cmFkZXMgV0hFUkUgY29kZT0/IE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQyBMSU1JVCA/IiwKICAgICAgICAgICAgICAgIChjb2RlLCBsaW1pdCkpLmZldGNoYWxsKCkKICAgICAgICBlbHNlOgogICAgICAgICAgICByb3dzID0gY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgIlNFTEVDVCAqIEZST00gdmlydHVhbF90cmFkZXMgT1JERVIgQlkgY3JlYXRlZF9hdCBERVNDIExJTUlUID8iLAogICAgICAgICAgICAgICAgKGxpbWl0LCkpLmZldGNoYWxsKCkKICAgIHJldHVybiBbZGljdChyKSBmb3IgciBpbiByb3dzXQoKCmRlZiBwZXJmb3JtYW5jZV9zdGF0cygpIC0+IGRpY3Q6CiAgICAiIiLorqHnrpfnu6nmlYjnu5/orqE657Sv6K6h5pS255uK546H44CB6IOc546H44CB5pyA5aSn5Zue5pKk562J44CCIiIiCiAgICBwb3MgPSBnZXRfcG9zaXRpb25zKCkKICAgIHRyYWRlcyA9IHRyYWRlX2hpc3RvcnkobGltaXQ9MTAwMCkKICAgIHNlbGxfdHJhZGVzID0gW3QgZm9yIHQgaW4gdHJhZGVzIGlmIHRbImRpcmVjdGlvbiJdID09ICJzZWxsIl0KCiAgICB0b3RhbF9yZWFsaXplZCA9IHN1bSgKICAgICAgICAodFsicHJpY2UiXSAtIF9nZXRfYXZnX2Nvc3RfYXRfdHJhZGUodCkpICogdFsic2hhcmVzIl0KICAgICAgICBmb3IgdCBpbiBzZWxsX3RyYWRlcwogICAgKQoKICAgIHdpbl9jb3VudCA9IHN1bSgxIGZvciB0IGluIHNlbGxfdHJhZGVzCiAgICAgICAgICAgICAgICAgICAgaWYgdFsicHJpY2UiXSA+IF9nZXRfYXZnX2Nvc3RfYXRfdHJhZGUodCkpCiAgICB0b3RhbF9zZWxscyA9IGxlbihzZWxsX3RyYWRlcykKCiAgICByZXR1cm4gewogICAgICAgICJ0b3RhbF9hc3NldHMiOiBwb3NbInN1bW1hcnkiXVsidG90YWxfYXNzZXRzIl0sCiAgICAgICAgInRvdGFsX3BubCI6IHBvc1sic3VtbWFyeSJdWyJ0b3RhbF9wbmwiXSwKICAgICAgICAidG90YWxfcG5sX3BjdCI6IHBvc1sic3VtbWFyeSJdWyJ0b3RhbF9wbmxfcGN0Il0sCiAgICAgICAgImluaXRpYWxfY2FwaXRhbCI6IHBvc1sic3VtbWFyeSJdWyJpbml0aWFsX2NhcGl0YWwiXSwKICAgICAgICAiY2FzaCI6IHBvc1sic3VtbWFyeSJdWyJjYXNoIl0sCiAgICAgICAgInBvc2l0aW9uX2NvdW50IjogcG9zWyJzdW1tYXJ5Il1bInBvc2l0aW9uX2NvdW50Il0sCiAgICAgICAgInRvdGFsX3RyYWRlcyI6IGxlbih0cmFkZXMpLAogICAgICAgICJ3aW5fcmF0ZSI6IHJvdW5kKHdpbl9jb3VudCAvIHRvdGFsX3NlbGxzICogMTAwLCAxKSBpZiB0b3RhbF9zZWxscyA+IDAgZWxzZSBOb25lLAogICAgICAgICJyZWFsaXplZF9wbmwiOiByb3VuZCh0b3RhbF9yZWFsaXplZCwgMiksCiAgICB9CgoKZGVmIF9nZXRfYXZnX2Nvc3RfYXRfdHJhZGUodHJhZGU6IGRpY3QpIC0+IGZsb2F0OgogICAgIiIi5o6o566X5Lqk5piT5pe255qE5oyB5LuT5oiQ5pysKOi/keS8vCnjgIIiIiIKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBwcmV2X2J1eXMgPSBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICJTRUxFQ1QgcHJpY2UsIHNoYXJlcyBGUk9NIHZpcnR1YWxfdHJhZGVzIFdIRVJFIGNvZGU9PyBBTkQgZGlyZWN0aW9uPSdidXknICIKICAgICAgICAgICAgIkFORCBjcmVhdGVkX2F0IDw9ID8gT1JERVIgQlkgY3JlYXRlZF9hdCBBU0MiLAogICAgICAgICAgICAodHJhZGVbImNvZGUiXSwgdHJhZGVbImNyZWF0ZWRfYXQiXSkpLmZldGNoYWxsKCkKICAgIGlmIG5vdCBwcmV2X2J1eXM6CiAgICAgICAgcmV0dXJuIHRyYWRlWyJwcmljZSJdCiAgICB0b3RhbF9jb3N0ID0gc3VtKGJbInByaWNlIl0gKiBiWyJzaGFyZXMiXSBmb3IgYiBpbiBwcmV2X2J1eXMpCiAgICB0b3RhbF9zaGFyZXMgPSBzdW0oYlsic2hhcmVzIl0gZm9yIGIgaW4gcHJldl9idXlzKQogICAgcmV0dXJuIHRvdGFsX2Nvc3QgLyB0b3RhbF9zaGFyZXMgaWYgdG90YWxfc2hhcmVzID4gMCBlbHNlIHRyYWRlWyJwcmljZSJdCg==
+"""虚拟持仓管理(Phase4):模拟买入卖出,验证系统推荐合理性。
+
+- 初始资金: config.portfolio.target_capital (默认100万)
+- 按最新收盘价成交(模拟市价单)
+- 单票仓位上限: config.portfolio.max_position_pct
+- 手续费: 万2.5(0.025%),最低5元
+- 实时计算持仓盈亏
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import logging
+from typing import Any
+
+from ..config import load_config
+from ..db import get_db
+
+log = logging.getLogger(__name__)
+
+COMMISSION_RATE = 0.00025  # 万2.5
+MIN_COMMISSION = 5.0       # 最低5元
+STAMP_TAX_RATE = 0.0005    # 卖出印花税 0.05%(单边收)。提为常量:持仓页的权益曲线
+                           # 回推卖出到账金额时要用同一个费率,否则曲线会高估现金。
+US_FX_RATE = 7.25          # 美元→人民币折算率。虚拟账户统一以人民币计价,
+                           # 美股行情(daily_quotes)是美元,估值/成交/盈亏全部按此折算。
+HK_FX_RATE = 0.92          # 港币→人民币折算率(港股行情为港币计价)。
+
+
+def _market_map() -> dict[str, str]:
+    """股票代码 → 市场(a_share/us),取自 config stock_pool。"""
+    cfg = load_config()
+    return {s["code"]: s.get("market", "a_share") for s in cfg.get("stock_pool", [])}
+
+
+def _fx(code: str) -> float:
+    """该股票的行情币种→人民币折算系数(美股=美元汇率,港股=港币汇率,否则 1)。"""
+    mkt = _market_map().get(code)
+    if mkt == "us":
+        return US_FX_RATE
+    if mkt == "hk":
+        return HK_FX_RATE
+    return 1.0
+
+
+# ---------------------------------------------------------------------------
+# 账户管理
+# ---------------------------------------------------------------------------
+
+def init_account(initial_capital: float | None = None) -> dict:
+    """初始化或获取虚拟账户(幂等)。"""
+    cfg = load_config()
+    capital = initial_capital or cfg["portfolio"]["target_capital"]
+    with get_db() as conn:
+        row = conn.execute("SELECT * FROM virtual_account WHERE id=1").fetchone()
+        if not row:
+            conn.execute(
+                "INSERT INTO virtual_account(id, initial_capital, cash) VALUES(1,?,?)",
+                (capital, capital))
+            conn.commit()
+            row = conn.execute("SELECT * FROM virtual_account WHERE id=1").fetchone()
+    return dict(row)
+
+
+def get_account() -> dict:
+    """获取当前账户状态。"""
+    return init_account()
+
+
+def reset_account(initial_capital: float | None = None) -> dict:
+    """重置账户(清仓 + 恢复初始资金)。"""
+    with get_db() as conn:
+        conn.execute("DELETE FROM virtual_trades")
+        conn.execute("DELETE FROM positions")
+        conn.execute("DELETE FROM virtual_account")
+        conn.commit()
+    return init_account(initial_capital)
+
+
+def adjust_capital(new_capital: float) -> dict:
+    """调整账户资金(保留现有持仓,只改现金差额)。"""
+    if new_capital <= 0:
+        return {"success": False, "message": "资金必须 > 0"}
+    pos = get_positions()
+    market_value = pos["summary"]["total_market_value"]
+    if new_capital < market_value:
+        return {"success": False,
+                "message": f"新资金 ¥{new_capital:,.0f} 不足以覆盖当前持仓市值 ¥{market_value:,.0f}"}
+    with get_db() as conn:
+        cur = conn.execute(
+            "UPDATE virtual_account SET initial_capital=?, cash=cash+?, updated_at=datetime('now') "
+            "WHERE id=1",
+            (new_capital, new_capital - pos["summary"]["total_assets"]))
+        conn.commit()
+        if cur.rowcount == 0:
+            # virtual_account 无 id=1 行(全新库直接调接口):UPDATE 影响 0 行,
+            # 旧代码仍返回"调整成功",误导调用方
+            return {"success": False, "message": "账户未初始化,请先执行 init_account()"}
+    new_pos = get_positions()
+    return {"success": True,
+            "message": f"✅ 资金已调整为 ¥{new_capital:,.0f}(可用现金 ¥{new_pos['summary']['cash']:,.0f})",
+            "account": dict(new_pos["account"]),
+            "summary": new_pos["summary"]}
+
+
+# ---------------------------------------------------------------------------
+# 获取最新价格
+# ---------------------------------------------------------------------------
+
+def _latest_price(code: str) -> float | None:
+    """获取股票最新收盘价。"""
+    with get_db() as conn:
+        row = conn.execute(
+            "SELECT close FROM daily_quotes WHERE code=? ORDER BY trade_date DESC LIMIT 1",
+            (code,)).fetchone()
+    return float(row["close"]) if row else None
+
+
+def _latest_trade_date(code: str) -> str:
+    """获取最新交易日。"""
+    with get_db() as conn:
+        row = conn.execute(
+            "SELECT trade_date FROM daily_quotes WHERE code=? ORDER BY trade_date DESC LIMIT 1",
+            (code,)).fetchone()
+    return row["trade_date"] if row else dt.date.today().isoformat()
+
+
+# ---------------------------------------------------------------------------
+# 持仓计算
+# ---------------------------------------------------------------------------
+
+def get_positions() -> dict:
+    """获取完整持仓状态: {positions: [...], account: {...}, summary: {...}}。"""
+    with get_db() as conn:
+        account = dict(conn.execute("SELECT * FROM virtual_account WHERE id=1").fetchone()
+                       or {"initial_capital": 0, "cash": 0})
+        pos_rows = conn.execute("SELECT * FROM positions ORDER BY code").fetchall()
+
+        # 批量查询所有持仓的最新评分(单次查询,避免 N+1)
+        codes = [p["code"] for p in pos_rows]
+        scores_map: dict[str, dict] = {}
+        if codes:
+            placeholders = ",".join("?" for _ in codes)
+            score_rows = conn.execute(
+                f"SELECT s.code, s.composite, s.signal FROM scores s "
+                f"JOIN (SELECT code, MAX(trade_date) md FROM scores GROUP BY code) t "
+                f"ON s.code=t.code AND s.trade_date=t.md "
+                f"WHERE s.code IN ({placeholders})",
+                codes
+            ).fetchall()
+            scores_map = {r["code"]: {"composite": r["composite"], "signal": r["signal"]}
+                          for r in score_rows}
+
+        # 批量查询股票名称
+        names_map: dict[str, str] = {}
+        if codes:
+            name_rows = conn.execute(
+                f"SELECT code, name FROM stocks WHERE code IN ({placeholders})", codes
+            ).fetchall()
+            names_map = {r["code"]: r["name"] for r in name_rows}
+
+        # 批量查最新两日收盘价(单条窗口函数,替代每股一次 _latest_price + 一次 prev 查询)
+        latest_map: dict[str, float] = {}
+        prev_map: dict[str, float] = {}
+        if codes:
+            quote_rows = conn.execute(
+                f"SELECT code, close, rn FROM (SELECT code, close, "
+                f"ROW_NUMBER() OVER (PARTITION BY code ORDER BY trade_date DESC) rn "
+                f"FROM daily_quotes WHERE code IN ({placeholders})) WHERE rn <= 2",
+                codes,
+            ).fetchall()
+            for r in quote_rows:
+                if r["rn"] == 1:
+                    latest_map[r["code"]] = r["close"]
+                else:
+                    prev_map[r["code"]] = r["close"]
+
+    positions = []
+    total_cost = 0.0
+    total_value = 0.0
+    for p in pos_rows:
+        has_quote = p["code"] in latest_map
+        px = latest_map.get(p["code"]) or p["avg_cost"]
+        fx = _fx(p["code"])
+        # 统一折成人民币:美股行情是美元,成本价也是人民币计价;
+        # 无任何行情记录时回退到成本价(人民币),持仓不得从页面静默消失
+        px_cny = px * fx if has_quote else px
+        cost = p["shares"] * p["avg_cost"]
+        value = p["shares"] * px_cny
+        pnl = value - cost
+        pnl_pct = (px_cny / p["avg_cost"] - 1) * 100 if p["avg_cost"] > 0 else 0
+        total_cost += cost
+        total_value += value
+
+        sc = scores_map.get(p["code"], {})
+        # 昨日收盘价(算当日盈亏)
+        prev_px = prev_map.get(p["code"])
+        daily_pnl = round((px - prev_px) * fx * int(p["shares"]), 2) if px and prev_px else None
+        daily_pct = round((px / prev_px - 1) * 100, 2) if px and prev_px and prev_px > 0 else None
+
+        positions.append({
+            "code": p["code"],
+            "name": names_map.get(p["code"], p["code"]),
+            "shares": int(p["shares"]),
+            "avg_cost": round(p["avg_cost"], 2),
+            "current_price": round(px_cny, 2),
+            "prev_price": round(prev_px * fx, 2) if prev_px else None,
+            "cost_value": round(cost, 2),
+            "market_value": round(value, 2),
+            "pnl": round(pnl, 2),
+            "pnl_pct": round(pnl_pct, 2),
+            "daily_pnl": daily_pnl,
+            "daily_pct": daily_pct,
+            "opened_at": p["opened_at"],
+            "composite": sc.get("composite"),
+            "signal": sc.get("signal"),
+        })
+
+    # 排序:综合评分降序
+    positions.sort(key=lambda p: p.get("composite") or 0, reverse=True)
+
+    total_pnl = total_value - total_cost
+    total_pnl_pct = (total_value / total_cost - 1) * 100 if total_cost > 0 else 0
+
+    summary = {
+        "initial_capital": account["initial_capital"],
+        "cash": round(account["cash"], 2),
+        "total_cost": round(total_cost, 2),
+        "total_market_value": round(total_value, 2),
+        "total_assets": round(account["cash"] + total_value, 2),
+        "total_pnl": round(total_pnl, 2),
+        "total_pnl_pct": round(total_pnl_pct, 2),
+        "position_count": len(positions),
+    }
+    return {"positions": positions, "account": account, "summary": summary}
+
+
+def _get_name(code: str) -> str:
+    with get_db() as conn:
+        row = conn.execute("SELECT name FROM stocks WHERE code=?", (code,)).fetchone()
+    return row["name"] if row else code
+
+
+# ---------------------------------------------------------------------------
+# 买入 / 卖出
+# ---------------------------------------------------------------------------
+
+def _get_position_for(code: str) -> dict | None:
+    """快速查询单只股票持仓(仅供 buy/sell 使用),避免全量 get_positions()。"""
+    with get_db() as conn:
+        row = conn.execute("SELECT * FROM positions WHERE code=?", (code,)).fetchone()
+    if not row:
+        return None
+    p = dict(row)
+    px = _latest_price(code)
+    # 只依赖 positions 表判断是否持仓;无行情时按成本价(人民币)作现价占位,
+    # 否则 buy 会误走 INSERT 分支撞主键、sell 会误报"未持有"
+    px_cny = px * _fx(code) if px is not None else p["avg_cost"]
+    return {
+        "code": p["code"], "shares": int(p["shares"]), "avg_cost": p["avg_cost"],
+        "current_price": round(px_cny, 2),
+        "market_value": round(int(p["shares"]) * px_cny, 2),
+    }
+
+
+def buy(code: str, shares: int, price: float | None = None,
+         note: str = "") -> dict[str, Any]:
+    """模拟买入股票。
+
+    - shares: 买入股数(整百股)
+    - price: None 则按最新收盘价成交
+    """
+    if shares <= 0:
+        return {"success": False, "message": "股数必须 > 0"}
+    if shares % 100 != 0:
+        return {"success": False, "message": "A股必须以整百股(100的倍数)买入"}
+
+    px = price or (_latest_price(code) or 0) * _fx(code)  # 未指定价时按最新收盘,美股×汇率折人民币
+    if px is None or px <= 0:
+        return {"success": False, "message": f"无法获取 {code} 最新价格"}
+
+    cfg = load_config()
+    max_pct = cfg["portfolio"]["max_position_pct"]
+    name = _get_name(code)
+    amount = shares * px
+    commission = max(amount * COMMISSION_RATE, MIN_COMMISSION)
+    total_cost = amount + commission
+
+    # 快速查询(不扫全量持仓)
+    acc = get_account()
+    if acc["cash"] < total_cost:
+        return {"success": False,
+                "message": f"现金不足:需要 ¥{total_cost:,.2f}(含手续费{commission:.2f}),"
+                           f"可用 ¥{acc['cash']:,.2f}"}
+
+    existing = _get_position_for(code)
+    current_value = existing["market_value"] if existing else 0
+    new_value = current_value + amount
+    # 总资产 = 现金 + 全持仓市值(轻量SQL,不走get_positions全流程)
+    with get_db() as conn:
+        rows = conn.execute(
+            "SELECT p.code, p.shares, p.avg_cost, (SELECT close FROM daily_quotes "
+            "WHERE code=p.code ORDER BY trade_date DESC LIMIT 1) as px FROM positions p"
+        ).fetchall()
+    total_market = sum(
+        r["shares"] * (r["px"] * _fx(r["code"]) if r["px"] else r["avg_cost"])
+        for r in rows if r["px"] or r["avg_cost"])
+    total_assets = acc["cash"] + total_market
+    max_allowed = total_assets * max_pct
+    warn_msg = ""
+    if new_value > max_allowed:
+        warn_msg = (f" ⚠️ 仓位 {new_value/max(total_assets,1)*100:.0f}% > 建议上限 {max_pct*100:.0f}%")
+
+    trade_date = _latest_trade_date(code)
+    with get_db() as conn:
+        conn.execute("UPDATE virtual_account SET cash=cash-?, updated_at=datetime('now') "
+                     "WHERE id=1", (total_cost,))
+        conn.execute(
+            "INSERT INTO virtual_trades(code, name, direction, price, shares, amount, "
+            "commission, trade_date, note) VALUES(?,?,?,?,?,?,?,?,?)",
+            (code, name, "buy", px, shares, amount, round(commission, 2), trade_date, note))
+        if existing:
+            new_shares = existing["shares"] + shares
+            new_avg = ((existing["avg_cost"] * existing["shares"] + amount) / new_shares
+                       if new_shares > 0 else px)
+            conn.execute("UPDATE positions SET shares=?, avg_cost=?, opened_at=? WHERE code=?",
+                         (new_shares, round(new_avg, 4), trade_date, code))
+        else:
+            conn.execute("INSERT INTO positions(code, shares, avg_cost, opened_at) VALUES(?,?,?,?)",
+                         (code, shares, round(px, 4), trade_date))
+        conn.commit()
+
+    return {"success": True, "message": f"✅ 买入 {name} {shares}股 @¥{px:.2f},"
+            f"成交 ¥{amount:,.2f},手续费 ¥{commission:.2f}{warn_msg}",
+            "trade": {"code": code, "name": name, "direction": "buy", "price": round(px, 2),
+                      "shares": shares, "amount": round(amount, 2),
+                      "commission": round(commission, 2)}}
+
+
+def sell(code: str, shares: int | None = None, price: float | None = None,
+          note: str = "") -> dict[str, Any]:
+    """模拟卖出股票。
+
+    - shares: None 或 0 则全部卖出
+    - price: None 则按最新收盘价成交
+    """
+    px = price or (_latest_price(code) or 0) * _fx(code)  # 未指定价时按最新收盘,美股×汇率折人民币
+    if px is None or px <= 0:
+        return {"success": False, "message": f"无法获取 {code} 最新价格"}
+
+    name = _get_name(code)
+    existing = _get_position_for(code)
+    if not existing:
+        return {"success": False, "message": f"未持有 {name}({code})"}
+
+    sell_shares = shares if shares and shares > 0 else existing["shares"]
+    if sell_shares > existing["shares"]:
+        return {"success": False, "message": f"卖出股数 {sell_shares} > 持仓 {existing['shares']}"}
+
+    amount = sell_shares * px
+    commission = max(amount * COMMISSION_RATE, MIN_COMMISSION)
+    stamp_tax = amount * STAMP_TAX_RATE  # A股卖出印花税
+    net_amount = amount - commission - stamp_tax
+    realized_pnl = (px - existing["avg_cost"]) * sell_shares
+
+    trade_date = _latest_trade_date(code)
+    with get_db() as conn:
+        conn.execute("UPDATE virtual_account SET cash=cash+?, updated_at=datetime('now') "
+                     "WHERE id=1", (net_amount,))
+        conn.execute(
+            "INSERT INTO virtual_trades(code, name, direction, price, shares, amount, "
+            "commission, trade_date, note) VALUES(?,?,?,?,?,?,?,?,?)",
+            (code, name, "sell", px, sell_shares, amount, round(commission, 2), trade_date,
+             note or f"实现盈亏 ¥{realized_pnl:,.2f}"))
+        remaining = existing["shares"] - sell_shares
+        if remaining <= 0:
+            conn.execute("DELETE FROM positions WHERE code=?", (code,))
+        else:
+            conn.execute("UPDATE positions SET shares=?, opened_at=? WHERE code=?",
+                         (remaining, trade_date, code))
+        conn.commit()
+
+    return {"success": True,
+            "message": f"✅ 卖出 {name} {sell_shares}股 @¥{px:.2f},"
+                       f"到账 ¥{net_amount:,.2f}(手续费{commission:.2f} 印花税{stamp_tax:.2f}),"
+                       f"实现盈亏 ¥{realized_pnl:,.2f}",
+            "trade": {"code": code, "name": name, "direction": "sell", "price": round(px, 2),
+                      "shares": sell_shares, "amount": round(amount, 2),
+                      "commission": round(commission, 2), "stamp_tax": round(stamp_tax, 2),
+                      "realized_pnl": round(realized_pnl, 2)}}
+
+
+# ---------------------------------------------------------------------------
+# 交易历史
+# ---------------------------------------------------------------------------
+
+def trade_history(code: str | None = None, limit: int = 50) -> list[dict]:
+    """获取交易历史,支持按股票筛选。"""
+    with get_db() as conn:
+        if code:
+            rows = conn.execute(
+                "SELECT * FROM virtual_trades WHERE code=? ORDER BY created_at DESC LIMIT ?",
+                (code, limit)).fetchall()
+        else:
+            rows = conn.execute(
+                "SELECT * FROM virtual_trades ORDER BY created_at DESC LIMIT ?",
+                (limit,)).fetchall()
+    return [dict(r) for r in rows]
+
+
+def performance_stats() -> dict:
+    """计算绩效统计:累计收益率、胜率、最大回撤等。"""
+    pos = get_positions()
+    trades = trade_history(limit=1000)
+    sell_trades = [t for t in trades if t["direction"] == "sell"]
+
+    total_realized = sum(
+        (t["price"] - _get_avg_cost_at_trade(t)) * t["shares"]
+        for t in sell_trades
+    )
+
+    win_count = sum(1 for t in sell_trades
+                    if t["price"] > _get_avg_cost_at_trade(t))
+    total_sells = len(sell_trades)
+
+    return {
+        "total_assets": pos["summary"]["total_assets"],
+        "total_pnl": pos["summary"]["total_pnl"],
+        "total_pnl_pct": pos["summary"]["total_pnl_pct"],
+        "initial_capital": pos["summary"]["initial_capital"],
+        "cash": pos["summary"]["cash"],
+        "position_count": pos["summary"]["position_count"],
+        "total_trades": len(trades),
+        "win_rate": round(win_count / total_sells * 100, 1) if total_sells > 0 else None,
+        "realized_pnl": round(total_realized, 2),
+    }
+
+
+def _get_avg_cost_at_trade(trade: dict) -> float:
+    """推算交易时的持仓成本(近似)。"""
+    with get_db() as conn:
+        prev_buys = conn.execute(
+            "SELECT price, shares FROM virtual_trades WHERE code=? AND direction='buy' "
+            "AND created_at <= ? ORDER BY created_at ASC",
+            (trade["code"], trade["created_at"])).fetchall()
+    if not prev_buys:
+        return trade["price"]
+    total_cost = sum(b["price"] * b["shares"] for b in prev_buys)
+    total_shares = sum(b["shares"] for b in prev_buys)
+    return total_cost / total_shares if total_shares > 0 else trade["price"]

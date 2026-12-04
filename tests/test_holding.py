@@ -1,1 +1,93 @@
-IiIi5bu66K6u5oyB5pyJ5pe26Ze05qih5Z2X5rWL6K+V44CCIiIiCgpmcm9tIG1pbmlfYWxhZGRpbi5zY29yaW5nLmhvbGRpbmcgaW1wb3J0IGRyaXZlcl9zdHJ1Y3R1cmUsIHN1Z2dlc3RfaG9sZGluZwoKV0VJR0hUUyA9IHsiZnVuZGFtZW50YWwiOiAwLjMwLCAicG9saWN5IjogMC4yMCwgInNlbnRpbWVudCI6IDAuMTUsICJ0ZWNobmljYWwiOiAwLjE1LCAicmlzayI6IDAuMjB9CgoKZGVmIGRpbXMoZj01MCwgcD01MCwgcz01MCwgdD01MCwgcj03MCk6CiAgICByZXR1cm4geyJmdW5kYW1lbnRhbCI6IGYsICJwb2xpY3kiOiBwLCAic2VudGltZW50IjogcywgInRlY2huaWNhbCI6IHQsICJyaXNrIjogcn0KCgpjbGFzcyBUZXN0RHJpdmVyU3RydWN0dXJlOgogICAgZGVmIHRlc3Rfc2hhcmVzX3N1bV90b19vbmUoc2VsZik6CiAgICAgICAgZHMgPSBkcml2ZXJfc3RydWN0dXJlKGRpbXMoKSwgV0VJR0hUUykKICAgICAgICBhc3NlcnQgYWJzKGRzWyJzbG93X3NoYXJlIl0gKyBkc1siZmFzdF9zaGFyZSJdIC0gMS4wKSA8IDAuMDEKCiAgICBkZWYgdGVzdF9yaXNrX2V4Y2x1ZGVkX2Zyb21fYXR0cmlidXRpb24oc2VsZik6CiAgICAgICAgYSA9IGRyaXZlcl9zdHJ1Y3R1cmUoZGltcyhyPTEwKSwgV0VJR0hUUykKICAgICAgICBiID0gZHJpdmVyX3N0cnVjdHVyZShkaW1zKHI9OTApLCBXRUlHSFRTKQogICAgICAgIGFzc2VydCBhWyJzbG93X3NoYXJlIl0gPT0gYlsic2xvd19zaGFyZSJdCgoKY2xhc3MgVGVzdFN1Z2dlc3RIb2xkaW5nOgogICAgZGVmIHRlc3RfYXZvaWRfc2lnbmFsX21lYW5zX25vX2hvbGRpbmcoc2VsZik6CiAgICAgICAgb3V0ID0gc3VnZ2VzdF9ob2xkaW5nKGRpbXMoKSwgV0VJR0hUUywgIuWbnumBvyIpCiAgICAgICAgYXNzZXJ0IG91dFsiaG9yaXpvbiJdID09ICJub25lIgoKICAgIGRlZiB0ZXN0X3NlbGxfc2lnbmFsX21lYW5zX2V4aXQoc2VsZik6CiAgICAgICAgb3V0ID0gc3VnZ2VzdF9ob2xkaW5nKGRpbXMoKSwgV0VJR0hUUywgIuWNluWHuiIpCiAgICAgICAgYXNzZXJ0IG91dFsiaG9yaXpvbiJdID09ICJub25lIgogICAgICAgIGFzc2VydCBvdXRbImxhYmVsIl0uc3RhcnRzd2l0aCgi5Y2W5Ye6IikKCiAgICBkZWYgdGVzdF93YWl0X3NpZ25hbF93YWl0c19mb3JfYmV0dGVyX3ByaWNlKHNlbGYpOgogICAgICAgIG91dCA9IHN1Z2dlc3RfaG9sZGluZyhkaW1zKGY9ODAsIHA9NzApLCBXRUlHSFRTLCAi562J5b6FIikKICAgICAgICBhc3NlcnQgb3V0WyJob3Jpem9uIl0gPT0gIndhaXQiCiAgICAgICAgYXNzZXJ0ICLnrYnlvoUiIGluIG91dFsibGFiZWwiXQoKICAgIGRlZiB0ZXN0X2Z1bmRhbWVudGFsX2RyaXZlbl9pc19sb25nKHNlbGYpOgogICAgICAgIG91dCA9IHN1Z2dlc3RfaG9sZGluZyhkaW1zKGY9OTAsIHA9ODAsIHM9NDAsIHQ9NDApLCBXRUlHSFRTLCAi5Lmw5YWlIikKICAgICAgICBhc3NlcnQgb3V0WyJob3Jpem9uIl0gPT0gImxvbmciCgogICAgZGVmIHRlc3RfdGVjaG5pY2FsX2RyaXZlbl9pc19zaG9ydChzZWxmKToKICAgICAgICBvdXQgPSBzdWdnZXN0X2hvbGRpbmcoZGltcyhmPTQwLCBwPTQwLCBzPTg1LCB0PTkwKSwgV0VJR0hUUywgIuinguWvnyIpCiAgICAgICAgYXNzZXJ0IG91dFsiaG9yaXpvbiJdID09ICJzaG9ydCIKCiAgICBkZWYgdGVzdF9iYWxhbmNlZF9pc19tZWRpdW0oc2VsZik6CiAgICAgICAgb3V0ID0gc3VnZ2VzdF9ob2xkaW5nKGRpbXMoZj03MCwgcD03MCwgcz03MCwgdD03MCksIFdFSUdIVFMsICLkubDlhaUiKQogICAgICAgIGFzc2VydCBvdXRbImhvcml6b24iXSA9PSAibWVkaXVtIgoKICAgIGRlZiB0ZXN0X2Fsd2F5c19oYXNfZXhpdF9ydWxlcyhzZWxmKToKICAgICAgICBmb3Igc2lnIGluICgi5Lmw5YWlIiwgIuinguWvnyIsICLnrYnlvoUiLCAi5Zue6YG/IiwgIuWNluWHuiIpOgogICAgICAgICAgICBhc3NlcnQgc3VnZ2VzdF9ob2xkaW5nKGRpbXMoKSwgV0VJR0hUUywgc2lnKVsiZXhpdF9ydWxlcyJdCgogICAgZGVmIHRlc3Rfc3RvcF9wcmljZV9mcm9tX3F1b3RlcyhzZWxmKToKICAgICAgICBpbXBvcnQgbnVtcHkgYXMgbnAKICAgICAgICBpbXBvcnQgcGFuZGFzIGFzIHBkCiAgICAgICAgbiA9IDYwCiAgICAgICAgY2xvc2UgPSBwZC5TZXJpZXMobnAubGluc3BhY2UoMTAwLCAxMjAsIG4pKQogICAgICAgIHEgPSBwZC5EYXRhRnJhbWUoeyJjbG9zZSI6IGNsb3NlLCAiaGlnaCI6IGNsb3NlICogMS4wMiwgImxvdyI6IGNsb3NlICogMC45OH0pCiAgICAgICAgb3V0ID0gc3VnZ2VzdF9ob2xkaW5nKGRpbXMoZj04MCwgcD04MCksIFdFSUdIVFMsICLkubDlhaUiLCBxdW90ZXM9cSwgc3RvcF9sb3NzX3BjdD0wLjEyKQogICAgICAgIGxhc3QgPSBmbG9hdChjbG9zZS5pbG9jWy0xXSkKICAgICAgICBhc3NlcnQgb3V0WyJzdG9wX3ByaWNlIl0gaXMgbm90IE5vbmUKICAgICAgICBhc3NlcnQgbGFzdCAqIDAuODUgPCBvdXRbInN0b3BfcHJpY2UiXSA8IGxhc3QKCiAgICBkZWYgdGVzdF9oaWdoX3ZvbF9zdG9wX3Rha2VzX3RoZV9zdHJpY3Rlcl9wcmljZShzZWxmKToKICAgICAgICAiIiLpq5jms6LliqjmoIfnmoQgMsOXQVRSIOWuveS6juWbuuWumuavlOS+i+aXtizlv4Xpobvlj5bmm7TkuKUo5pu06auYKeeahOmCo+S4gOS+p+OAggoKICAgICAgICDov5nph4wgQVRSMTQ9NC4wMCznjrDku7cgMTAg4oaSIOeOsOS7ty0yw5dBVFIgPSAyLjAwKOWbnuaSpCA4MCUpLOWbuuWumuatouaNnyA9IDguODAoMTIlKeOAggogICAgICAgIOaXp+S7o+eggeeUqCBtaW4g5Y+W5YiwIDIuMDAs5oqK5q2i5o2f5pS+5a695LqGIDYuOCDlgI0s5paH5qGI5Y205YaZ552AIuWPluS4pSLjgIIKICAgICAgICDkuIrpnaLpgqPmnaEgdGVzdF9zdG9wX3ByaWNlX2Zyb21fcXVvdGVzIOWvuSBtaW4vbWF4IOmDveiDvemAmui/hyzmipPkuI3liLDov5nkuKrlj43lkJHjgIIKICAgICAgICAiIiIKICAgICAgICBpbXBvcnQgbnVtcHkgYXMgbnAKICAgICAgICBpbXBvcnQgcGFuZGFzIGFzIHBkCiAgICAgICAgZnJvbSBtaW5pX2FsYWRkaW4uc2NvcmluZy51dGlscyBpbXBvcnQgYXRyCiAgICAgICAgY2xvc2UgPSBwZC5TZXJpZXMobnAuZnVsbCg2MCwgMTAuMCkpCiAgICAgICAgcSA9IHBkLkRhdGFGcmFtZSh7ImNsb3NlIjogY2xvc2UsICJoaWdoIjogY2xvc2UgKyAyLjAsICJsb3ciOiBjbG9zZSAtIDIuMH0pCiAgICAgICAgb3V0ID0gc3VnZ2VzdF9ob2xkaW5nKGRpbXMoZj04MCwgcD04MCksIFdFSUdIVFMsICLkubDlhaUiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBxdW90ZXM9cSwgc3RvcF9sb3NzX3BjdD0wLjEyKQogICAgICAgIGxhc3QsIHBjdCA9IDEwLjAsIDAuMTIKICAgICAgICBhID0gZmxvYXQoYXRyKHEsIDE0KS5pbG9jWy0xXSkKICAgICAgICBhc3NlcnQgbGFzdCAtIDIgKiBhIDwgbGFzdCAqICgxIC0gcGN0KSwgIuagt+acrOaehOmAoOWksei0pToyw5dBVFIg5bqU5a695LqO5Zu65a6a5q2i5o2fIgogICAgICAgIGFzc2VydCBvdXRbInN0b3BfcHJpY2UiXSA9PSByb3VuZChsYXN0ICogKDEgLSBwY3QpLCAyKQogICAgICAgIGFzc2VydCBvdXRbInN0b3BfcHJpY2UiXSA+IGxhc3QgLSAyICogYSwgIuWPluWIsOS6huabtOadvueahOmCo+S4gOS+pyIKCiAgICBkZWYgdGVzdF9sb3dfdm9sX3N0b3Bfc3RpbGxfdXNlc190aWdodGVyX2F0cl9zaWRlKHNlbGYpOgogICAgICAgICIiIuS9juazouWKqOaXtiAyw5dBVFIg5q+U5Zu65a6a5q+U5L6L5pu06L+RLOW6lOWPliBBVFIg6YKj5LiA5L6n44CCIiIiCiAgICAgICAgaW1wb3J0IG51bXB5IGFzIG5wCiAgICAgICAgaW1wb3J0IHBhbmRhcyBhcyBwZAogICAgICAgIGNsb3NlID0gcGQuU2VyaWVzKG5wLmZ1bGwoNjAsIDEwLjApKQogICAgICAgIHEgPSBwZC5EYXRhRnJhbWUoeyJjbG9zZSI6IGNsb3NlLCAiaGlnaCI6IGNsb3NlICsgMC4wNSwgImxvdyI6IGNsb3NlIC0gMC4wNX0pCiAgICAgICAgb3V0ID0gc3VnZ2VzdF9ob2xkaW5nKGRpbXMoZj04MCwgcD04MCksIFdFSUdIVFMsICLkubDlhaUiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBxdW90ZXM9cSwgc3RvcF9sb3NzX3BjdD0wLjEyKQogICAgICAgIGFzc2VydCBvdXRbInN0b3BfcHJpY2UiXSA+IDEwLjAgKiAoMSAtIDAuMTIpCg==
+"""建议持有时间模块测试。"""
+
+from mini_aladdin.scoring.holding import driver_structure, suggest_holding
+
+WEIGHTS = {"fundamental": 0.30, "policy": 0.20, "sentiment": 0.15, "technical": 0.15, "risk": 0.20}
+
+
+def dims(f=50, p=50, s=50, t=50, r=70):
+    return {"fundamental": f, "policy": p, "sentiment": s, "technical": t, "risk": r}
+
+
+class TestDriverStructure:
+    def test_shares_sum_to_one(self):
+        ds = driver_structure(dims(), WEIGHTS)
+        assert abs(ds["slow_share"] + ds["fast_share"] - 1.0) < 0.01
+
+    def test_risk_excluded_from_attribution(self):
+        a = driver_structure(dims(r=10), WEIGHTS)
+        b = driver_structure(dims(r=90), WEIGHTS)
+        assert a["slow_share"] == b["slow_share"]
+
+
+class TestSuggestHolding:
+    def test_avoid_signal_means_no_holding(self):
+        out = suggest_holding(dims(), WEIGHTS, "回避")
+        assert out["horizon"] == "none"
+
+    def test_sell_signal_means_exit(self):
+        out = suggest_holding(dims(), WEIGHTS, "卖出")
+        assert out["horizon"] == "none"
+        assert out["label"].startswith("卖出")
+
+    def test_wait_signal_waits_for_better_price(self):
+        out = suggest_holding(dims(f=80, p=70), WEIGHTS, "等待")
+        assert out["horizon"] == "wait"
+        assert "等待" in out["label"]
+
+    def test_fundamental_driven_is_long(self):
+        out = suggest_holding(dims(f=90, p=80, s=40, t=40), WEIGHTS, "买入")
+        assert out["horizon"] == "long"
+
+    def test_technical_driven_is_short(self):
+        out = suggest_holding(dims(f=40, p=40, s=85, t=90), WEIGHTS, "观察")
+        assert out["horizon"] == "short"
+
+    def test_balanced_is_medium(self):
+        out = suggest_holding(dims(f=70, p=70, s=70, t=70), WEIGHTS, "买入")
+        assert out["horizon"] == "medium"
+
+    def test_always_has_exit_rules(self):
+        for sig in ("买入", "观察", "等待", "回避", "卖出"):
+            assert suggest_holding(dims(), WEIGHTS, sig)["exit_rules"]
+
+    def test_stop_price_from_quotes(self):
+        import numpy as np
+        import pandas as pd
+        n = 60
+        close = pd.Series(np.linspace(100, 120, n))
+        q = pd.DataFrame({"close": close, "high": close * 1.02, "low": close * 0.98})
+        out = suggest_holding(dims(f=80, p=80), WEIGHTS, "买入", quotes=q, stop_loss_pct=0.12)
+        last = float(close.iloc[-1])
+        assert out["stop_price"] is not None
+        assert last * 0.85 < out["stop_price"] < last
+
+    def test_high_vol_stop_takes_the_stricter_price(self):
+        """高波动标的 2×ATR 宽于固定比例时,必须取更严(更高)的那一侧。
+
+        这里 ATR14=4.00,现价 10 → 现价-2×ATR = 2.00(回撤 80%),固定止损 = 8.80(12%)。
+        旧代码用 min 取到 2.00,把止损放宽了 6.8 倍,文案却写着"取严"。
+        上面那条 test_stop_price_from_quotes 对 min/max 都能通过,抓不到这个反向。
+        """
+        import numpy as np
+        import pandas as pd
+        from mini_aladdin.scoring.utils import atr
+        close = pd.Series(np.full(60, 10.0))
+        q = pd.DataFrame({"close": close, "high": close + 2.0, "low": close - 2.0})
+        out = suggest_holding(dims(f=80, p=80), WEIGHTS, "买入",
+                              quotes=q, stop_loss_pct=0.12)
+        last, pct = 10.0, 0.12
+        a = float(atr(q, 14).iloc[-1])
+        assert last - 2 * a < last * (1 - pct), "样本构造失败:2×ATR 应宽于固定止损"
+        assert out["stop_price"] == round(last * (1 - pct), 2)
+        assert out["stop_price"] > last - 2 * a, "取到了更松的那一侧"
+
+    def test_low_vol_stop_still_uses_tighter_atr_side(self):
+        """低波动时 2×ATR 比固定比例更近,应取 ATR 那一侧。"""
+        import numpy as np
+        import pandas as pd
+        close = pd.Series(np.full(60, 10.0))
+        q = pd.DataFrame({"close": close, "high": close + 0.05, "low": close - 0.05})
+        out = suggest_holding(dims(f=80, p=80), WEIGHTS, "买入",
+                              quotes=q, stop_loss_pct=0.12)
+        assert out["stop_price"] > 10.0 * (1 - 0.12)

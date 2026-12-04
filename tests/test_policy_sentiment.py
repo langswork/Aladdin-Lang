@@ -1,1 +1,68 @@
-IiIi5pS/562W6Z2iL+iIhuaDhemdouaJk+WIhuWHveaVsOehruWumuaAp+a1i+ivleOAgiIiIgoKaW1wb3J0IGRhdGV0aW1lIGFzIGR0Cgpmcm9tIG1pbmlfYWxhZGRpbi5zY29yaW5nLnBvbGljeSBpbXBvcnQgc2NvcmVfcG9saWN5CmZyb20gbWluaV9hbGFkZGluLnNjb3Jpbmcuc2VudGltZW50IGltcG9ydCBzY29yZV9zZW50aW1lbnQKClRPREFZID0gZHQuZGF0ZSgyMDI2LCA3LCA0KQoKCmRlZiBldihkYXlzX2FnbzogaW50LCB0ZXh0OiBzdHIpOgogICAgcmV0dXJuIHsicHViX2RhdGUiOiAoVE9EQVkgLSBkdC50aW1lZGVsdGEoZGF5cz1kYXlzX2FnbykpLmlzb2Zvcm1hdCgpLAogICAgICAgICAgICAidGl0bGUiOiAiIiwgInJhd190ZXh0IjogdGV4dH0KCgpjbGFzcyBUZXN0UG9saWN5U2NvcmU6CiAgICBkZWYgdGVzdF9ub19ldmVudHNfdW5hdmFpbGFibGUoc2VsZik6CiAgICAgICAgb3V0ID0gc2NvcmVfcG9saWN5KFtdLCBbIuS6uuW3peaZuuiDvSJdLCBbXSwgVE9EQVkpCiAgICAgICAgYXNzZXJ0IG91dFsiYXZhaWxhYmxlIl0gaXMgRmFsc2UKCiAgICBkZWYgdGVzdF9rZXl3b3JkX2hpdHNfcmFpc2Vfc2NvcmUoc2VsZik6CiAgICAgICAgb3V0ID0gc2NvcmVfcG9saWN5KFtldigxLCAi5aSn5Yqb5Y+R5bGV5Lq65bel5pm66IO95LiO566X5Yqb5Z+656GA6K6+5pa9IildLCBbIuS6uuW3peaZuuiDvSIsICLnrpflipsiXSwgW10sIFRPREFZKQogICAgICAgIGFzc2VydCBvdXRbImF2YWlsYWJsZSJdIGFuZCBvdXRbInNjb3JlIl0gPiA1MAoKICAgIGRlZiB0ZXN0X25lZ2F0aXZlX2tleXdvcmRfbG93ZXJzKHNlbGYpOgogICAgICAgIGJhc2UgPSBzY29yZV9wb2xpY3koW2V2KDEsICLmma7pgJrmlrDpl7siKV0sIFsi5Lq65bel5pm66IO9Il0sIFtdLCBUT0RBWSkKICAgICAgICBuZWcgPSBzY29yZV9wb2xpY3koW2V2KDEsICLlr7nljYrlr7zkvZPlrp7mlr3lh7rlj6PnrqHliLYiKV0sIFsi5Lq65bel5pm66IO9Il0sIFsi5Ye65Y+j566h5Yi2Il0sIFRPREFZKQogICAgICAgIGFzc2VydCBuZWdbInNjb3JlIl0gPCBiYXNlWyJzY29yZSJdCgogICAgZGVmIHRlc3RfdGltZV9kZWNheShzZWxmKToKICAgICAgICByZWNlbnQgPSBzY29yZV9wb2xpY3koW2V2KDEsICLkurrlt6Xmmbrog70iKV0sIFsi5Lq65bel5pm66IO9Il0sIFtdLCBUT0RBWSkKICAgICAgICBvbGQgPSBzY29yZV9wb2xpY3koW2V2KDYwLCAi5Lq65bel5pm66IO9IildLCBbIuS6uuW3peaZuuiDvSJdLCBbXSwgVE9EQVkpCiAgICAgICAgYXNzZXJ0IHJlY2VudFsic2NvcmUiXSA+IG9sZFsic2NvcmUiXQoKICAgIGRlZiB0ZXN0X3Blcl9ldmVudF9oaXRfY2FwKHNlbGYpOgogICAgICAgIHNwYW0gPSBzY29yZV9wb2xpY3koW2V2KDEsICLkurrlt6Xmmbrog70iICogMTAwKV0sIFsi5Lq65bel5pm66IO9Il0sIFtdLCBUT0RBWSkKICAgICAgICBmaXZlID0gc2NvcmVfcG9saWN5KFtldigxLCAi5Lq65bel5pm66IO9IiAqIDUpXSwgWyLkurrlt6Xmmbrog70iXSwgW10sIFRPREFZKQogICAgICAgIGFzc2VydCBzcGFtWyJzY29yZSJdID09IGZpdmVbInNjb3JlIl0gICMg5Y2V56+H5LiK6ZmQNeasoeWRveS4rSzliLfor43ml6DmlYgKCiAgICBkZWYgdGVzdF9zYXR1cmF0aW9uX2JlbG93X2NlaWxpbmcoc2VsZik6CiAgICAgICAgbWFueSA9IFtldihpICUgNywgIuS6uuW3peaZuuiDveS4juWkp+aooeWei+eul+WKm+W7uuiuviIgKiAzKSBmb3IgaSBpbiByYW5nZSgyMDApXQogICAgICAgIG91dCA9IHNjb3JlX3BvbGljeShtYW55LCBbIuS6uuW3peaZuuiDvSIsICLlpKfmqKHlnosiLCAi566X5YqbIl0sIFtdLCBUT0RBWSkKICAgICAgICBhc3NlcnQgb3V0WyJzY29yZSJdIDw9IDk1LjAgICMg6L656ZmF6YCS5YePLOS4jemhtua7oTEwMAoKCmRlZiBuZXdzKGRheXNfYWdvOiBpbnQsIGxhYmVsOiBzdHIpOgogICAgcmV0dXJuIHsicHViX2RhdGUiOiAoVE9EQVkgLSBkdC50aW1lZGVsdGEoZGF5cz1kYXlzX2FnbykpLmlzb2Zvcm1hdCgpLCAibGFiZWwiOiBsYWJlbH0KCgpjbGFzcyBUZXN0U2VudGltZW50U2NvcmU6CiAgICBkZWYgdGVzdF9ub19uZXdzX3VuYXZhaWxhYmxlKHNlbGYpOgogICAgICAgIGFzc2VydCBzY29yZV9zZW50aW1lbnQoW10sIFRPREFZKVsiYXZhaWxhYmxlIl0gaXMgRmFsc2UKCiAgICBkZWYgdGVzdF9wb3NpdGl2ZV9iZWF0c19uZWdhdGl2ZShzZWxmKToKICAgICAgICBwb3MgPSBzY29yZV9zZW50aW1lbnQoW25ld3MoaSAlIDEwLCAicG9zaXRpdmUiKSBmb3IgaSBpbiByYW5nZSgxMCldLCBUT0RBWSkKICAgICAgICBuZWcgPSBzY29yZV9zZW50aW1lbnQoW25ld3MoaSAlIDEwLCAibmVnYXRpdmUiKSBmb3IgaSBpbiByYW5nZSgxMCldLCBUT0RBWSkKICAgICAgICBhc3NlcnQgcG9zWyJzY29yZSJdID4gbmVnWyJzY29yZSJdCgogICAgZGVmIHRlc3RfYWxsX25ldXRyYWxfbmVhcl81MChzZWxmKToKICAgICAgICBvdXQgPSBzY29yZV9zZW50aW1lbnQoW25ld3MoaSAlIDE0LCAibmV1dHJhbCIpIGZvciBpIGluIHJhbmdlKDIwKV0sIFRPREFZKQogICAgICAgIGFzc2VydCAzNSA8PSBvdXRbInNjb3JlIl0gPD0gNjUKCiAgICBkZWYgdGVzdF9uZWdhdGl2ZV9zdXJnZV9wZW5hbGl6ZWQoc2VsZik6CiAgICAgICAgIyAzMOWkqemHjOWJjTIz5aSp5rKh5paw6Ze7LOi/kTflpKnlpKfph4/otJ/pnaIgLT4g54Ot5bqm5byC5bi45pS+6YePK+i0n+mdouS4u+WvvAogICAgICAgIGl0ZW1zID0gW25ld3MoaSAlIDcsICJuZWdhdGl2ZSIpIGZvciBpIGluIHJhbmdlKDMwKV0KICAgICAgICBvdXQgPSBzY29yZV9zZW50aW1lbnQoaXRlbXMsIFRPREFZKQogICAgICAgIGFzc2VydCBvdXRbImRldGFpbCJdWyJoZWF0X3Njb3JlIl0gPT0gMjAuMAogICAgICAgIGFzc2VydCBvdXRbInNjb3JlIl0gPCA0MAo=
+"""政策面/舆情面打分函数确定性测试。"""
+
+import datetime as dt
+
+from mini_aladdin.scoring.policy import score_policy
+from mini_aladdin.scoring.sentiment import score_sentiment
+
+TODAY = dt.date(2026, 7, 4)
+
+
+def ev(days_ago: int, text: str):
+    return {"pub_date": (TODAY - dt.timedelta(days=days_ago)).isoformat(),
+            "title": "", "raw_text": text}
+
+
+class TestPolicyScore:
+    def test_no_events_unavailable(self):
+        out = score_policy([], ["人工智能"], [], TODAY)
+        assert out["available"] is False
+
+    def test_keyword_hits_raise_score(self):
+        out = score_policy([ev(1, "大力发展人工智能与算力基础设施")], ["人工智能", "算力"], [], TODAY)
+        assert out["available"] and out["score"] > 50
+
+    def test_negative_keyword_lowers(self):
+        base = score_policy([ev(1, "普通新闻")], ["人工智能"], [], TODAY)
+        neg = score_policy([ev(1, "对半导体实施出口管制")], ["人工智能"], ["出口管制"], TODAY)
+        assert neg["score"] < base["score"]
+
+    def test_time_decay(self):
+        recent = score_policy([ev(1, "人工智能")], ["人工智能"], [], TODAY)
+        old = score_policy([ev(60, "人工智能")], ["人工智能"], [], TODAY)
+        assert recent["score"] > old["score"]
+
+    def test_per_event_hit_cap(self):
+        spam = score_policy([ev(1, "人工智能" * 100)], ["人工智能"], [], TODAY)
+        five = score_policy([ev(1, "人工智能" * 5)], ["人工智能"], [], TODAY)
+        assert spam["score"] == five["score"]  # 单篇上限5次命中,刷词无效
+
+    def test_saturation_below_ceiling(self):
+        many = [ev(i % 7, "人工智能与大模型算力建设" * 3) for i in range(200)]
+        out = score_policy(many, ["人工智能", "大模型", "算力"], [], TODAY)
+        assert out["score"] <= 95.0  # 边际递减,不顶满100
+
+
+def news(days_ago: int, label: str):
+    return {"pub_date": (TODAY - dt.timedelta(days=days_ago)).isoformat(), "label": label}
+
+
+class TestSentimentScore:
+    def test_no_news_unavailable(self):
+        assert score_sentiment([], TODAY)["available"] is False
+
+    def test_positive_beats_negative(self):
+        pos = score_sentiment([news(i % 10, "positive") for i in range(10)], TODAY)
+        neg = score_sentiment([news(i % 10, "negative") for i in range(10)], TODAY)
+        assert pos["score"] > neg["score"]
+
+    def test_all_neutral_near_50(self):
+        out = score_sentiment([news(i % 14, "neutral") for i in range(20)], TODAY)
+        assert 35 <= out["score"] <= 65
+
+    def test_negative_surge_penalized(self):
+        # 30天里前23天没新闻,近7天大量负面 -> 热度异常放量+负面主导
+        items = [news(i % 7, "negative") for i in range(30)]
+        out = score_sentiment(items, TODAY)
+        assert out["detail"]["heat_score"] == 20.0
+        assert out["score"] < 40

@@ -1,1 +1,8 @@
-ewogICJwZXJtaXNzaW9ucyI6IHsKICAgICJhbGxvdyI6IFsKICAgICAgIkJhc2godXYgcnVuOiopIiwKICAgICAgIkJhc2goZ2l0OiopIgogICAgXQogIH0KfQo=
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run:*)",
+      "Bash(git:*)"
+    ]
+  }
+}

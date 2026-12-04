@@ -1,1 +1,40 @@
-IiIi5bu66K6u5Y2V5qih5Z2X5rWL6K+V44CCIiIiCgppbXBvcnQgZGF0ZXRpbWUgYXMgZHQKCmltcG9ydCBudW1weSBhcyBucAppbXBvcnQgcGFuZGFzIGFzIHBkCgpmcm9tIG1pbmlfYWxhZGRpbi5leGVjdXRpb24uc3VnZ2VzdCBpbXBvcnQgYnVpbGRfc3VnZ2VzdGlvbgoKVE9EQVkgPSBkdC5kYXRlKDIwMjYsIDcsIDQpCgoKZGVmIG1ha2VfcXVvdGVzKG49NjAsIGNsb3NlMD0xMDAuMCwgYW1vdW50PTVlOCk6CiAgICBybmcgPSBucC5yYW5kb20uZGVmYXVsdF9ybmcoMTEpCiAgICBjbG9zZSA9IGNsb3NlMCAqIG5wLmN1bXByb2QoMSArIHJuZy5ub3JtYWwoMC4wMDEsIDAuMDEsIG4pKQogICAgcmV0dXJuIHBkLkRhdGFGcmFtZSh7ImNsb3NlIjogY2xvc2UsICJoaWdoIjogY2xvc2UgKiAxLjAyLCAibG93IjogY2xvc2UgKiAwLjk4LAogICAgICAgICAgICAgICAgICAgICAgICAgImFtb3VudCI6IFthbW91bnRdICogbn0pCgoKY2xhc3MgVGVzdEJ1aWxkU3VnZ2VzdGlvbjoKICAgIGRlZiB0ZXN0X2Jhc2ljX2ZpZWxkcyhzZWxmKToKICAgICAgICBzID0gYnVpbGRfc3VnZ2VzdGlvbigiMDAwMDAxIiwgbWFrZV9xdW90ZXMoKSwgMV8wMDBfMDAwLCAwLjE1LCB0b2RheT1UT0RBWSkKICAgICAgICBhc3NlcnQgc1siZGlyZWN0aW9uIl0gPT0gImJ1eSIKICAgICAgICBhc3NlcnQgc1sicHJpY2VfbG93Il0gPCBzWyJsYXN0X2Nsb3NlIl0gPCBzWyJwcmljZV9oaWdoIl0KICAgICAgICBhc3NlcnQgc1sic3RvcF9sb3NzIl0gPCBzWyJsYXN0X2Nsb3NlIl0KICAgICAgICBhc3NlcnQgYWJzKHN1bShzWyJiYXRjaGVzIl0pIC0gc1sicG9zaXRpb25fcGN0Il0pIDwgMWUtNgogICAgICAgIGFzc2VydCBzWyJ2YWxpZF91bnRpbCJdID09ICIyMDI2LTA3LTA5IgoKICAgIGRlZiB0ZXN0X3N0b3BfbG9zc19mbG9vcihzZWxmKToKICAgICAgICBzID0gYnVpbGRfc3VnZ2VzdGlvbigiMDAwMDAxIiwgbWFrZV9xdW90ZXMoKSwgMV8wMDBfMDAwLCAwLjE1LCBzdG9wX2xvc3NfcGN0PTAuMTIsIHRvZGF5PVRPREFZKQogICAgICAgIGFzc2VydCBzWyJzdG9wX2xvc3MiXSA+PSByb3VuZChzWyJsYXN0X2Nsb3NlIl0gKiAwLjg4IC0gMC4wMSwgMikKCiAgICBkZWYgdGVzdF9saXF1aWRpdHlfY2FwKHNlbGYpOgogICAgICAgICMg5pel5Z2H5oiQ5Lqk6aKd5LuFMTAw5LiHLDIlw5cz5om5PTbkuIcgPDwgMTUl5LuT5L2NKDE15LiHKSAtPiDku5PkvY3ooqvkuIvosIMKICAgICAgICBzID0gYnVpbGRfc3VnZ2VzdGlvbigiMDAwMDAxIiwgbWFrZV9xdW90ZXMoYW1vdW50PTFlNiksIDFfMDAwXzAwMCwgMC4xNSwgdG9kYXk9VE9EQVkpCiAgICAgICAgYXNzZXJ0IHNbInBvc2l0aW9uX3BjdCJdIDwgMC4xNQogICAgICAgIGFzc2VydCBzWyJub3RlIl0gaXMgbm90IE5vbmUKCiAgICBkZWYgdGVzdF9zaG9ydF9oaXN0b3J5X3JldHVybnNfbm9uZShzZWxmKToKICAgICAgICBhc3NlcnQgYnVpbGRfc3VnZ2VzdGlvbigiMDAwMDAxIiwgbWFrZV9xdW90ZXMobj01KSwgMV8wMDBfMDAwLCAwLjE1KSBpcyBOb25lCg==
+"""建议单模块测试。"""
+
+import datetime as dt
+
+import numpy as np
+import pandas as pd
+
+from mini_aladdin.execution.suggest import build_suggestion
+
+TODAY = dt.date(2026, 7, 4)
+
+
+def make_quotes(n=60, close0=100.0, amount=5e8):
+    rng = np.random.default_rng(11)
+    close = close0 * np.cumprod(1 + rng.normal(0.001, 0.01, n))
+    return pd.DataFrame({"close": close, "high": close * 1.02, "low": close * 0.98,
+                         "amount": [amount] * n})
+
+
+class TestBuildSuggestion:
+    def test_basic_fields(self):
+        s = build_suggestion("000001", make_quotes(), 1_000_000, 0.15, today=TODAY)
+        assert s["direction"] == "buy"
+        assert s["price_low"] < s["last_close"] < s["price_high"]
+        assert s["stop_loss"] < s["last_close"]
+        assert abs(sum(s["batches"]) - s["position_pct"]) < 1e-6
+        assert s["valid_until"] == "2026-07-09"
+
+    def test_stop_loss_floor(self):
+        s = build_suggestion("000001", make_quotes(), 1_000_000, 0.15, stop_loss_pct=0.12, today=TODAY)
+        assert s["stop_loss"] >= round(s["last_close"] * 0.88 - 0.01, 2)
+
+    def test_liquidity_cap(self):
+        # 日均成交额仅100万,2%×3批=6万 << 15%仓位(15万) -> 仓位被下调
+        s = build_suggestion("000001", make_quotes(amount=1e6), 1_000_000, 0.15, today=TODAY)
+        assert s["position_pct"] < 0.15
+        assert s["note"] is not None
+
+    def test_short_history_returns_none(self):
+        assert build_suggestion("000001", make_quotes(n=5), 1_000_000, 0.15) is None

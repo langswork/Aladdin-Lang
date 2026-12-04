@@ -1,1 +1,122 @@
-IiIiTExNIFByb21wdCDmqKHmnb8oUGhhc2UxOiBBbnRocm9waWMgRmluYW5jaWFsIFNlcnZpY2VzIHNraWxsIC0+IHByb21wdCDmj5Dngrwp44CCCgrmr4/kuKrlh73mlbDlr7nlupTkuIDkuKogc2tpbGwg5Lit55qE5pa55rOV6K66LOS6p+WHuue7k+aehOWMliBwcm9tcHQg5L6bIExMTSDlkI7nq6/osIPnlKjjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQganNvbgoKCmRlZiBzZWN0b3Jfb3ZlcnZpZXcoc2VjdG9yX25hbWU6IHN0ciwgY29tcGFuaWVzOiBsaXN0W2RpY3RdLAogICAgICAgICAgICAgICAgICAgIG1hcmtldF9kYXRhOiBkaWN0IHwgTm9uZSA9IE5vbmUpIC0+IHN0cjoKICAgICIiIuihjOS4mua3seW6puWIhuaekCBwcm9tcHQo5Y+C6ICDIHNlY3Rvci1vdmVydmlldyBTS0lMTC5tZCBTdGVwIDEtNinjgIIKCiAgICBjb21wYW5pZXM6IFt7Y29kZSwgbmFtZSwgc2VjdG9yLCByZXZlbnVlX3lveSwgZ3Jvc3NfbWFyZ2luLCByZF9pbnRlbnNpdHksIC4uLn1dCiAgICAiIiIKICAgIHJldHVybiBmIiIi5L2g5pivIEEg6IKh6KGM5Lia56CU56m25ZGY44CC6K+35Li6IntzZWN0b3JfbmFtZX0i5p2/5Z2X5pKw5YaZ6KGM5Lia5rex5bqm5YiG5p6Q44CCCgojIyBTdGVwIDE6IOihjOS4muamguWGtQotIOW4guWcuuinhOaooeS4juWinumVvyhUQU0s6L+RM+W5tCBDQUdSLOmihOa1i+WinumAnykKLSDooYzkuJrnu5PmnoQo6ZuG5Lit5bqm44CB5Lu35YC86ZO+44CB5ZWG5Lia5qih5byPKQotIOi/m+WFpeWjgeWekijotYTph5HjgIHmioDmnK/jgIHnm5HnrqHjgIHnvZHnu5zmlYjlupQpCgojIyBTdGVwIDI6IOWFs+mUrui2i+WKvwotIDMtNSDkuKrplb/mnJ/otovlir8v6aG66aOOCi0g5Li76KaB6aOO6ZmpL+mAhumjjgotIOaKgOacr+mioOimhuWboOe0oAotIOaUv+etluebkeeuoeWKqOaAgQoKIyMgU3RlcCAzOiDnq57kuonmoLzlsYAK5Z+65LqO5Lul5LiL5YWs5Y+45pWw5o2u5p6E5bu656ue5LqJ5YiG5p6QOgoKe2pzb24uZHVtcHMoY29tcGFuaWVzLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKX0KCuihpeWFheW4guWcuuaVsOaNrjoge2pzb24uZHVtcHMobWFya2V0X2RhdGEgb3Ige30sIGVuc3VyZV9hc2NpaT1GYWxzZSl9CgojIyBTdGVwIDQ6IOS8sOWAvOiDjOaZrwotIOadv+Wdl+W9k+WJjeS8sOWAvOawtOW5s+WPiuWOhuWPsuWMuumXtAotIOS8sOWAvOa6ouS7ty/mipjku7fpqbHliqjlm6DntKAKLSDov5HmnJ/lubbotK3kuqTmmJPlgI3mlbDlj4LogIMKCiMjIFN0ZXAgNTog5oqV6LWE5ZCr5LmJCi0g6aOO6ZmpL+WbnuaKpeacgOS9s+WMuuWfn+WcqOWTqj8KLSDlk6rkupvkuLvpopjog73pgJrov4for6Xmnb/lnZfooajovr4/Ci0g5p2/5Z2X5YWz6ZSu5LqJ6K66KOWkmiB2cyDnqbrorrrngrkpCgrlj6rov5Tlm57kuIDkuKogSlNPTizmoLzlvI86Cnt7InNlY3RvciI6ICIuLi4iLCAidGFtIjogIi4uLiIsICJjYWdyXzN5IjogIi4uLiIsICJzdHJ1Y3R1cmUiOiB7ey4uLn19LAogICJ0cmVuZHMiOiBbInQxIiwidDIiLCJ0MyJdLCAiaGVhZHdpbmRzIjogWyJoMSIsImgyIl0sCiAgImNvbXBldGl0aXZlX21hcCI6IFt7eyJjb2RlIjoiLi4uIiwicG9zaXRpb24iOiIuLi4iLCJtb2F0IjoiLi4uIiwic2hhcmVfZXN0aW1hdGUiOiIuLi4ifX1dLAogICJ2YWx1YXRpb25fY29udGV4dCI6ICLkuIDlj6Xor53mgLvnu5MiLAogICJpbnZlc3RtZW50X2ltcGxpY2F0aW9ucyI6IHt7ImJlc3Rfcmlza19yZXdhcmQiOiAiLi4uIiwgImtleV9kZWJhdGVzIjogWyIuLi4iXX19LAogICJ0b3BfcGlja3MiOiBbImNvZGUxIiwiY29kZTIiLCJjb2RlMyJdLAogICJvbmVfbGluZV90aGVzaXMiOiAi5LiA5Y+l6K+d6KGM5Lia5Li76aKY5Yik5patIn19CiIiIgoKCmRlZiBjb21wZXRpdGl2ZV9wb3NpdGlvbihjb21wYW55OiBkaWN0LCBwZWVyczogbGlzdFtkaWN0XSkgLT4gc3RyOgogICAgIiIi56ue5LqJ5a6a5L2N5YiG5p6QIHByb21wdCjlj4LogIMgY29tcGV0aXRpdmUtYW5hbHlzaXMgU0tJTEwubWQgZnJhbWV3b3JrcynjgIIKCiAgICBjb21wYW55OiB7Y29kZSwgbmFtZSwgc2VjdG9yLCByZXZlbnVlX3lveSwgZ3Jvc3NfbWFyZ2luLCByZF9pbnRlbnNpdHksIG1hcmtldF9jYXB9CiAgICBwZWVyczog5ZCM57qn5YWs5Y+45YiX6KGoCiAgICAiIiIKICAgIHJldHVybiBmIiIi5L2g5pivIEEg6IKh56ue5LqJ562W55Wl5YiG5p6Q5biI44CC6K+E5Lyw5Lul5LiL5YWs5Y+455qE56ue5LqJ5a6a5L2N44CCCgojIyDnm67moIflhazlj7gKe2pzb24uZHVtcHMoY29tcGFueSwgZW5zdXJlX2FzY2lpPUZhbHNlKX0KCiMjIOWQjOi1m+mBk+WvueaJiwp7anNvbi5kdW1wcyhwZWVycywgZW5zdXJlX2FzY2lpPUZhbHNlKX0KCuivt+aMieS7peS4i+e7tOW6puivhOS8sDoKCjEuICoq5biC5Zy65Lu96aKd5LiO5Zyw5L2NKioo6aKG5a+86ICFL+aMkeaImOiAhS/liKnln7opCjIuICoq5oqk5Z+O5rKz57G75Z6LKioo5oqA5pyv5aOB5Z6SL+WTgeeJjC/nvZHnu5zmlYjlupQv6KeE5qih57uP5rWOL+ebkeeuoeWjgeWekikKMy4gKirnq57kuonln7rnoYAqKijku7fmoLznq57kuokgdnMg5Lqn5ZOB5beu5byC5YyWIHZzIOacjeWKoei0qOmHjykKNC4gKirov5HmnJ/liqjmgIEqKijku73pop3lj5jljJbjgIHmlrDkuqflk4HjgIHlubbotK0pCjUuICoqU1dPVCDnroDmnpAqKgoK5Y+q6L+U5Zue5LiA5LiqIEpTT046Cnt7InBvc2l0aW9uIjogImxlYWRlcnxjaGFsbGVuZ2VyfG5pY2hlIiwgIm1vYXRfdHlwZSI6ICJ0ZWNofGJyYW5kfG5ldHdvcmt8c2NhbGV8cmVndWxhdG9yeSIsCiAgIm1vYXRfc3RyZW5ndGgiOiAwLTEwMCwgIm1hcmtldF9zaGFyZV9yYW5rIjogMS0xMCwKICAiY29tcGV0aXRpdmVfYWR2YW50YWdlIjogIuS4gOWPpeivnSIsICJzd290Ijoge3sic3RyZW5ndGhzIjpbXSwid2Vha25lc3NlcyI6W10sIm9wcG9ydHVuaXRpZXMiOltdLCJ0aHJlYXRzIjpbXX19LAogICJwb3NpdGlvbl9zY29yZSI6IDAtMTAwLCAiZGlzcnVwdGlvbl9yaXNrIjogImxvd3xtZWRpdW18aGlnaCJ9fQoiIiIKCgpkZWYgbW9ybmluZ19ub3RlKHNjb3Jlc19kaWZmOiBsaXN0W2RpY3RdLCBjYXRhbHlzdHNfdG9kYXk6IGxpc3RbZGljdF0sCiAgICAgICAgICAgICAgICAgbmV3c19oaWdobGlnaHRzOiBsaXN0W2RpY3RdKSAtPiBzdHI6CiAgICAiIiLmmajkvJrnroDmiqUgcHJvbXB0KOWPguiAgyBtb3JuaW5nLW5vdGUgU0tJTEwubWQp44CCIiIiCiAgICByZXR1cm4gZiIiIuS9oOaYryBBIOiCoeS6pOaYk+WPsOetlueVpeW4iOOAguivt+eUn+aIkOS7iuaXpeaZqOS8mueugOaKpeOAggoKIyMg5YmN5pel6K+E5YiG5Y+Y5YqoCntqc29uLmR1bXBzKHNjb3Jlc19kaWZmLCBlbnN1cmVfYXNjaWk9RmFsc2UpfQoKIyMg5LuK5pel5YKs5YyW5YmCCntqc29uLmR1bXBzKGNhdGFseXN0c190b2RheSwgZW5zdXJlX2FzY2lpPUZhbHNlKX0KCiMjIOmHjeimgeaWsOmXuwp7anNvbi5kdW1wcyhuZXdzX2hpZ2hsaWdodHMsIGVuc3VyZV9hc2NpaT1GYWxzZSl9CgrmoLzlvI8o57qv5paH5pysLOS+myBNYXJrZG93biDmuLLmn5MpOgoKIyDmmajkvJrnroDmiqUgLSBb5pel5pyfXQoKIyMg5biC5Zy654Sm54K5ClsyLTMg5Y+l6K+d5oC757uT5LuK5pel5pyA6YeN6KaB55qE5biC5Zy65Yqo5oCBXQoKIyMg6K+E5YiG5byC5YqoCnwg5Luj56CBIHwg5ZCN56ewIHwg5Y+Y5YqoIHwg5paw5L+h5Y+3IHwg5Y6f5ZugIHwKW+ivhOWIhuWPmOWKqCA+NSDliIbnmoTogqHnpahdCgojIyDku4rml6XlgqzljJbliYIKfCDml7bpl7QgfCDmoIfnmoQgfCDkuovku7YgfCDlvbHlk40gfApb5LuK5aSpL+aYjuWkqeeahOWCrOWMluWJguS6i+S7tl0KCiMjIOmHjeeCueWFs+azqAotIFvpnIDopoHnibnliKvnlZnmhI/nmoTogqHnpajlkoznkIbnlLEgMy01IOadoV0KCiMjIOmjjumZqeaPkOekugpb6ZyA6KaB6K2m5oOV55qE6aOO6Zmp5L+h5Y+3XQoiIiIK
+"""LLM Prompt 模板(Phase1: Anthropic Financial Services skill -> prompt 提炼)。
+
+每个函数对应一个 skill 中的方法论,产出结构化 prompt 供 LLM 后端调用。
+"""
+
+from __future__ import annotations
+
+import json
+
+
+def sector_overview(sector_name: str, companies: list[dict],
+                    market_data: dict | None = None) -> str:
+    """行业深度分析 prompt(参考 sector-overview SKILL.md Step 1-6)。
+
+    companies: [{code, name, sector, revenue_yoy, gross_margin, rd_intensity, ...}]
+    """
+    return f"""你是 A 股行业研究员。请为"{sector_name}"板块撰写行业深度分析。
+
+## Step 1: 行业概况
+- 市场规模与增长(TAM,近3年 CAGR,预测增速)
+- 行业结构(集中度、价值链、商业模式)
+- 进入壁垒(资金、技术、监管、网络效应)
+
+## Step 2: 关键趋势
+- 3-5 个长期趋势/顺风
+- 主要风险/逆风
+- 技术颠覆因素
+- 政策监管动态
+
+## Step 3: 竞争格局
+基于以下公司数据构建竞争分析:
+
+{json.dumps(companies, ensure_ascii=False, indent=2)}
+
+补充市场数据: {json.dumps(market_data or {}, ensure_ascii=False)}
+
+## Step 4: 估值背景
+- 板块当前估值水平及历史区间
+- 估值溢价/折价驱动因素
+- 近期并购交易倍数参考
+
+## Step 5: 投资含义
+- 风险/回报最佳区域在哪?
+- 哪些主题能通过该板块表达?
+- 板块关键争论(多 vs 空论点)
+
+只返回一个 JSON,格式:
+{{"sector": "...", "tam": "...", "cagr_3y": "...", "structure": {{...}},
+  "trends": ["t1","t2","t3"], "headwinds": ["h1","h2"],
+  "competitive_map": [{{"code":"...","position":"...","moat":"...","share_estimate":"..."}}],
+  "valuation_context": "一句话总结",
+  "investment_implications": {{"best_risk_reward": "...", "key_debates": ["..."]}},
+  "top_picks": ["code1","code2","code3"],
+  "one_line_thesis": "一句话行业主题判断"}}
+"""
+
+
+def competitive_position(company: dict, peers: list[dict]) -> str:
+    """竞争定位分析 prompt(参考 competitive-analysis SKILL.md frameworks)。
+
+    company: {code, name, sector, revenue_yoy, gross_margin, rd_intensity, market_cap}
+    peers: 同级公司列表
+    """
+    return f"""你是 A 股竞争策略分析师。评估以下公司的竞争定位。
+
+## 目标公司
+{json.dumps(company, ensure_ascii=False)}
+
+## 同赛道对手
+{json.dumps(peers, ensure_ascii=False)}
+
+请按以下维度评估:
+
+1. **市场份额与地位**(领导者/挑战者/利基)
+2. **护城河类型**(技术壁垒/品牌/网络效应/规模经济/监管壁垒)
+3. **竞争基础**(价格竞争 vs 产品差异化 vs 服务质量)
+4. **近期动态**(份额变化、新产品、并购)
+5. **SWOT 简析**
+
+只返回一个 JSON:
+{{"position": "leader|challenger|niche", "moat_type": "tech|brand|network|scale|regulatory",
+  "moat_strength": 0-100, "market_share_rank": 1-10,
+  "competitive_advantage": "一句话", "swot": {{"strengths":[],"weaknesses":[],"opportunities":[],"threats":[]}},
+  "position_score": 0-100, "disruption_risk": "low|medium|high"}}
+"""
+
+
+def morning_note(scores_diff: list[dict], catalysts_today: list[dict],
+                 news_highlights: list[dict]) -> str:
+    """晨会简报 prompt(参考 morning-note SKILL.md)。"""
+    return f"""你是 A 股交易台策略师。请生成今日晨会简报。
+
+## 前日评分变动
+{json.dumps(scores_diff, ensure_ascii=False)}
+
+## 今日催化剂
+{json.dumps(catalysts_today, ensure_ascii=False)}
+
+## 重要新闻
+{json.dumps(news_highlights, ensure_ascii=False)}
+
+格式(纯文本,供 Markdown 渲染):
+
+# 晨会简报 - [日期]
+
+## 市场焦点
+[2-3 句话总结今日最重要的市场动态]
+
+## 评分异动
+| 代码 | 名称 | 变动 | 新信号 | 原因 |
+[评分变动 >5 分的股票]
+
+## 今日催化剂
+| 时间 | 标的 | 事件 | 影响 |
+[今天/明天的催化剂事件]
+
+## 重点关注
+- [需要特别留意的股票和理由 3-5 条]
+
+## 风险提示
+[需要警惕的风险信号]
+"""

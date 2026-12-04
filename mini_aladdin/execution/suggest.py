@@ -1,1 +1,61 @@
-IiIi5bu66K6u5Y2V55Sf5oiQKOmcgOaxguaWh+aho+esrCAxMSDoioIs5bu66K6u5Y2V5qih5byPLOS4jeWvueaOpeWunuebmCnjgIIKCuS/oeWPt+S4uiLkubDlhaUi5pe255Sf5oiQ57uT5p6E5YyW5Lmw5YWl5o+Q56S6OgotIOW7uuiuruS7t+agvOWMuumXtDrmnIDmlrDmlLbnm5ggwrEgMC41w5dBVFIxNCjml6XlhoXml6AgVldBUCDmlbDmja4s55SoIEFUUiDku6PnkIbms6LliqjljLrpl7QpCi0g5bu66K6u5LuT5L2NOuS4jei2hei/hyBjb25maWcg5Y2V56Wo5LiK6ZmQLOS4lOWPl+a1geWKqOaAp+e6puadnyjljZXml6Xlu7rku5Mg4omkIOaXpeWdh+aIkOS6pOminTIlKQotIOWIhuaJueiuoeWIkjrph5HlrZfloZQgNDAlIC8gMzAlIC8gMzAlCi0g5q2i5o2f5Lu3OuS4juaMgeacieacn+W7uuiuruS4gOiHtCjnjrDku7ctMsOXQVRSIOS4juWbuuWumuatouaNn+avlOS+i+WPluS4pSkK5omA5pyJ5bu66K6u6aG757uP5Lq65bel56Gu6K6kLOezu+e7n+S4jeS4i+WNleOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBkYXRldGltZSBhcyBkdAoKaW1wb3J0IHBhbmRhcyBhcyBwZAoKZnJvbSAuLnNjb3JpbmcudXRpbHMgaW1wb3J0IGF0cgpmcm9tIC52aXJ0dWFsX3BvcnRmb2xpbyBpbXBvcnQgX2Z4CgpCQVRDSF9QTEFOID0gKDAuNCwgMC4zLCAwLjMpClZBTElEX0RBWVMgPSA1ICAjIOW7uuiuruWNleacieaViOacnyjoh6rnhLbml6UpCgoKZGVmIGJ1aWxkX3N1Z2dlc3Rpb24oY29kZTogc3RyLCBxdW90ZXM6IHBkLkRhdGFGcmFtZSwKICAgICAgICAgICAgICAgICAgICAgdGFyZ2V0X2NhcGl0YWw6IGZsb2F0LCBtYXhfcG9zaXRpb25fcGN0OiBmbG9hdCwKICAgICAgICAgICAgICAgICAgICAgc3RvcF9sb3NzX3BjdDogZmxvYXQgPSAwLjEyLAogICAgICAgICAgICAgICAgICAgICB0b2RheTogZHQuZGF0ZSB8IE5vbmUgPSBOb25lKSAtPiBkaWN0IHwgTm9uZToKICAgICIiInF1b3Rlczog5Y2H5bqP5pel57q/LOmcgOWQqyBoaWdoL2xvdy9jbG9zZS9hbW91bnQs6Iez5bCRMTXmoLnjgIIiIiIKICAgIGlmIGxlbihxdW90ZXMpIDwgMTU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGNsb3NlID0gZmxvYXQocXVvdGVzWyJjbG9zZSJdLmlsb2NbLTFdKQogICAgYSA9IGF0cihxdW90ZXMsIDE0KS5pbG9jWy0xXQogICAgaWYgcGQuaXNuYShhKSBvciBjbG9zZSA8PSAwOgogICAgICAgIHJldHVybiBOb25lCiAgICBhID0gZmxvYXQoYSkKCiAgICAjIOa1geWKqOaAp+e6puadnzrljZXml6XkubDlhaXkuI3otoXov4cyMOaXpeWdh+aIkOS6pOmineeahDIlLOWIhjPmibkgLT4g5Y+v5a6557qz5LuT5L2NCiAgICBwb3NpdGlvbl9wY3QgPSBtYXhfcG9zaXRpb25fcGN0CiAgICBsaXFfbm90ZSA9IE5vbmUKICAgIGF2Z19hbW91bnQgPSBmbG9hdChxdW90ZXNbImFtb3VudCJdLnRhaWwoMjApLm1lYW4oKSkgaWYgImFtb3VudCIgaW4gcXVvdGVzLmNvbHVtbnMgZWxzZSBOb25lCiAgICBpZiBhdmdfYW1vdW50IGFuZCBhdmdfYW1vdW50ID4gMDoKICAgICAgICBtYXhfZGFpbHlfeXVhbiA9IGF2Z19hbW91bnQgKiBfZngoY29kZSkgKiAwLjAyCiAgICAgICAgY2FwX3BjdCA9IG1heF9kYWlseV95dWFuICogbGVuKEJBVENIX1BMQU4pIC8gdGFyZ2V0X2NhcGl0YWwKICAgICAgICBpZiBjYXBfcGN0IDwgcG9zaXRpb25fcGN0OgogICAgICAgICAgICBwb3NpdGlvbl9wY3QgPSByb3VuZChjYXBfcGN0LCA0KQogICAgICAgICAgICBsaXFfbm90ZSA9ICLlj5fmtYHliqjmgKfnuqbmnZ8s5bu66K6u5LuT5L2N55Sx5LiK6ZmQ5LiL6LCDIgoKICAgIHN0b3AgPSByb3VuZChtYXgoY2xvc2UgLSAyICogYSwgY2xvc2UgKiAoMSAtIHN0b3BfbG9zc19wY3QpKSwgMikKICAgIHRvZGF5ID0gdG9kYXkgb3IgZHQuZGF0ZS50b2RheSgpCiAgICByZXR1cm4gewogICAgICAgICJkaXJlY3Rpb24iOiAiYnV5IiwKICAgICAgICAicHJpY2VfbG93Ijogcm91bmQoY2xvc2UgLSAwLjUgKiBhLCAyKSwKICAgICAgICAicHJpY2VfaGlnaCI6IHJvdW5kKGNsb3NlICsgMC41ICogYSwgMiksCiAgICAgICAgImxhc3RfY2xvc2UiOiByb3VuZChjbG9zZSwgMiksCiAgICAgICAgInBvc2l0aW9uX3BjdCI6IHJvdW5kKHBvc2l0aW9uX3BjdCwgNCksCiAgICAgICAgImJhdGNoZXMiOiBbcm91bmQocG9zaXRpb25fcGN0ICogYiwgNCkgZm9yIGIgaW4gQkFUQ0hfUExBTl0sCiAgICAgICAgInN0b3BfbG9zcyI6IHN0b3AsCiAgICAgICAgInZhbGlkX3VudGlsIjogKHRvZGF5ICsgZHQudGltZWRlbHRhKGRheXM9VkFMSURfREFZUykpLmlzb2Zvcm1hdCgpLAogICAgICAgICJub3RlIjogbGlxX25vdGUsCiAgICAgICAgImRpc2NsYWltZXIiOiAi5bu66K6u5Y2V5LuF5L6b56CU56m25Y+C6ICDLOmhu+S6uuW3peehruiupCzkuI3mnoTmiJDmipXotYTlu7rorq4iLAogICAgfQo=
+"""建议单生成(需求文档第 11 节,建议单模式,不对接实盘)。
+
+信号为"买入"时生成结构化买入提示:
+- 建议价格区间:最新收盘 ± 0.5×ATR14(日内无 VWAP 数据,用 ATR 代理波动区间)
+- 建议仓位:不超过 config 单票上限,且受流动性约束(单日建仓 ≤ 日均成交额2%)
+- 分批计划:金字塔 40% / 30% / 30%
+- 止损价:与持有期建议一致(现价-2×ATR 与固定止损比例取严)
+所有建议须经人工确认,系统不下单。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+
+import pandas as pd
+
+from ..scoring.utils import atr
+from .virtual_portfolio import _fx
+
+BATCH_PLAN = (0.4, 0.3, 0.3)
+VALID_DAYS = 5  # 建议单有效期(自然日)
+
+
+def build_suggestion(code: str, quotes: pd.DataFrame,
+                     target_capital: float, max_position_pct: float,
+                     stop_loss_pct: float = 0.12,
+                     today: dt.date | None = None) -> dict | None:
+    """quotes: 升序日线,需含 high/low/close/amount,至少15根。"""
+    if len(quotes) < 15:
+        return None
+    close = float(quotes["close"].iloc[-1])
+    a = atr(quotes, 14).iloc[-1]
+    if pd.isna(a) or close <= 0:
+        return None
+    a = float(a)
+
+    # 流动性约束:单日买入不超过20日均成交额的2%,分3批 -> 可容纳仓位
+    position_pct = max_position_pct
+    liq_note = None
+    avg_amount = float(quotes["amount"].tail(20).mean()) if "amount" in quotes.columns else None
+    if avg_amount and avg_amount > 0:
+        max_daily_yuan = avg_amount * _fx(code) * 0.02
+        cap_pct = max_daily_yuan * len(BATCH_PLAN) / target_capital
+        if cap_pct < position_pct:
+            position_pct = round(cap_pct, 4)
+            liq_note = "受流动性约束,建议仓位由上限下调"
+
+    stop = round(max(close - 2 * a, close * (1 - stop_loss_pct)), 2)
+    today = today or dt.date.today()
+    return {
+        "direction": "buy",
+        "price_low": round(close - 0.5 * a, 2),
+        "price_high": round(close + 0.5 * a, 2),
+        "last_close": round(close, 2),
+        "position_pct": round(position_pct, 4),
+        "batches": [round(position_pct * b, 4) for b in BATCH_PLAN],
+        "stop_loss": stop,
+        "valid_until": (today + dt.timedelta(days=VALID_DAYS)).isoformat(),
+        "note": liq_note,
+        "disclaimer": "建议单仅供研究参考,须人工确认,不构成投资建议",
+    }

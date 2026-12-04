@@ -1,1 +1,37 @@
-IiIicG9saWN5Lm1pc3NpbmdfZGF0ZXMg5Zue5aGr5pel5pyf6YCJ5oupKOe6r+WHveaVsCnmtYvor5XjgIIiIiIKCmltcG9ydCBkYXRldGltZSBhcyBkdAoKZnJvbSBtaW5pX2FsYWRkaW4uZGF0YS5wb2xpY3kgaW1wb3J0IG1pc3NpbmdfZGF0ZXMKClRPREFZID0gZHQuZGF0ZSgyMDI2LCA5LCAxOCkKCgpkZWYgZChvZmZzZXQ6IGludCkgLT4gc3RyOgogICAgcmV0dXJuIChUT0RBWSAtIGR0LnRpbWVkZWx0YShkYXlzPW9mZnNldCkpLmlzb2Zvcm1hdCgpCgoKZGVmIHRlc3RfYWxsX21pc3NpbmdfcmVndWxhcl93aW5kb3dfdGhlbl9jYXBwZWRfYmFja2ZpbGwoKToKICAgICMg5bqT5YWo56m6OuW4uOinhCA3IOWkqSArIOWbnuWhq+S4iumZkCA1IOWkqSjmnIDov5HkvJjlhYgpCiAgICBvdXQgPSBtaXNzaW5nX2RhdGVzKHNldCgpLCBUT0RBWSkKICAgIGFzc2VydCBvdXQgPT0gW2QoaSkgZm9yIGkgaW4gcmFuZ2UoMSwgMTMpXQoKCmRlZiB0ZXN0X2dhcF9iZXlvbmRfcmVndWxhcl93aW5kb3dfZ2V0c19iYWNrZmlsbGVkKCk6CiAgICAjIOW4uOinhOeql+WPo+W3sua7oSzmm7Tml6nnmoTnqbrmoaPpnaDlm57loavooaUs5LiU5q+P6L2u5bCB6aG2CiAgICBleGlzdGluZyA9IHtkKGkpIGZvciBpIGluIHJhbmdlKDEsIDgpfQogICAgb3V0ID0gbWlzc2luZ19kYXRlcyhleGlzdGluZywgVE9EQVkpCiAgICBhc3NlcnQgb3V0ID09IFtkKGkpIGZvciBpIGluIHJhbmdlKDgsIDEzKV0KCgpkZWYgdGVzdF9yZWd1bGFyX21pc3NpbmdfY29tZXNfYmVmb3JlX2JhY2tmaWxsKCk6CiAgICAjIOW4uOinhOeql+WPo+e8uiBkMjvlm57loavnqpflj6MgZDgvZDkg57y644CBZDEwL2QxMSDlt7LmnIkKICAgIGV4aXN0aW5nID0ge2QoMSksIGQoMyksIGQoNCksIGQoNSksIGQoNiksIGQoNyl9IHwge2QoMTApLCBkKDExKX0KICAgIG91dCA9IG1pc3NpbmdfZGF0ZXMoZXhpc3RpbmcsIFRPREFZKQogICAgYXNzZXJ0IG91dCA9PSBbZCgyKSwgZCg4KSwgZCg5KSwgZCgxMiksIGQoMTMpLCBkKDE0KV0KCgpkZWYgdGVzdF9iYWNrZmlsbF9jYXBfemVyb19kaXNhYmxlc19iYWNrZmlsbCgpOgogICAgZXhpc3RpbmcgPSB7ZChpKSBmb3IgaSBpbiByYW5nZSgxLCA4KX0KICAgIG91dCA9IG1pc3NpbmdfZGF0ZXMoZXhpc3RpbmcsIFRPREFZLCBiYWNrZmlsbF9wZXJfcnVuPTApCiAgICBhc3NlcnQgb3V0ID09IFtdCg==
+"""policy.missing_dates 回填日期选择(纯函数)测试。"""
+
+import datetime as dt
+
+from mini_aladdin.data.policy import missing_dates
+
+TODAY = dt.date(2026, 9, 18)
+
+
+def d(offset: int) -> str:
+    return (TODAY - dt.timedelta(days=offset)).isoformat()
+
+
+def test_all_missing_regular_window_then_capped_backfill():
+    # 库全空:常规 7 天 + 回填上限 5 天(最近优先)
+    out = missing_dates(set(), TODAY)
+    assert out == [d(i) for i in range(1, 13)]
+
+
+def test_gap_beyond_regular_window_gets_backfilled():
+    # 常规窗口已满,更早的空档靠回填补,且每轮封顶
+    existing = {d(i) for i in range(1, 8)}
+    out = missing_dates(existing, TODAY)
+    assert out == [d(i) for i in range(8, 13)]
+
+
+def test_regular_missing_comes_before_backfill():
+    # 常规窗口缺 d2;回填窗口 d8/d9 缺、d10/d11 已有
+    existing = {d(1), d(3), d(4), d(5), d(6), d(7)} | {d(10), d(11)}
+    out = missing_dates(existing, TODAY)
+    assert out == [d(2), d(8), d(9), d(12), d(13), d(14)]
+
+
+def test_backfill_cap_zero_disables_backfill():
+    existing = {d(i) for i in range(1, 8)}
+    out = missing_dates(existing, TODAY, backfill_per_run=0)
+    assert out == []

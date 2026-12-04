@@ -1,1 +1,63 @@
-IiIi6IKh5oGv546H5Y+j5b6E44CC57qv5Ye95pWwLOS4jeS+nei1liBwYW5kYXMgLyBha3NoYXJl44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgoKZGVmIG5vcm1hbGl6ZV9kaXZpZGVuZF95aWVsZChyYXc6IGZsb2F0IHwgTm9uZSkgLT4gZmxvYXQgfCBOb25lOgogICAgIiIi5oqKIHlmaW5hbmNlIGRpdmlkZW5kWWllbGQg5b2S5LiA5oiQ55m+5YiG5pWw44CCCgogICAgeWZpbmFuY2UgMS43IOeahCBpbmZvWydkaXZpZGVuZFlpZWxkJ10g5bey57uP5piv55m+5YiG5pWwKOW+rui9r+WOn+Wni+WAvCAwLjgwLAogICAg5pen5Luj56CB5YaNIMOXMTAwIOWFpeW6k+aIkCA4MCUs5bm26Kem5Y+R6IKh5oGv6Zm36Zix5ZCm5YazKeOAguabtOaXqeeahOeJiOacrOaYr+Wwj+aVsCgwLjAwOCA9IDAuOCUp44CCCiAgICDliKTliKs6CiAgICAgIHJhdyA+IDE1ICDihpIg5bey6KKr5aSa5LmYIDEwMCzpmaTlm57ljrso5pys5rGg5rKh5pyJ55yf5a6e6IKh5oGv546H6LaF6L+HIDE1JSDnmoTmoIfnmoQpCiAgICAgIHJhdyA+IDEgICDihpIg5bey57uP5piv55m+5YiG5pWwCiAgICAgIDAuMTUgPCByYXcgPD0gMSDihpIg5oyJ55m+5YiG5pWw5L+d55WZKDAuODAgPSAwLjgwJTvlsI/mlbDlj6PlvoTnmoQgMC4xNSDlt7LmmK8gMTUlKQogICAgICByYXcgPD0gMC4xNSDihpIg5pen54mI5bCP5pWwLMOXMTAwCiAgICAiIiIKICAgIGlmIHJhdyBpcyBOb25lOgogICAgICAgIHJldHVybiBOb25lCiAgICB0cnk6CiAgICAgICAgcmF3ID0gZmxvYXQocmF3KQogICAgZXhjZXB0IChUeXBlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgIHJldHVybiBOb25lCiAgICBpZiByYXcgIT0gcmF3IG9yIHJhdyA8IDA6ICAjIE5hTgogICAgICAgIHJldHVybiBOb25lCiAgICBpZiByYXcgPiAxNToKICAgICAgICByZXR1cm4gcm91bmQocmF3IC8gMTAwLjAsIDIpCiAgICBpZiByYXcgPiAwLjE1OgogICAgICAgIHJldHVybiByb3VuZChyYXcsIDIpCiAgICByZXR1cm4gcm91bmQocmF3ICogMTAwLjAsIDIpCgoKZGVmIGRpdmlkZW5kX3BlcmlvZHMoeWVhcjogaW50LCBtb250aDogaW50KSAtPiBsaXN0W3N0cl06CiAgICAiIiLmnIDov5HlrozmlbTotKLlubTnmoTlubTmiqXjgIHkuK3miqUs5Yqg5LiK5pys5bm05Lit5oql44CCNSDmnIjotbflubTmiqXlraPlt7Lov4cs55So5LiK5LiA5bm044CCIiIiCiAgICBmeSA9IHllYXIgLSAxIGlmIG1vbnRoID49IDUgZWxzZSB5ZWFyIC0gMgogICAgcmV0dXJuIFtmIntmeX0tMTItMzEiLCBmIntmeX0tMDYtMzAiLCBmIntmeSArIDF9LTA2LTMwIl0KCgpkZWYgdHJhaWxpbmdfZHBzKHBsYW5zOiBsaXN0W2RpY3RdLCBwZXJpb2RzOiBsaXN0W3N0cl0pIC0+IGZsb2F0IHwgTm9uZToKICAgICIiIuaKiuS4nOi0ouWIhue6ouaWueahiOaUtuaIkOavj+iCoeiCoeWIqeOAggoKICAgIHBsYW5zOiBbe3JlcG9ydF9kYXRlLCBwcmV0YXhfcGVyXzEwLCBwcm9ncmVzc31d44CCcHJldGF4X3Blcl8xMCDmmK/mr48gMTAg6IKh5rS+IFgg5YWD44CCCiAgICDlkIzkuIDmiqXlkYrmnJ/kvJjlhYjjgIzlrp7mlr3liIbphY3jgI0s5ZCm5YiZ55So6aKE5qGI44CC5LiJ5pyf55u45YqgLOS4jeaKiuW5tOaKpea8j+aOieOAggogICAgIiIiCiAgICBjaG9zZW46IGRpY3Rbc3RyLCB0dXBsZVtpbnQsIGZsb2F0XV0gPSB7fQogICAgZm9yIHBsYW4gaW4gcGxhbnM6CiAgICAgICAgcmQgPSBzdHIocGxhbi5nZXQoInJlcG9ydF9kYXRlIikgb3IgIiIpWzoxMF0KICAgICAgICBpZiByZCBub3QgaW4gcGVyaW9kczoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBwcmV0YXggPSBwbGFuLmdldCgicHJldGF4X3Blcl8xMCIpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBwcmV0YXggPSBmbG9hdChwcmV0YXgpCiAgICAgICAgZXhjZXB0IChUeXBlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIHByZXRheCAhPSBwcmV0YXggb3IgcHJldGF4IDw9IDA6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgcHJvZ3Jlc3MgPSBzdHIocGxhbi5nZXQoInByb2dyZXNzIikgb3IgIiIpCiAgICAgICAgcmFuayA9IDIgaWYgIuWunuaWvSIgaW4gcHJvZ3Jlc3MgZWxzZSAxCiAgICAgICAgcHJldiA9IGNob3Nlbi5nZXQocmQpCiAgICAgICAgaWYgcHJldiBpcyBOb25lIG9yIHJhbmsgPj0gcHJldlswXToKICAgICAgICAgICAgY2hvc2VuW3JkXSA9IChyYW5rLCBwcmV0YXggLyAxMC4wKQogICAgaWYgbm90IGNob3NlbjoKICAgICAgICByZXR1cm4gTm9uZQogICAgcmV0dXJuIHJvdW5kKHN1bSh2IGZvciBfLCB2IGluIGNob3Nlbi52YWx1ZXMoKSksIDQpCg==
+"""股息率口径。纯函数,不依赖 pandas / akshare。"""
+
+from __future__ import annotations
+
+
+def normalize_dividend_yield(raw: float | None) -> float | None:
+    """把 yfinance dividendYield 归一成百分数。
+
+    yfinance 1.7 的 info['dividendYield'] 已经是百分数(微软原始值 0.80,
+    旧代码再 ×100 入库成 80%,并触发股息陷阱否决)。更早的版本是小数(0.008 = 0.8%)。
+    判别:
+      raw > 15  → 已被多乘 100,除回去(本池没有真实股息率超过 15% 的标的)
+      raw > 1   → 已经是百分数
+      0.15 < raw <= 1 → 按百分数保留(0.80 = 0.80%;小数口径的 0.15 已是 15%)
+      raw <= 0.15 → 旧版小数,×100
+    """
+    if raw is None:
+        return None
+    try:
+        raw = float(raw)
+    except (TypeError, ValueError):
+        return None
+    if raw != raw or raw < 0:  # NaN
+        return None
+    if raw > 15:
+        return round(raw / 100.0, 2)
+    if raw > 0.15:
+        return round(raw, 2)
+    return round(raw * 100.0, 2)
+
+
+def dividend_periods(year: int, month: int) -> list[str]:
+    """最近完整财年的年报、中报,加上本年中报。5 月起年报季已过,用上一年。"""
+    fy = year - 1 if month >= 5 else year - 2
+    return [f"{fy}-12-31", f"{fy}-06-30", f"{fy + 1}-06-30"]
+
+
+def trailing_dps(plans: list[dict], periods: list[str]) -> float | None:
+    """把东财分红方案收成每股股利。
+
+    plans: [{report_date, pretax_per_10, progress}]。pretax_per_10 是每 10 股派 X 元。
+    同一报告期优先「实施分配」,否则用预案。三期相加,不把年报漏掉。
+    """
+    chosen: dict[str, tuple[int, float]] = {}
+    for plan in plans:
+        rd = str(plan.get("report_date") or "")[:10]
+        if rd not in periods:
+            continue
+        pretax = plan.get("pretax_per_10")
+        try:
+            pretax = float(pretax)
+        except (TypeError, ValueError):
+            continue
+        if pretax != pretax or pretax <= 0:
+            continue
+        progress = str(plan.get("progress") or "")
+        rank = 2 if "实施" in progress else 1
+        prev = chosen.get(rd)
+        if prev is None or rank >= prev[0]:
+            chosen[rd] = (rank, pretax / 10.0)
+    if not chosen:
+        return None
+    return round(sum(v for _, v in chosen.values()), 4)

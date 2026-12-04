@@ -1,1 +1,36 @@
-IiIiTExNIOi/lOWbniBKU09OIOWuuemUmeino+aekChfc2FmZV9qc29uX3BhcnNlKeehruWumuaAp+a1i+ivleOAggoK5qC45b+D5aWR57qmOuino+aekOWksei0peW/hemhu+aKmyBWYWx1ZUVycm9yLOe7neS4jei/lOWbniLkuK3mgKc1MOWIhiLlhZzlupXigJTigJQK5YWc5bqV5YC85Lya6KKrIENhY2hlZFNjb3JlciDlhpnlhaUgbGxtX3Njb3JlcyDnvJPlrZjmsLjkuYXlm7rljJYs5rGh5p+T5ZCO57ut5omA5pyJ6YeN6LeR44CCCiIiIgoKaW1wb3J0IHB5dGVzdAoKZnJvbSBtaW5pX2FsYWRkaW4ubGxtLmRlZXBzZWVrX3Njb3JlciBpbXBvcnQgX3NhZmVfanNvbl9wYXJzZQoKCmRlZiB0ZXN0X3BsYWluX2pzb24oKToKICAgIGQgPSBfc2FmZV9qc29uX3BhcnNlKCd7InNjb3JlIjogODAsICJsYWJlbCI6ICJwb3NpdGl2ZSIsICJjb25maWRlbmNlIjogMC45LCAicmVhc29uIjogIuWIqeWlvSJ9JykKICAgIGFzc2VydCBkWyJzY29yZSJdID09IDgwIGFuZCBkWyJsYWJlbCJdID09ICJwb3NpdGl2ZSIKCgpkZWYgdGVzdF9qc29uX2luX21hcmtkb3duX2NvZGVfZmVuY2UoKToKICAgIHJhdyA9ICdgYGBqc29uXG57InNjb3JlIjogNjAsICJsYWJlbCI6ICJuZXV0cmFsIiwgImNvbmZpZGVuY2UiOiAwLjgsICJyZWFzb24iOiAi5Lit5oCnIn1cbmBgYCcKICAgIGQgPSBfc2FmZV9qc29uX3BhcnNlKHJhdykKICAgIGFzc2VydCBkWyJzY29yZSJdID09IDYwCgoKZGVmIHRlc3RfanNvbl93aXRoX3N1cnJvdW5kaW5nX3RleHQoKToKICAgIHJhdyA9ICflpb3nmoQs5Lul5LiL5piv6K+E5YiG57uT5p6cOlxueyJzY29yZSI6IDQwLCAibGFiZWwiOiAibmVnYXRpdmUiLCAiY29uZmlkZW5jZSI6IDAuNywgInJlYXNvbiI6ICLliKnnqboifScKICAgIGQgPSBfc2FmZV9qc29uX3BhcnNlKHJhdykKICAgIGFzc2VydCBkWyJzY29yZSJdID09IDQwIGFuZCBkWyJsYWJlbCJdID09ICJuZWdhdGl2ZSIKCgpkZWYgdGVzdF9nYXJiYWdlX3JhaXNlc19pbnN0ZWFkX29mX25ldXRyYWxfZmFsbGJhY2soKToKICAgIHdpdGggcHl0ZXN0LnJhaXNlcyhWYWx1ZUVycm9yKToKICAgICAgICBfc2FmZV9qc29uX3BhcnNlKCLmirHmrYks5oiR5peg5rOV5a6M5oiQ6L+Z5Liq5Lu75Yqh44CCIikKCgpkZWYgdGVzdF9lbXB0eV9zdHJpbmdfcmFpc2VzKCk6CiAgICB3aXRoIHB5dGVzdC5yYWlzZXMoVmFsdWVFcnJvcik6CiAgICAgICAgX3NhZmVfanNvbl9wYXJzZSgiIikK
+"""LLM 返回 JSON 容错解析(_safe_json_parse)确定性测试。
+
+核心契约:解析失败必须抛 ValueError,绝不返回"中性50分"兜底——
+兜底值会被 CachedScorer 写入 llm_scores 缓存永久固化,污染后续所有重跑。
+"""
+
+import pytest
+
+from mini_aladdin.llm.deepseek_scorer import _safe_json_parse
+
+
+def test_plain_json():
+    d = _safe_json_parse('{"score": 80, "label": "positive", "confidence": 0.9, "reason": "利好"}')
+    assert d["score"] == 80 and d["label"] == "positive"
+
+
+def test_json_in_markdown_code_fence():
+    raw = '```json\n{"score": 60, "label": "neutral", "confidence": 0.8, "reason": "中性"}\n```'
+    d = _safe_json_parse(raw)
+    assert d["score"] == 60
+
+
+def test_json_with_surrounding_text():
+    raw = '好的,以下是评分结果:\n{"score": 40, "label": "negative", "confidence": 0.7, "reason": "利空"}'
+    d = _safe_json_parse(raw)
+    assert d["score"] == 40 and d["label"] == "negative"
+
+
+def test_garbage_raises_instead_of_neutral_fallback():
+    with pytest.raises(ValueError):
+        _safe_json_parse("抱歉,我无法完成这个任务。")
+
+
+def test_empty_string_raises():
+    with pytest.raises(ValueError):
+        _safe_json_parse("")

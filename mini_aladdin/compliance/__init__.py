@@ -1,1 +1,3 @@
-IiIi5ZCI6KeE5qOA5p+l5qih5Z2XKOmcgOaxguaWh+aho+esrCA5IOiKginjgIIiIiIKCmZyb20gLmNoZWNrcyBpbXBvcnQgcnVuX2NoZWNrcyAgIyBub3FhOiBGNDAxCg==
+"""合规检查模块(需求文档第 9 节)。"""
+
+from .checks import run_checks  # noqa: F401

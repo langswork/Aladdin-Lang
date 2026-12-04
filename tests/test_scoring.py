@@ -1,1 +1,206 @@
-IiIi5omT5YiG5Ye95pWw56Gu5a6a5oCn5rWL6K+VKOS4jeiuv+mXrue9kee7nCxMTE0g55SoIG1vY2sp44CCIiIiCgppbXBvcnQgbnVtcHkgYXMgbnAKaW1wb3J0IHBhbmRhcyBhcyBwZAppbXBvcnQgcHl0ZXN0Cgpmcm9tIG1pbmlfYWxhZGRpbi5zY29yaW5nLmNvbXBvc2l0ZSBpbXBvcnQgKGNvbXBvc2l0ZV9zY29yZV9hdmFpbGFibGUgYXMgY29tcG9zaXRlX3Njb3JlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlY2lkZV9zaWduYWwsIHN0aWNreV9zaWduYWwpCmZyb20gbWluaV9hbGFkZGluLnNjb3JpbmcuZnVuZGFtZW50YWwgaW1wb3J0IHNjb3JlX2Z1bmRhbWVudGFsX3Bvb2wKZnJvbSBtaW5pX2FsYWRkaW4uc2NvcmluZy50ZWNobmljYWwgaW1wb3J0IHNjb3JlX3RlY2huaWNhbApmcm9tIG1pbmlfYWxhZGRpbi5zY29yaW5nLnV0aWxzIGltcG9ydCBmaWxsX21pc3Npbmdfc2NvcmUsIG1hY2QsIHBvb2xfcGVyY2VudGlsZQoKV0VJR0hUUyA9IHsiZnVuZGFtZW50YWwiOiAwLjMwLCAicG9saWN5IjogMC4yMCwgInNlbnRpbWVudCI6IDAuMTUsICJ0ZWNobmljYWwiOiAwLjE1LCAicmlzayI6IDAuMjB9ClNJR05BTF9DRkcgPSB7ImJ1eV9jYW5kaWRhdGUiOiA3NSwgInJpc2tfZmxvb3IiOiA2MCwgIndhdGNoIjogNjAsICJxdWFsaXR5X2Zsb29yIjogNjV9CgoKZGVmIG1ha2VfcXVvdGVzKG49MzAwLCB0cmVuZD0wLjAwMSwgc2VlZD03KToKICAgIHJuZyA9IG5wLnJhbmRvbS5kZWZhdWx0X3JuZyhzZWVkKQogICAgY2xvc2UgPSAxMDAgKiBucC5jdW1wcm9kKDEgKyB0cmVuZCArIHJuZy5ub3JtYWwoMCwgMC4wMTUsIG4pKQogICAgcmV0dXJuIHBkLkRhdGFGcmFtZSh7CiAgICAgICAgImNsb3NlIjogY2xvc2UsCiAgICAgICAgIm9wZW4iOiBjbG9zZSAqICgxICsgcm5nLm5vcm1hbCgwLCAwLjAwMywgbikpLAogICAgICAgICJoaWdoIjogY2xvc2UgKiAxLjAxLCAibG93IjogY2xvc2UgKiAwLjk5LAogICAgICAgICJ2b2x1bWUiOiBybmcudW5pZm9ybSgxZTYsIDJlNiwgbiksCiAgICAgICAgImFtb3VudCI6IGNsb3NlICogcm5nLnVuaWZvcm0oMWU2LCAyZTYsIG4pLAogICAgfSkKCgpjbGFzcyBUZXN0UG9vbFBlcmNlbnRpbGU6CiAgICBkZWYgdGVzdF9vcmRlcmluZyhzZWxmKToKICAgICAgICBwY3QgPSBwb29sX3BlcmNlbnRpbGUoeyJhIjogMTAsICJiIjogMjAsICJjIjogMzB9KQogICAgICAgIGFzc2VydCBwY3RbImMiXSA+IHBjdFsiYiJdID4gcGN0WyJhIl0KCiAgICBkZWYgdGVzdF9sb3dlcl9iZXR0ZXIoc2VsZik6CiAgICAgICAgcGN0ID0gcG9vbF9wZXJjZW50aWxlKHsiYSI6IDEwLCAiYiI6IDMwfSwgaGlnaGVyX2JldHRlcj1GYWxzZSkKICAgICAgICBhc3NlcnQgcGN0WyJhIl0gPiBwY3RbImIiXQoKICAgIGRlZiB0ZXN0X21pc3NpbmdfcmV0dXJuc19ub25lKHNlbGYpOgogICAgICAgIHBjdCA9IHBvb2xfcGVyY2VudGlsZSh7ImEiOiAxMCwgImIiOiBOb25lLCAiYyI6IDMwfSkKICAgICAgICBhc3NlcnQgcGN0WyJiIl0gaXMgTm9uZQoKICAgIGRlZiB0ZXN0X2FsbF9taXNzaW5nKHNlbGYpOgogICAgICAgIGFzc2VydCBhbGwodiBpcyBOb25lIGZvciB2IGluIHBvb2xfcGVyY2VudGlsZSh7ImEiOiBOb25lfSkudmFsdWVzKCkpCgoKY2xhc3MgVGVzdEZpbGxNaXNzaW5nOgogICAgZGVmIHRlc3RfZmlsbHNfd2l0aF84MHBjdF9tZWRpYW4oc2VsZik6CiAgICAgICAgZmlsbGVkLCBtaXNzaW5nID0gZmlsbF9taXNzaW5nX3Njb3JlKHsiYSI6IDYwLjAsICJiIjogTm9uZSwgImMiOiA4MC4wfSkKICAgICAgICBhc3NlcnQgbWlzc2luZyA9PSBbImIiXQogICAgICAgIGFzc2VydCBmaWxsZWRbImIiXSA9PSBweXRlc3QuYXBwcm94KDcwLjAgKiAwLjgpCgoKY2xhc3MgVGVzdEZ1bmRhbWVudGFsOgogICAgZGVmIHRlc3RfYmV0dGVyX21ldHJpY3NfaGlnaGVyX3Njb3JlKHNlbGYpOgogICAgICAgIHN0cm9uZyA9IHsicmV2ZW51ZV95b3kiOiA1MCwgInByb2ZpdF95b3kiOiA2MCwgImdyb3NzX21hcmdpbiI6IDQ1LAogICAgICAgICAgICAgICAgICAicmRfaW50ZW5zaXR5IjogMjAsICJvY2ZfdG9fcHJvZml0IjogMS4yLCAiZGVidF9yYXRpbyI6IDMwfQogICAgICAgIHdlYWsgPSB7InJldmVudWVfeW95IjogLTEwLCAicHJvZml0X3lveSI6IC0yMCwgImdyb3NzX21hcmdpbiI6IDE1LAogICAgICAgICAgICAgICAgInJkX2ludGVuc2l0eSI6IDMsICJvY2ZfdG9fcHJvZml0IjogMC4yLCAiZGVidF9yYXRpbyI6IDcwfQogICAgICAgIG91dCA9IHNjb3JlX2Z1bmRhbWVudGFsX3Bvb2woeyJTIjogc3Ryb25nLCAiVyI6IHdlYWt9KQogICAgICAgIGFzc2VydCBvdXRbIlMiXVsic2NvcmUiXSA+IG91dFsiVyJdWyJzY29yZSJdCgogICAgZGVmIHRlc3RfbWlzc2luZ19maW5hbmNpYWxzX21hcmtlZF9maWxsZWQoc2VsZik6CiAgICAgICAgb3V0ID0gc2NvcmVfZnVuZGFtZW50YWxfcG9vbCh7IkEiOiB7InJldmVudWVfeW95IjogMTAsICJwcm9maXRfeW95IjogNSwgImdyb3NzX21hcmdpbiI6IDMwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJyZF9pbnRlbnNpdHkiOiBOb25lLCAib2NmX3RvX3Byb2ZpdCI6IDEuMCwgImRlYnRfcmF0aW8iOiA0MH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIkIiOiBOb25lfSkKICAgICAgICBhc3NlcnQgYWxsKGRbImZpbGxlZCJdIGZvciBkIGluIG91dFsiQiJdWyJkZXRhaWwiXS52YWx1ZXMoKSkKCgpjbGFzcyBUZXN0VGVjaG5pY2FsOgogICAgZGVmIHRlc3RfdXB0cmVuZF9iZWF0c19kb3dudHJlbmQoc2VsZik6CiAgICAgICAgdXAgPSBzY29yZV90ZWNobmljYWwobWFrZV9xdW90ZXModHJlbmQ9MC4wMDQpKQogICAgICAgIGRvd24gPSBzY29yZV90ZWNobmljYWwobWFrZV9xdW90ZXModHJlbmQ9LTAuMDA0KSkKICAgICAgICBhc3NlcnQgdXBbInNjb3JlIl0gPiBkb3duWyJzY29yZSJdCgogICAgZGVmIHRlc3Rfc2NvcmVfaW5fcmFuZ2Uoc2VsZik6CiAgICAgICAgcyA9IHNjb3JlX3RlY2huaWNhbChtYWtlX3F1b3RlcygpKVsic2NvcmUiXQogICAgICAgIGFzc2VydCAwIDw9IHMgPD0gMTAwCgogICAgZGVmIHRlc3Rfc2hvcnRfaGlzdG9yeV9ub3Rlc19taXNzaW5nKHNlbGYpOgogICAgICAgIG91dCA9IHNjb3JlX3RlY2huaWNhbChtYWtlX3F1b3RlcyhuPTMwKSkKICAgICAgICBhc3NlcnQgb3V0WyJkZXRhaWwiXVsibWFfdHJlbmQiXSBpcyBOb25lCgoKY2xhc3MgVGVzdE1hY2Q6CiAgICBkZWYgdGVzdF9zaGFwZXMoc2VsZik6CiAgICAgICAgY2xvc2UgPSBtYWtlX3F1b3RlcygpWyJjbG9zZSJdCiAgICAgICAgZGlmLCBkZWEsIGhpc3QgPSBtYWNkKGNsb3NlKQogICAgICAgIGFzc2VydCBsZW4oZGlmKSA9PSBsZW4oY2xvc2UpCiAgICAgICAgYXNzZXJ0IG5wLmFsbGNsb3NlKGhpc3QuaWxvY1stMV0sIChkaWYuaWxvY1stMV0gLSBkZWEuaWxvY1stMV0pICogMikKCgpjbGFzcyBUZXN0Q29tcG9zaXRlQW5kU2lnbmFsOgogICAgZGVmIHRlc3RfY29tcG9zaXRlX3dlaWdodGVkX3N1bShzZWxmKToKICAgICAgICBkaW1zID0ge2s6IDgwLjAgZm9yIGsgaW4gV0VJR0hUU30KICAgICAgICBhdmFpbGFibGUgPSB7azogVHJ1ZSBmb3IgayBpbiBXRUlHSFRTfQogICAgICAgIHNjb3JlLCB1c2VkID0gY29tcG9zaXRlX3Njb3JlKGRpbXMsIFdFSUdIVFMsIGF2YWlsYWJsZSkKICAgICAgICBhc3NlcnQgc2NvcmUgPT0gODAuMAogICAgICAgIGFzc2VydCBzdW0odXNlZC52YWx1ZXMoKSkgPT0gcHl0ZXN0LmFwcHJveCgxLjApCgogICAgZGVmIHRlc3RfbWlzc2luZ19kaW1lbnNpb25fcmVub3JtYWxpemVzX3dlaWdodHMoc2VsZik6CiAgICAgICAgIiIi5peg5pWw5o2u57u05bqm5YmU6Zmk5ZCOLOWJqeS9mee7tOW6puadg+mHjeW9kuS4gOWMlizkuI3ku6XkuK3mgKfliIbmi5bmi73nu7zlkIjliIbjgIIiIiIKICAgICAgICBkaW1zID0ge2s6IDgwLjAgZm9yIGsgaW4gV0VJR0hUU30KICAgICAgICBhdmFpbGFibGUgPSB7azogVHJ1ZSBmb3IgayBpbiBXRUlHSFRTfQogICAgICAgIGF2YWlsYWJsZVsicG9saWN5Il0gPSBGYWxzZQogICAgICAgIHNjb3JlLCB1c2VkID0gY29tcG9zaXRlX3Njb3JlKGRpbXMsIFdFSUdIVFMsIGF2YWlsYWJsZSkKICAgICAgICBhc3NlcnQgc2NvcmUgPT0gODAuMAogICAgICAgIGFzc2VydCAicG9saWN5IiBub3QgaW4gdXNlZAogICAgICAgIGFzc2VydCBzdW0odXNlZC52YWx1ZXMoKSkgPT0gcHl0ZXN0LmFwcHJveCgxLjApCiAgICAgICAgYXNzZXJ0IHVzZWRbImZ1bmRhbWVudGFsIl0gPT0gcHl0ZXN0LmFwcHJveChXRUlHSFRTWyJmdW5kYW1lbnRhbCJdIC8gKDEgLSBXRUlHSFRTWyJwb2xpY3kiXSksIGFicz0xZS00KQoKICAgIGRlZiB0ZXN0X25vX2RpbWVuc2lvbl9hdmFpbGFibGUoc2VsZik6CiAgICAgICAgZGltcyA9IHtrOiA4MC4wIGZvciBrIGluIFdFSUdIVFN9CiAgICAgICAgc2NvcmUsIHVzZWQgPSBjb21wb3NpdGVfc2NvcmUoZGltcywgV0VJR0hUUywge2s6IEZhbHNlIGZvciBrIGluIFdFSUdIVFN9KQogICAgICAgIGFzc2VydCBzY29yZSA9PSAwLjAKICAgICAgICBhc3NlcnQgdXNlZCA9PSB7fQoKICAgIGRlZiB0ZXN0X2J1eShzZWxmKToKICAgICAgICBhc3NlcnQgZGVjaWRlX3NpZ25hbCg4MCwgNzAsIFNJR05BTF9DRkcsIGZ1bmRhbWVudGFsX3Njb3JlPTc1KSA9PSAi5Lmw5YWlIgoKICAgIGRlZiB0ZXN0X3F1YWxpdHlfZmxvb3JfYmxvY2tzX2J1eShzZWxmKToKICAgICAgICBhc3NlcnQgZGVjaWRlX3NpZ25hbCg4MCwgNzAsIFNJR05BTF9DRkcsIGZ1bmRhbWVudGFsX3Njb3JlPTYwKSA9PSAi6KeC5a+fIgoKICAgIGRlZiB0ZXN0X2hpZ2hfc2NvcmVfbG93X3Jpc2tfZGltX2Jsb2Nrc19idXkoc2VsZik6CiAgICAgICAgYXNzZXJ0IGRlY2lkZV9zaWduYWwoODAsIDUwLCBTSUdOQUxfQ0ZHLCBmdW5kYW1lbnRhbF9zY29yZT03NSkgPT0gIuinguWvnyIKCiAgICBkZWYgdGVzdF93YXRjaF9iYW5kKHNlbGYpOgogICAgICAgIGFzc2VydCBkZWNpZGVfc2lnbmFsKDY1LCA3MCwgU0lHTkFMX0NGRywgZnVuZGFtZW50YWxfc2NvcmU9NzUpID09ICLop4Llr58iCgogICAgZGVmIHRlc3RfYXZvaWQoc2VsZik6CiAgICAgICAgYXNzZXJ0IGRlY2lkZV9zaWduYWwoNTAsIDcwLCBTSUdOQUxfQ0ZHLCBmdW5kYW1lbnRhbF9zY29yZT03NSkgPT0gIuWbnumBvyIKCiAgICBkZWYgdGVzdF92ZXRvX292ZXJyaWRlcyhzZWxmKToKICAgICAgICBhc3NlcnQgZGVjaWRlX3NpZ25hbCg5MCwgOTAsIFNJR05BTF9DRkcsIHZldG89VHJ1ZSwgZnVuZGFtZW50YWxfc2NvcmU9OTApID09ICLlm57pgb8iCgogICAgZGVmIHRlc3RfdmV0b19vbl9oZWxkX2lzX3NlbGwoc2VsZik6CiAgICAgICAgYXNzZXJ0IGRlY2lkZV9zaWduYWwoOTAsIDkwLCBTSUdOQUxfQ0ZHLCB2ZXRvPVRydWUsIGZ1bmRhbWVudGFsX3Njb3JlPTkwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhlbGQ9VHJ1ZSkgPT0gIuWNluWHuiIKCiAgICBkZWYgdGVzdF9oZWxkX2JlbG93X3dhdGNoX2lzX3NlbGwoc2VsZik6CiAgICAgICAgYXNzZXJ0IGRlY2lkZV9zaWduYWwoNTAsIDcwLCBTSUdOQUxfQ0ZHLCBmdW5kYW1lbnRhbF9zY29yZT03NSwgaGVsZD1UcnVlKSA9PSAi5Y2W5Ye6IgoKICAgIGRlZiB0ZXN0X3dhaXRfd2hlbl9xdWFsaXR5X2J1dF9wcmljZV9zdHJldGNoZWQoc2VsZik6CiAgICAgICAgY2ZnID0gZGljdChTSUdOQUxfQ0ZHLCBidXlfY2FuZGlkYXRlPTYyLCB3YXRjaD01MSkKICAgICAgICBhc3NlcnQgZGVjaWRlX3NpZ25hbCg2MiwgNjAsIGNmZywgZnVuZGFtZW50YWxfc2NvcmU9NzAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJpY2Vfc3RyZXRjaGVkPVRydWUpID09ICLnrYnlvoUiCgogICAgZGVmIHRlc3Rfc3RyZXRjaGVkX3F1YWxpdHlfZG9lc19ub3RfYnlwYXNzX3dhaXQoc2VsZik6CiAgICAgICAgY2ZnID0gZGljdChTSUdOQUxfQ0ZHLCBidXlfY2FuZGlkYXRlPTYyLCB3YXRjaD01MSkKICAgICAgICBhc3NlcnQgZGVjaWRlX3NpZ25hbCg2MywgNjAsIGNmZywgZnVuZGFtZW50YWxfc2NvcmU9NzAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJpY2Vfc3RyZXRjaGVkPVRydWUpID09ICLnrYnlvoUiCgogICAgZGVmIHRlc3RfYnV5X3JlcXVpcmVzX25vX3N0cmV0Y2goc2VsZik6CiAgICAgICAgY2ZnID0gZGljdChTSUdOQUxfQ0ZHLCBidXlfY2FuZGlkYXRlPTYyLCB3YXRjaD01MSkKICAgICAgICBhc3NlcnQgZGVjaWRlX3NpZ25hbCg2MywgNjAsIGNmZywgZnVuZGFtZW50YWxfc2NvcmU9NzAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJpY2Vfc3RyZXRjaGVkPVRydWUpICE9ICLkubDlhaUiCgoKY2xhc3MgVGVzdFN0aWNreVNpZ25hbDoKICAgICIiIuS/oeWPt+m7j+aApzror4TnuqfkuI3pmo/ml6XpopHlmarpn7PpgJDml6Xnv7vovawoMjAyNi0wOS0xOSDnlKjmiLflj43ppojlkI7mlrDlop4p44CCIiIiCgogICAgZGVmIHRlc3RfZmlyc3RfZGF5X2lzX2Jhc2VsaW5lKHNlbGYpOgogICAgICAgICIiIuaXoOWOhuWPsijpppbml6Uv5omT5YiG54mI5pys5Y+Y5pu0KeebtOaOpemHh+eUqOWOn+Wni+S/oeWPt+OAgiIiIgogICAgICAgIHNpZywgYmxvY2tlZCwgbm90ZSA9IHN0aWNreV9zaWduYWwoIuinguWvnyIsICLkubDlhaUiLCBOb25lLCBbXSkKICAgICAgICBhc3NlcnQgc2lnID09ICLop4Llr58iIGFuZCBub3QgYmxvY2tlZCBhbmQgbm90ZSBpcyBOb25lCgogICAgZGVmIHRlc3Rfbm9fY2hhbmdlX25vX2V2ZW50KHNlbGYpOgogICAgICAgIHNpZywgYmxvY2tlZCwgbm90ZSA9IHN0aWNreV9zaWduYWwoIuS5sOWFpSIsICLkubDlhaUiLCAi5Lmw5YWlIiwgWyLkubDlhaUiXSkKICAgICAgICBhc3NlcnQgc2lnID09ICLkubDlhaUiIGFuZCBub3QgYmxvY2tlZCBhbmQgbm90ZSBpcyBOb25lCgogICAgZGVmIHRlc3Rfc2xvd19sYW5lX2ZsaXBzX2ltbWVkaWF0ZWx5KHNlbGYpOgogICAgICAgICIiIuaFouWPmOmHj+W3suWunui0qOi9rOWQkTror4Tnuqfnq4vljbPnv7vovaws5LiN562JNeWkqeOAgiIiIgogICAgICAgIHNpZywgYmxvY2tlZCwgbm90ZSA9IHN0aWNreV9zaWduYWwoIuinguWvnyIsICLop4Llr58iLCAi5Lmw5YWlIiwgWyLkubDlhaUiXSkKICAgICAgICBhc3NlcnQgc2lnID09ICLop4Llr58iIGFuZCBub3QgYmxvY2tlZCBhbmQgIuaFouWPmOmHjyIgaW4gbm90ZQoKICAgIGRlZiB0ZXN0X2Zhc3Rfbm9pc2VfYmxvY2tlZF91bnRpbF9maXZlX2RheXMoc2VsZik6CiAgICAgICAgIiIi5oWi5Y+Y6YeP5rKh5Yqo5pe2LOW/q+WPmOmHjyjmg4Xnu6ov5oqA5pyvKeW8lei1t+eahOi9rOWQkeiiq+m7j+aAp+aLpuaIquOAgiIiIgogICAgICAgIHNpZywgYmxvY2tlZCwgbm90ZSA9IHN0aWNreV9zaWduYWwoIuinguWvnyIsICLkubDlhaUiLCAi5Lmw5YWlIiwgWyLkubDlhaUiXSkKICAgICAgICBhc3NlcnQgc2lnID09ICLkubDlhaUiIGFuZCBibG9ja2VkIGFuZCAi5pyq5ruhIiBpbiBub3RlCgogICAgZGVmIHRlc3RfZmxpcF9hZnRlcl9maXZlX2NvbnNlY3V0aXZlX2RheXMoc2VsZik6CiAgICAgICAgIiIi5Y6f5aeL5L+h5Y+36L+e57utNeS4quS6pOaYk+aXpeWQjOWQkSAtPiDnoa7orqTnv7vovazjgIIiIiIKICAgICAgICBoaXN0b3J5ID0gWyLop4Llr58iLCAi6KeC5a+fIiwgIuinguWvnyIsICLop4Llr58iXSAgIyDkuYvliY005aSpICsg5LuK5aSpID0gNeWkqQogICAgICAgIHNpZywgYmxvY2tlZCwgbm90ZSA9IHN0aWNreV9zaWduYWwoIuinguWvnyIsICLkubDlhaUiLCAi5Lmw5YWlIiwgaGlzdG9yeSkKICAgICAgICBhc3NlcnQgc2lnID09ICLop4Llr58iIGFuZCBub3QgYmxvY2tlZCBhbmQgIui/nue7rSA1IiBpbiBub3RlCgogICAgZGVmIHRlc3Rfd2hpcHNhd19yZXNldHNfc3RyZWFrKHNlbGYpOgogICAgICAgICIiIuS4remAlOWPjeW8ueWbnuWOn+S/oeWPtyzov57orqHmlbDmuIXpm7bjgIIiIiIKICAgICAgICBoaXN0b3J5ID0gWyLop4Llr58iLCAi5Lmw5YWlIiwgIuinguWvnyIsICLop4Llr58iXQogICAgICAgIHNpZywgYmxvY2tlZCwgXyA9IHN0aWNreV9zaWduYWwoIuinguWvnyIsICLkubDlhaUiLCAi5Lmw5YWlIiwgaGlzdG9yeSkKICAgICAgICBhc3NlcnQgc2lnID09ICLkubDlhaUiIGFuZCBibG9ja2VkCgogICAgZGVmIHRlc3RfdXBncmFkZV9hbHNvX25lZWRzX2NvbmZpcm1hdGlvbihzZWxmKToKICAgICAgICAiIiLljYfnuqco6KeC5a+fLT7kubDlhaUp5ZCM5qC36ZyA6KaBNeWkqeehruiupCzpmLLmraLooqvkuIDlpKnlmarlo7Dmiqzpq5jjgIIiIiIKICAgICAgICBzaWcsIGJsb2NrZWQsIF8gPSBzdGlja3lfc2lnbmFsKCLkubDlhaUiLCAi6KeC5a+fIiwgIuinguWvnyIsIFsi6KeC5a+fIl0pCiAgICAgICAgYXNzZXJ0IHNpZyA9PSAi6KeC5a+fIiBhbmQgYmxvY2tlZAoKICAgIGRlZiB0ZXN0X3Rlcm1pbmFsX2xhYmVsc19hcHBseV9pbW1lZGlhdGVseShzZWxmKToKICAgICAgICAiIiLlm57pgb8v5Y2W5Ye65piv57uI5oCBKOWQpuWGsy/pgLvovpHnoLTlnY8pLOeri+WNs+aJp+ihjCzkuI3nrYnnoa7orqTmnJ/jgIIiIiIKICAgICAgICBmb3IgcmF3IGluICgi5Zue6YG/IiwgIuWNluWHuiIpOgogICAgICAgICAgICBzaWcsIGJsb2NrZWQsIG5vdGUgPSBzdGlja3lfc2lnbmFsKHJhdywgIuinguWvnyIsICLop4Llr58iLCBbIuinguWvnyJdKQogICAgICAgICAgICBhc3NlcnQgc2lnID09IHJhdyBhbmQgbm90IGJsb2NrZWQgYW5kICLnq4vljbMiIGluIG5vdGUKCiAgICBkZWYgdGVzdF93YWl0X2lzX2hvbGRhYmxlKHNlbGYpOgogICAgICAgICIiIuetieW+heS4jeaYr+e7iOaAgTrlkIzmoLflj5fpu4/mgKfkv53miqTjgIIiIiIKICAgICAgICBzaWcsIGJsb2NrZWQsIF8gPSBzdGlja3lfc2lnbmFsKCLnrYnlvoUiLCAi5Lmw5YWlIiwgIuS5sOWFpSIsIFsi5Lmw5YWlIl0pCiAgICAgICAgYXNzZXJ0IHNpZyA9PSAi5Lmw5YWlIiBhbmQgYmxvY2tlZAo=
+"""打分函数确定性测试(不访问网络,LLM 用 mock)。"""
+
+import numpy as np
+import pandas as pd
+import pytest
+
+from mini_aladdin.scoring.composite import (composite_score_available as composite_score,
+                                            decide_signal, sticky_signal)
+from mini_aladdin.scoring.fundamental import score_fundamental_pool
+from mini_aladdin.scoring.technical import score_technical
+from mini_aladdin.scoring.utils import fill_missing_score, macd, pool_percentile
+
+WEIGHTS = {"fundamental": 0.30, "policy": 0.20, "sentiment": 0.15, "technical": 0.15, "risk": 0.20}
+SIGNAL_CFG = {"buy_candidate": 75, "risk_floor": 60, "watch": 60, "quality_floor": 65}
+
+
+def make_quotes(n=300, trend=0.001, seed=7):
+    rng = np.random.default_rng(seed)
+    close = 100 * np.cumprod(1 + trend + rng.normal(0, 0.015, n))
+    return pd.DataFrame({
+        "close": close,
+        "open": close * (1 + rng.normal(0, 0.003, n)),
+        "high": close * 1.01, "low": close * 0.99,
+        "volume": rng.uniform(1e6, 2e6, n),
+        "amount": close * rng.uniform(1e6, 2e6, n),
+    })
+
+
+class TestPoolPercentile:
+    def test_ordering(self):
+        pct = pool_percentile({"a": 10, "b": 20, "c": 30})
+        assert pct["c"] > pct["b"] > pct["a"]
+
+    def test_lower_better(self):
+        pct = pool_percentile({"a": 10, "b": 30}, higher_better=False)
+        assert pct["a"] > pct["b"]
+
+    def test_missing_returns_none(self):
+        pct = pool_percentile({"a": 10, "b": None, "c": 30})
+        assert pct["b"] is None
+
+    def test_all_missing(self):
+        assert all(v is None for v in pool_percentile({"a": None}).values())
+
+
+class TestFillMissing:
+    def test_fills_with_80pct_median(self):
+        filled, missing = fill_missing_score({"a": 60.0, "b": None, "c": 80.0})
+        assert missing == ["b"]
+        assert filled["b"] == pytest.approx(70.0 * 0.8)
+
+
+class TestFundamental:
+    def test_better_metrics_higher_score(self):
+        strong = {"revenue_yoy": 50, "profit_yoy": 60, "gross_margin": 45,
+                  "rd_intensity": 20, "ocf_to_profit": 1.2, "debt_ratio": 30}
+        weak = {"revenue_yoy": -10, "profit_yoy": -20, "gross_margin": 15,
+                "rd_intensity": 3, "ocf_to_profit": 0.2, "debt_ratio": 70}
+        out = score_fundamental_pool({"S": strong, "W": weak})
+        assert out["S"]["score"] > out["W"]["score"]
+
+    def test_missing_financials_marked_filled(self):
+        out = score_fundamental_pool({"A": {"revenue_yoy": 10, "profit_yoy": 5, "gross_margin": 30,
+                                            "rd_intensity": None, "ocf_to_profit": 1.0, "debt_ratio": 40},
+                                      "B": None})
+        assert all(d["filled"] for d in out["B"]["detail"].values())
+
+
+class TestTechnical:
+    def test_uptrend_beats_downtrend(self):
+        up = score_technical(make_quotes(trend=0.004))
+        down = score_technical(make_quotes(trend=-0.004))
+        assert up["score"] > down["score"]
+
+    def test_score_in_range(self):
+        s = score_technical(make_quotes())["score"]
+        assert 0 <= s <= 100
+
+    def test_short_history_notes_missing(self):
+        out = score_technical(make_quotes(n=30))
+        assert out["detail"]["ma_trend"] is None
+
+
+class TestMacd:
+    def test_shapes(self):
+        close = make_quotes()["close"]
+        dif, dea, hist = macd(close)
+        assert len(dif) == len(close)
+        assert np.allclose(hist.iloc[-1], (dif.iloc[-1] - dea.iloc[-1]) * 2)
+
+
+class TestCompositeAndSignal:
+    def test_composite_weighted_sum(self):
+        dims = {k: 80.0 for k in WEIGHTS}
+        available = {k: True for k in WEIGHTS}
+        score, used = composite_score(dims, WEIGHTS, available)
+        assert score == 80.0
+        assert sum(used.values()) == pytest.approx(1.0)
+
+    def test_missing_dimension_renormalizes_weights(self):
+        """无数据维度剔除后,剩余维度权重归一化,不以中性分拖拽综合分。"""
+        dims = {k: 80.0 for k in WEIGHTS}
+        available = {k: True for k in WEIGHTS}
+        available["policy"] = False
+        score, used = composite_score(dims, WEIGHTS, available)
+        assert score == 80.0
+        assert "policy" not in used
+        assert sum(used.values()) == pytest.approx(1.0)
+        assert used["fundamental"] == pytest.approx(WEIGHTS["fundamental"] / (1 - WEIGHTS["policy"]), abs=1e-4)
+
+    def test_no_dimension_available(self):
+        dims = {k: 80.0 for k in WEIGHTS}
+        score, used = composite_score(dims, WEIGHTS, {k: False for k in WEIGHTS})
+        assert score == 0.0
+        assert used == {}
+
+    def test_buy(self):
+        assert decide_signal(80, 70, SIGNAL_CFG, fundamental_score=75) == "买入"
+
+    def test_quality_floor_blocks_buy(self):
+        assert decide_signal(80, 70, SIGNAL_CFG, fundamental_score=60) == "观察"
+
+    def test_high_score_low_risk_dim_blocks_buy(self):
+        assert decide_signal(80, 50, SIGNAL_CFG, fundamental_score=75) == "观察"
+
+    def test_watch_band(self):
+        assert decide_signal(65, 70, SIGNAL_CFG, fundamental_score=75) == "观察"
+
+    def test_avoid(self):
+        assert decide_signal(50, 70, SIGNAL_CFG, fundamental_score=75) == "回避"
+
+    def test_veto_overrides(self):
+        assert decide_signal(90, 90, SIGNAL_CFG, veto=True, fundamental_score=90) == "回避"
+
+    def test_veto_on_held_is_sell(self):
+        assert decide_signal(90, 90, SIGNAL_CFG, veto=True, fundamental_score=90,
+                             held=True) == "卖出"
+
+    def test_held_below_watch_is_sell(self):
+        assert decide_signal(50, 70, SIGNAL_CFG, fundamental_score=75, held=True) == "卖出"
+
+    def test_wait_when_quality_but_price_stretched(self):
+        cfg = dict(SIGNAL_CFG, buy_candidate=62, watch=51)
+        assert decide_signal(62, 60, cfg, fundamental_score=70,
+                             price_stretched=True) == "等待"
+
+    def test_stretched_quality_does_not_bypass_wait(self):
+        cfg = dict(SIGNAL_CFG, buy_candidate=62, watch=51)
+        assert decide_signal(63, 60, cfg, fundamental_score=70,
+                             price_stretched=True) == "等待"
+
+    def test_buy_requires_no_stretch(self):
+        cfg = dict(SIGNAL_CFG, buy_candidate=62, watch=51)
+        assert decide_signal(63, 60, cfg, fundamental_score=70,
+                             price_stretched=True) != "买入"
+
+
+class TestStickySignal:
+    """信号黏性:评级不随日频噪音逐日翻转(2026-09-19 用户反馈后新增)。"""
+
+    def test_first_day_is_baseline(self):
+        """无历史(首日/打分版本变更)直接采用原始信号。"""
+        sig, blocked, note = sticky_signal("观察", "买入", None, [])
+        assert sig == "观察" and not blocked and note is None
+
+    def test_no_change_no_event(self):
+        sig, blocked, note = sticky_signal("买入", "买入", "买入", ["买入"])
+        assert sig == "买入" and not blocked and note is None
+
+    def test_slow_lane_flips_immediately(self):
+        """慢变量已实质转向:评级立即翻转,不等5天。"""
+        sig, blocked, note = sticky_signal("观察", "观察", "买入", ["买入"])
+        assert sig == "观察" and not blocked and "慢变量" in note
+
+    def test_fast_noise_blocked_until_five_days(self):
+        """慢变量没动时,快变量(情绪/技术)引起的转向被黏性拦截。"""
+        sig, blocked, note = sticky_signal("观察", "买入", "买入", ["买入"])
+        assert sig == "买入" and blocked and "未满" in note
+
+    def test_flip_after_five_consecutive_days(self):
+        """原始信号连续5个交易日同向 -> 确认翻转。"""
+        history = ["观察", "观察", "观察", "观察"]  # 之前4天 + 今天 = 5天
+        sig, blocked, note = sticky_signal("观察", "买入", "买入", history)
+        assert sig == "观察" and not blocked and "连续 5" in note
+
+    def test_whipsaw_resets_streak(self):
+        """中途反弹回原信号,连计数清零。"""
+        history = ["观察", "买入", "观察", "观察"]
+        sig, blocked, _ = sticky_signal("观察", "买入", "买入", history)
+        assert sig == "买入" and blocked
+
+    def test_upgrade_also_needs_confirmation(self):
+        """升级(观察->买入)同样需要5天确认,防止被一天噪声抬高。"""
+        sig, blocked, _ = sticky_signal("买入", "观察", "观察", ["观察"])
+        assert sig == "观察" and blocked
+
+    def test_terminal_labels_apply_immediately(self):
+        """回避/卖出是终态(否决/逻辑破坏),立即执行,不等确认期。"""
+        for raw in ("回避", "卖出"):
+            sig, blocked, note = sticky_signal(raw, "观察", "观察", ["观察"])
+            assert sig == raw and not blocked and "立即" in note
+
+    def test_wait_is_holdable(self):
+        """等待不是终态:同样受黏性保护。"""
+        sig, blocked, _ = sticky_signal("等待", "买入", "买入", ["买入"])
+        assert sig == "买入" and blocked

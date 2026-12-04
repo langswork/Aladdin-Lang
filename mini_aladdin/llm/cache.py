@@ -1,1 +1,74 @@
-IiIi6K+E5YiG57yT5a2YOuaMiSAoaW5wdXRfaGFzaCwgdGFzaywgbW9kZWwsIHByb21wdF92ZXJzaW9uKSDlrZggU1FMaXRlLOS/neivgeWPr+WkjeeOsOS4lOecgeaIkOacrOOAgiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSAuLmRiIGltcG9ydCBnZXRfZGIKZnJvbSAuYmFzZSBpbXBvcnQgTExNU2NvcmUKCgpkZWYgZ2V0X2NhY2hlZChpaDogc3RyLCB0YXNrOiBzdHIsIG1vZGVsOiBzdHIsIHByb21wdF92ZXJzaW9uOiBzdHIpIC0+IExMTVNjb3JlIHwgTm9uZToKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICByb3cgPSBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICJTRUxFQ1QgKiBGUk9NIGxsbV9zY29yZXMgV0hFUkUgaW5wdXRfaGFzaD0/IEFORCB0YXNrPT8gQU5EIG1vZGVsPT8gQU5EIHByb21wdF92ZXJzaW9uPT8iLAogICAgICAgICAgICAoaWgsIHRhc2ssIG1vZGVsLCBwcm9tcHRfdmVyc2lvbiksCiAgICAgICAgKS5mZXRjaG9uZSgpCiAgICBpZiBub3Qgcm93OgogICAgICAgIHJldHVybiBOb25lCiAgICByZXR1cm4gTExNU2NvcmUodGFzaz1yb3dbInRhc2siXSwgc2NvcmU9cm93WyJzY29yZSJdLCBsYWJlbD1yb3dbImxhYmVsIl0sCiAgICAgICAgICAgICAgICAgICAgY29uZmlkZW5jZT1yb3dbImNvbmZpZGVuY2UiXSwgcmVhc29uPXJvd1sicmVhc29uIl0sIG1vZGVsPXJvd1sibW9kZWwiXSwKICAgICAgICAgICAgICAgICAgICBwcm9tcHRfdmVyc2lvbj1yb3dbInByb21wdF92ZXJzaW9uIl0sIGlucHV0X2hhc2g9cm93WyJpbnB1dF9oYXNoIl0pCgoKZGVmIHB1dF9jYWNoZWQoczogTExNU2NvcmUpIC0+IE5vbmU6CiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgY29ubi5leGVjdXRlKAogICAgICAgICAgICAiSU5TRVJUIE9SIFJFUExBQ0UgSU5UTyBsbG1fc2NvcmVzKGlucHV0X2hhc2gsIHRhc2ssIG1vZGVsLCBwcm9tcHRfdmVyc2lvbiwgc2NvcmUsIGxhYmVsLCBjb25maWRlbmNlLCByZWFzb24pICIKICAgICAgICAgICAgIlZBTFVFUyg/LD8sPyw/LD8sPyw/LD8pIiwKICAgICAgICAgICAgKHMuaW5wdXRfaGFzaCwgcy50YXNrLCBzLm1vZGVsLCBzLnByb21wdF92ZXJzaW9uLCBzLnNjb3JlLCBzLmxhYmVsLCBzLmNvbmZpZGVuY2UsIHMucmVhc29uKSwKICAgICAgICApCiAgICAgICAgY29ubi5jb21taXQoKQoKCmNsYXNzIENhY2hlZFNjb3JlcjoKICAgICIiIue7meS7u+aEj+WQjuerr+WKoOe8k+WtmOeahOijhemlsOWZqOW8j+WMheijhSzmibnph4/nvJPlrZjmn6Xmib7lh4/lsJEgREIg5b6A6L+U44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGlubmVyKToKICAgICAgICBzZWxmLmlubmVyID0gaW5uZXIKICAgICAgICBzZWxmLm5hbWUgPSBpbm5lci5uYW1lCgogICAgZGVmIHNjb3JlX2JhdGNoKHNlbGYsIHRleHRzLCB0YXNrKToKICAgICAgICBmcm9tIC5iYXNlIGltcG9ydCBpbnB1dF9oYXNoCiAgICAgICAgcmVzdWx0czogbGlzdCA9IFtOb25lXSAqIGxlbih0ZXh0cykKICAgICAgICBtaXNzZXMsIG1pc3NfaWR4ID0gW10sIFtdCgogICAgICAgICMg5om56YeP5p+l5om+57yT5a2YKOWNleasoSBEQiDov57mjqUpCiAgICAgICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgICAgICBmb3IgaSwgdCBpbiBlbnVtZXJhdGUodGV4dHMpOgogICAgICAgICAgICAgICAgaWggPSBpbnB1dF9oYXNoKHQpCiAgICAgICAgICAgICAgICByb3cgPSBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICAgICAgICAgIlNFTEVDVCAqIEZST00gbGxtX3Njb3JlcyBXSEVSRSBpbnB1dF9oYXNoPT8gQU5EIHRhc2s9PyBBTkQgbW9kZWw9PyBBTkQgcHJvbXB0X3ZlcnNpb249PyIsCiAgICAgICAgICAgICAgICAgICAgKGloLCB0YXNrLCBzZWxmLmlubmVyLm1vZGVsX2lkLCBzZWxmLmlubmVyLnByb21wdF92ZXJzaW9uKSwKICAgICAgICAgICAgICAgICkuZmV0Y2hvbmUoKQogICAgICAgICAgICAgICAgaWYgcm93OgogICAgICAgICAgICAgICAgICAgIHJlc3VsdHNbaV0gPSBMTE1TY29yZSgKICAgICAgICAgICAgICAgICAgICAgICAgdGFzaz1yb3dbInRhc2siXSwgc2NvcmU9cm93WyJzY29yZSJdLCBsYWJlbD1yb3dbImxhYmVsIl0sCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbmZpZGVuY2U9cm93WyJjb25maWRlbmNlIl0sIHJlYXNvbj1yb3dbInJlYXNvbiJdLCBtb2RlbD1yb3dbIm1vZGVsIl0sCiAgICAgICAgICAgICAgICAgICAgICAgIHByb21wdF92ZXJzaW9uPXJvd1sicHJvbXB0X3ZlcnNpb24iXSwgaW5wdXRfaGFzaD1yb3dbImlucHV0X2hhc2giXSkKICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAgbWlzc2VzLmFwcGVuZCh0KQogICAgICAgICAgICAgICAgICAgIG1pc3NfaWR4LmFwcGVuZChpKQoKICAgICAgICBpZiBtaXNzZXM6CiAgICAgICAgICAgIGZyZXNoID0gc2VsZi5pbm5lci5zY29yZV9iYXRjaChtaXNzZXMsIHRhc2spCiAgICAgICAgICAgICMg5om56YeP5YaZ5YWl57yT5a2YKOWNleasoei/nuaOpSkKICAgICAgICAgICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgICAgICAgICAgZm9yIGosIHMgaW4gemlwKG1pc3NfaWR4LCBmcmVzaCk6CiAgICAgICAgICAgICAgICAgICAgY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgICAgICAgICAiSU5TRVJUIE9SIFJFUExBQ0UgSU5UTyBsbG1fc2NvcmVzKGlucHV0X2hhc2gsIHRhc2ssIG1vZGVsLCBwcm9tcHRfdmVyc2lvbiwgIgogICAgICAgICAgICAgICAgICAgICAgICAic2NvcmUsIGxhYmVsLCBjb25maWRlbmNlLCByZWFzb24pIFZBTFVFUyg/LD8sPyw/LD8sPyw/LD8pIiwKICAgICAgICAgICAgICAgICAgICAgICAgKHMuaW5wdXRfaGFzaCwgcy50YXNrLCBzLm1vZGVsLCBzLnByb21wdF92ZXJzaW9uLCBzLnNjb3JlLCBzLmxhYmVsLAogICAgICAgICAgICAgICAgICAgICAgICAgcy5jb25maWRlbmNlLCBzLnJlYXNvbiksCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIHJlc3VsdHNbal0gPSBzCiAgICAgICAgICAgICAgICBjb25uLmNvbW1pdCgpCiAgICAgICAgcmV0dXJuIHJlc3VsdHMK
+"""评分缓存:按 (input_hash, task, model, prompt_version) 存 SQLite,保证可复现且省成本。"""
+
+from __future__ import annotations
+
+from ..db import get_db
+from .base import LLMScore
+
+
+def get_cached(ih: str, task: str, model: str, prompt_version: str) -> LLMScore | None:
+    with get_db() as conn:
+        row = conn.execute(
+            "SELECT * FROM llm_scores WHERE input_hash=? AND task=? AND model=? AND prompt_version=?",
+            (ih, task, model, prompt_version),
+        ).fetchone()
+    if not row:
+        return None
+    return LLMScore(task=row["task"], score=row["score"], label=row["label"],
+                    confidence=row["confidence"], reason=row["reason"], model=row["model"],
+                    prompt_version=row["prompt_version"], input_hash=row["input_hash"])
+
+
+def put_cached(s: LLMScore) -> None:
+    with get_db() as conn:
+        conn.execute(
+            "INSERT OR REPLACE INTO llm_scores(input_hash, task, model, prompt_version, score, label, confidence, reason) "
+            "VALUES(?,?,?,?,?,?,?,?)",
+            (s.input_hash, s.task, s.model, s.prompt_version, s.score, s.label, s.confidence, s.reason),
+        )
+        conn.commit()
+
+
+class CachedScorer:
+    """给任意后端加缓存的装饰器式包装,批量缓存查找减少 DB 往返。"""
+
+    def __init__(self, inner):
+        self.inner = inner
+        self.name = inner.name
+
+    def score_batch(self, texts, task):
+        from .base import input_hash
+        results: list = [None] * len(texts)
+        misses, miss_idx = [], []
+
+        # 批量查找缓存(单次 DB 连接)
+        with get_db() as conn:
+            for i, t in enumerate(texts):
+                ih = input_hash(t)
+                row = conn.execute(
+                    "SELECT * FROM llm_scores WHERE input_hash=? AND task=? AND model=? AND prompt_version=?",
+                    (ih, task, self.inner.model_id, self.inner.prompt_version),
+                ).fetchone()
+                if row:
+                    results[i] = LLMScore(
+                        task=row["task"], score=row["score"], label=row["label"],
+                        confidence=row["confidence"], reason=row["reason"], model=row["model"],
+                        prompt_version=row["prompt_version"], input_hash=row["input_hash"])
+                else:
+                    misses.append(t)
+                    miss_idx.append(i)
+
+        if misses:
+            fresh = self.inner.score_batch(misses, task)
+            # 批量写入缓存(单次连接)
+            with get_db() as conn:
+                for j, s in zip(miss_idx, fresh):
+                    conn.execute(
+                        "INSERT OR REPLACE INTO llm_scores(input_hash, task, model, prompt_version, "
+                        "score, label, confidence, reason) VALUES(?,?,?,?,?,?,?,?)",
+                        (s.input_hash, s.task, s.model, s.prompt_version, s.score, s.label,
+                         s.confidence, s.reason),
+                    )
+                    results[j] = s
+                conn.commit()
+        return results

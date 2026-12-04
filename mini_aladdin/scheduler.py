@@ -1,1 +1,242 @@
-IiIi5a6a5pe25Lu75YqhOuavj+S4quS6pOaYk+aXpeaUtuebmOWQjuiHquWKqOi3keWFqOa1geeoiyzmr4/lkajmm7TmlrDlm57mtYso6ZyA5rGC5paH5qGj56ysM+iKginjgIIKCuS4pOenjei/kOihjOaWueW8jzoKMS4g6ZqPIFdlYiDmnI3liqHoh6rliqjlkK/liqgod2ViL21haW4ucHkgbGlmZXNwYW4sY29uZmlnLnNjaGVkdWxlLmVuYWJsZWQg5o6n5Yi2KQoyLiDni6znq4vov5vnqIs6dXYgcnVuIHB5dGhvbiAtbSBtaW5pX2FsYWRkaW4uc2NoZWR1bGVyCgrkuqTmmJPml6XlrojljasoMjAyNi0wOS0xOCDlrqHorqEpOmNyb24g5Y+q5oyJ5ZGo5LiAfuS6lOinpuWPkSzms5XlrproioLlgYfml6Xnhafot5Eg4oCU4oCUCuaXp+WunueOsOS8muaKiuS4iuS4gOS4quS6pOaYk+aXpeeahOW3suWPkeW4g+ivhOWIhueUqOiKguWBh+aXpeaWsOmXu+mHjeeul+imhueblijljoblj7Looqvov73muq/mlLnlhpkp44CCCueOsOWcqOeUqCBha3NoYXJlIOS6pOaYk+aXpeWOhui3s+i/h+mdnuS6pOaYk+aXpSzml6XljobmjqXlj6PlpLHotKXml7bpmY3nuqfkuLrku4Xot7Pov4flkajmnKvjgIIKCjIwMjYtMTEtMTkg5L+u5aSNKOivhOWIhuWBnOabtOS4pOS4quaciCzmoLnlm6ApOuacrOacuuaYr+eslOiusOacrCwxODowNSDop6blj5Hml7bliLvlpKfmpoLnjoflnKgK552h55ygO21hY09TIOS4iiB0aHJlYWRpbmcuRXZlbnQud2FpdCDnmoTlrprml7blnKjns7vnu5/nnaHnnKDmnJ/pl7TkuI3orqHml7YobWFjaF9hYnNvbHV0ZV90aW1lKSwK6LCD5bqm57q/56iL55qE562J5b6F6KKr552h55yg5peg6ZmQ5ouJ6ZW/LOmGkuadpeWQjuS7u+WKoeWPiOi/h+S6hiAxIOenkum7mOiupCBtaXNmaXJlIOWuvemZkOiiq+mdmem7mOi3s+i/hwrigJTigJQg5a6a5pe26K+E5YiG6IeqIDA5LTE4IOi1t+S6i+WunuS4iuS7juacqui3kei/hyjku4UgMDktMTgg5LiA5qyhIHNjaGVkdWxlZCDlrozmiJAp44CC5L+u5aSN5LiJ5bGCOgoxLiBtaXNmaXJlX2dyYWNlX3RpbWU9Tm9uZSArIGNvYWxlc2NlPVRydWU66ZSZ6L+H55qE5Lu75Yqh5LiN5Lii5byDLOmGkuadpeihpei3kSzlpJrmrKHplJnov4flkIjlubbkuIDmrKE7CjIuIOW/g+i3s+e6v+eoi+avjyA2MCDnp5Igd2FrZXVwKCkg6LCD5bqm5ZmoLOaKiiLplb/lrprml7bnrYnlvoUi6ZmN57qn5Li6IjYwIOenkui9ruivoiIsCiAgIOacuuWZqOmGkuedgOaXtumUmei/h+S7u+WKoeeahOihpei3keW7tui/n+acgOWkmuS4gOS4quW/g+i3s+WRqOacnyzkuI3lho3kvp3otZYgRXZlbnQud2FpdCDplb/lrprml7Y7CjMuIOihpei3keWIpOWumuS7jiLku4rlpKnmmK/lkKbkuqTmmJPml6Ui5pS55Li6IuacgOi/keS6pOaYk+aXpeaYr+WQpuW3suivhOWIhiI66ZSZ6L+H5ZGo5LqU55qE6LeRLAogICDlkajlha3phpLmnaXkuZ/og73ooaXkuIos6ICM5LiN5piv6KKrIuS7iuWkqemdnuS6pOaYk+aXpSLmi6bmjonjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgZGF0ZXRpbWUgYXMgZHQKaW1wb3J0IGxvZ2dpbmcKaW1wb3J0IHRocmVhZGluZwoKZnJvbSBhcHNjaGVkdWxlci5zY2hlZHVsZXJzLmJhY2tncm91bmQgaW1wb3J0IEJhY2tncm91bmRTY2hlZHVsZXIKZnJvbSBhcHNjaGVkdWxlci5zY2hlZHVsZXJzLmJhc2UgaW1wb3J0IFNUQVRFX1NUT1BQRUQKCmZyb20gLmNvbmZpZyBpbXBvcnQgbG9hZF9jb25maWcKCmxvZyA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9fbmFtZV9fKQoKX3RyYWRlX2RheXNfY2FjaGU6IHR1cGxlW3N0ciwgc2V0W3N0cl1dIHwgTm9uZSA9IE5vbmUKCgpkZWYgX3RyYWRpbmdfZGF5cygpIC0+IHNldFtzdHJdOgogICAgIiIiYWtzaGFyZSDkuqTmmJPml6XljoYo5paw5rWq5rqQKSzmjInlpKnnvJPlrZg75aSx6LSl6L+U5Zue56m66ZuG5ZCIKOiwg+eUqOaWuemZjee6pynjgIIiIiIKICAgIGdsb2JhbCBfdHJhZGVfZGF5c19jYWNoZQogICAgdG9kYXkgPSBkdC5kYXRlLnRvZGF5KCkuaXNvZm9ybWF0KCkKICAgIGlmIF90cmFkZV9kYXlzX2NhY2hlIGFuZCBfdHJhZGVfZGF5c19jYWNoZVswXSA9PSB0b2RheToKICAgICAgICByZXR1cm4gX3RyYWRlX2RheXNfY2FjaGVbMV0KICAgIHRyeToKICAgICAgICBpbXBvcnQgYWtzaGFyZSBhcyBhawogICAgICAgIGZyb20gLmRhdGEuX25ldCBpbXBvcnQgTkVXU19USU1FT1VULCBjYWxsX3dpdGhfdGltZW91dAogICAgICAgIGRmID0gY2FsbF93aXRoX3RpbWVvdXQoYWsudG9vbF90cmFkZV9kYXRlX2hpc3Rfc2luYSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpbWVvdXQ9TkVXU19USU1FT1VULCB3aGF0PSLkuqTmmJPml6XljoYiKQogICAgICAgIGRhdGVzID0ge3N0cihkKVs6MTBdIGZvciBkIGluIGRmWyJ0cmFkZV9kYXRlIl19CiAgICAgICAgX3RyYWRlX2RheXNfY2FjaGUgPSAodG9kYXksIGRhdGVzKQogICAgICAgIHJldHVybiBkYXRlcwogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEgLSDml6XljoblpLHotKXpmY3nuqfkuLrku4Xot7Pov4flkajmnKsKICAgICAgICBsb2cud2FybmluZygi5Lqk5piT5pel5Y6G6I635Y+W5aSx6LSlLOmZjee6p+S4uuS7hei3s+i/h+WRqOacqzogJXMiLCBlKQogICAgICAgIHJldHVybiBzZXQoKQoKCmRlZiBfaXNfdHJhZGluZ19kYXkoZDogZHQuZGF0ZSB8IE5vbmUgPSBOb25lKSAtPiBib29sOgogICAgZCA9IGQgb3IgZHQuZGF0ZS50b2RheSgpCiAgICBkYXlzID0gX3RyYWRpbmdfZGF5cygpCiAgICBpZiBkYXlzOgogICAgICAgIHJldHVybiBkLmlzb2Zvcm1hdCgpIGluIGRheXMKICAgIHJldHVybiBkLndlZWtkYXkoKSA8IDUKCgpkZWYgX2xhc3RfdHJhZGluZ19kYXlfc3RyKHRvZGF5X3M6IHN0cikgLT4gc3RyOgogICAgIiIiPD0gdG9kYXkg55qE5pyA6L+R5Lqk5piT5pelKElTTyDlrZfnrKbkuLIp44CC5pel5Y6G5LiN5Y+v55So5pe26ZmN57qn5Li65LuF6Lez6L+H5ZGo5pyr44CCIiIiCiAgICBkYXlzID0gX3RyYWRpbmdfZGF5cygpCiAgICBwYXN0ID0ge2QgZm9yIGQgaW4gZGF5cyBpZiBkIDw9IHRvZGF5X3N9CiAgICBpZiBwYXN0OgogICAgICAgIHJldHVybiBtYXgocGFzdCkKICAgIGQgPSBkdC5kYXRlLmZyb21pc29mb3JtYXQodG9kYXlfcykKICAgIHdoaWxlIGQud2Vla2RheSgpID49IDU6CiAgICAgICAgZCAtPSBkdC50aW1lZGVsdGEoZGF5cz0xKQogICAgcmV0dXJuIGQuaXNvZm9ybWF0KCkKCgpkZWYgX2xhdGVzdF9zY29yZWRfZGF0ZSgpIC0+IHN0ciB8IE5vbmU6CiAgICBmcm9tIC5kYiBpbXBvcnQgZ2V0X2RiCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgcm93ID0gY29ubi5leGVjdXRlKCJTRUxFQ1QgTUFYKHRyYWRlX2RhdGUpIEZST00gc2NvcmVzIikuZmV0Y2hvbmUoKQogICAgcmV0dXJuIHJvd1swXSBpZiByb3cgZWxzZSBOb25lCgoKZGVmIF9uZWVkc19ydW4oKSAtPiBib29sOgogICAgIiIi5pyA6L+R5LiA5Liq5Lqk5piT5pel5piv5ZCm5bCa5peg6K+E5YiGKOihpei3keWIpOWumizmm7/ku6Mi5LuK5aSp5piv5ZCm5Lqk5piT5pelIinjgIIKCiAgICDplJnov4flkajkupQgMTg6MDUg55qE6Kem5Y+R5ZCOLOWRqOWFremGkuadpeS5n+imgeihpei3keWRqOS6lOeahOivhOWIhjsKICAgIOiAjOiKguWBh+aXpS/lkajmnKvkuI3lho3pnIDopoHku7vkvZUi5LuK5aSpIuWIpOWumiDigJTigJQg5pyA6L+R5Lqk5piT5pel5bey6K+E5YiG5Y2z6Lez6L+H44CCCiAgICAiIiIKICAgIGxhc3RfdGQgPSBfbGFzdF90cmFkaW5nX2RheV9zdHIoZHQuZGF0ZS50b2RheSgpLmlzb2Zvcm1hdCgpKQogICAgbGF0ZXN0ID0gX2xhdGVzdF9zY29yZWRfZGF0ZSgpCiAgICBpZiBsYXRlc3QgYW5kIGxhdGVzdCA+PSBsYXN0X3RkOgogICAgICAgIGxvZy5pbmZvKCLmnIDov5HkuqTmmJPml6UgJXMg5bey5pyJ6K+E5YiGKCVzKSzot7Pov4flrprml7booaXot5EiLCBsYXN0X3RkLCBsYXRlc3QpCiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICByZXR1cm4gVHJ1ZQoKCmRlZiBfcGlwZWxpbmVfam9iKCk6CiAgICBpZiBub3QgX25lZWRzX3J1bigpOgogICAgICAgIHJldHVybgogICAgbm93ID0gZHQuZGF0ZXRpbWUubm93KCkKICAgICMg5b2T5aSp5piv5bel5L2c5pel5LiU5pS255uY57q/5bCa5pyq5Y+R5biDKOaWsOa1qiBUIOaXpee6vyAxNjoyMH4xNzo0MiDpl7Tlj5HluIMp5pe25o+Q5YmN6YaS5p2lOgogICAgIyDmraTliLvlj6rog73mi7/liLAgVC0xIOe6vyzogIzmraPluLjop6blj5Hog73mi7/liLDlvZPlpKnnur8s546w5Zyo6LeR5Lya5Y+M5YCN5rWq6LS5IExMTeOAggogICAgIyBWMi40OuaIquatoueCueeUsemFjee9riBwaXBlbGluZV90aW1lIOWJjeaOqCAxNSDliIbpkp/lhrPlrpos5LiN5YaN56Gs57yW56CBIDE3OjQ1CiAgICAjIChwaXBlbGluZV90aW1lIDE4OjA1IC0+IDE3OjUwIOWJjeeahOaPkOWJjeinpuWPkeetieW+hTvphY3nva7kuI3lj6/nlKjml7bpgIDlm57ml6flgLwp44CCCiAgICB0cnk6CiAgICAgICAgcGgsIHBtID0gX3BhcnNlX3RpbWUobG9hZF9jb25maWcoKS5nZXQoInNjaGVkdWxlIiwge30pLmdldCgicGlwZWxpbmVfdGltZSIsICIxNTo0NSIpKQogICAgICAgIGN1dG9mZiA9IChkdC5kYXRldGltZS5jb21iaW5lKG5vdy5kYXRlKCksIGR0LnRpbWUocGgsIHBtKSkKICAgICAgICAgICAgICAgICAgLSBkdC50aW1lZGVsdGEobWludXRlcz0xNSkpLnRpbWUoKQogICAgZXhjZXB0IEV4Y2VwdGlvbjogICMgbm9xYTogQkxFMDAxIC0g6YWN572u5Yqg6L295aSx6LSl6YCA5Zue5pen56Gs57yW56CBCiAgICAgICAgY3V0b2ZmID0gZHQudGltZSgxNywgNDUpCiAgICBpZiBub3cud2Vla2RheSgpIDwgNSBhbmQgbm93LnRpbWUoKSA8IGN1dG9mZjoKICAgICAgICBsb2cuaW5mbygi5b2T5aSp5pS255uY57q/5pyq5Y+R5biDLOetieW+heato+W4uOinpuWPkShwaXBlbGluZV90aW1lIOWJjSAxNSDliIbpkp8pIikKICAgICAgICByZXR1cm4KICAgIGZyb20gLmpvYnMgaW1wb3J0IHBpcGVsaW5lX3N0YXR1cywgc3RhcnRfcGlwZWxpbmUKICAgIGlmIG5vdCBzdGFydF9waXBlbGluZSh0cmlnZ2VyPSJzY2hlZHVsZWQiKToKICAgICAgICAjIOW4puS4iuW3sui/kOihjOaXtumVv+WSjOinpuWPkeadpea6kDrov4fljrvlj6rmiZPkuIDlj6Ui5bey5pyJ5rWB5rC057q/5Zyo6L+Q6KGMIiwKICAgICAgICAjIOS4jiLmraPluLjov5DooYzooqvot7Pov4ci6ZW/5b6X5LiA5qih5LiA5qC3LOW9k+WkqemCo+asoeWDteatu+WwseaYr+i/meagt+iiq+a8j+aOieeahOOAggogICAgICAgIHN0ID0gcGlwZWxpbmVfc3RhdHVzKCkKICAgICAgICBsb2cud2FybmluZygi5a6a5pe26K+E5YiG6Lez6L+HOuW3suaciea1geawtOe6v+WcqOi/kOihjCjlt7Lov5DooYwgJXMg56eSLHRyaWdnZXI9JXMpIiwKICAgICAgICAgICAgICAgICAgICBzdC5nZXQoInJ1bm5pbmdfc2Vjb25kcyIpLCBzdC5nZXQoInRyaWdnZXIiKSkKCgpkZWYgX2JhY2t0ZXN0X2pvYigpOgogICAgZnJvbSAuYmFja3Rlc3QucnVuIGltcG9ydCBtYWluIGFzIHJ1bl9iYWNrdGVzdAogICAgdHJ5OgogICAgICAgIHJ1bl9iYWNrdGVzdCgpCiAgICAgICAgbG9nLmluZm8oIuavj+WRqOWbnua1i+abtOaWsOWujOaIkCIpCiAgICBleGNlcHQgRXhjZXB0aW9uOiAgIyBub3FhOiBCTEUwMDEKICAgICAgICBsb2cuZXhjZXB0aW9uKCLmr4/lkajlm57mtYvlpLHotKUiKQoKCmRlZiBfaXNfZmlyc3Rfc3VuZGF5KGQ6IGR0LmRhdGUgfCBOb25lID0gTm9uZSkgLT4gYm9vbDoKICAgICIiIuaYr+WQpuW9k+aciOesrOS4gOS4quWRqOaXpSjmnIjluqblubTmiqXmo4Dmn6XnmoTlrp7pmYXop6blj5HmnaHku7Yp44CCIiIiCiAgICBkID0gZCBvciBkdC5kYXRlLnRvZGF5KCkKICAgIHJldHVybiBkLndlZWtkYXkoKSA9PSA2IGFuZCBkLmRheSA8PSA3CgoKZGVmIF9yZXBvcnRfam9iKCk6CiAgICAjIOinpuWPkeadoeS7tuaUtueqhOWIsCLlvZPmnIjnrKzkuIDkuKrlkajml6UiOmNyb24g55qEIGRheT0iMS03IiArIGRheV9vZl93ZWVrPSJzdW4iCiAgICAjIOWcqCBBUFNjaGVkdWxlciDmmK8gT1Ig6K+t5LmJLOS8muWPmOaIkCLmr4/mnIgxLTflj7fmr4/lpKkgKyDmr4/kuKrlkajml6Ui57qmIDExIOasoS/mnIjjgIIKICAgIGlmIG5vdCBfaXNfZmlyc3Rfc3VuZGF5KCk6CiAgICAgICAgbG9nLmluZm8oIumdnuacrOaciOesrOS4gOS4quWRqOaXpSzlubTmiqXmo4Dmn6Xot7Pov4co5LuK5pelICVzKSIsIGR0LmRhdGUudG9kYXkoKSkKICAgICAgICByZXR1cm4KICAgIGZyb20gLmNvbmZpZyBpbXBvcnQgbG9hZF9jb25maWcKICAgIGZyb20gLmRhdGEuYW5udWFsX3JlcG9ydCBpbXBvcnQgc3luY19wb29sX3JlcG9ydHMKICAgIHRyeToKICAgICAgICBjZmcgPSBsb2FkX2NvbmZpZygpCiAgICAgICAgc3RhdHVzID0gc3luY19wb29sX3JlcG9ydHMoY2ZnLCBsaW1pdF9wZXJfc3RvY2s9Y2ZnLmdldCgicmVwb3J0cyIsIHt9KS5nZXQoInBlcl9zdG9jayIsIDEpKQogICAgICAgIHBhcnNlZCA9IHN1bSgxIGZvciB2IGluIHN0YXR1cy52YWx1ZXMoKSBpZiAi5bey6Kej5p6QIiBpbiB2KQogICAgICAgIGxvZy5pbmZvKCLlubTmiqXmo4Dmn6XlrozmiJA6JWQg5Y+q5pyJ5paw5oql5ZGK6Kej5p6Q5YWl5bqTIiwgcGFyc2VkKQogICAgZXhjZXB0IEV4Y2VwdGlvbjogICMgbm9xYTogQkxFMDAxCiAgICAgICAgbG9nLmV4Y2VwdGlvbigi5bm05oql6Kej5p6Q5Lu75Yqh5aSx6LSlIikKCgpkZWYgX3BhcnNlX3RpbWUodGltZV9zdHI6IHN0ciwgZGVmYXVsdDogdHVwbGVbaW50LCBpbnRdID0gKDE1LCA0NSkpIC0+IHR1cGxlW2ludCwgaW50XToKICAgICIiIuWuieWFqOino+aekCBISDpNTSDmoLzlvI8s6Kej5p6Q5aSx6LSl6L+U5Zue6buY6K6k5YC844CCIiIiCiAgICB0cnk6CiAgICAgICAgcGFydHMgPSBzdHIodGltZV9zdHIpLnNwbGl0KCI6IikKICAgICAgICBpZiBsZW4ocGFydHMpICE9IDI6CiAgICAgICAgICAgIHJldHVybiBkZWZhdWx0CiAgICAgICAgaCwgbSA9IGludChwYXJ0c1swXSksIGludChwYXJ0c1sxXSkKICAgICAgICBpZiAwIDw9IGggPD0gMjMgYW5kIDAgPD0gbSA8PSA1OToKICAgICAgICAgICAgcmV0dXJuIGgsIG0KICAgIGV4Y2VwdCAoVmFsdWVFcnJvciwgVHlwZUVycm9yKToKICAgICAgICBwYXNzCiAgICBsb2cud2FybmluZygi5pe26Ze05qC85byP5peg5pWIICclcycs5L2/55So6buY6K6k5YC8ICUwMmQ6JTAyZCIsIHRpbWVfc3RyLCAqZGVmYXVsdCkKICAgIHJldHVybiBkZWZhdWx0CgoKSEVBUlRCRUFUX1NFQ09ORFMgPSA2MAoKCmRlZiBzdGFydF9oZWFydGJlYXQoc2NoZWQ6IEJhY2tncm91bmRTY2hlZHVsZXIsCiAgICAgICAgICAgICAgICAgICAgaW50ZXJ2YWw6IGZsb2F0ID0gSEVBUlRCRUFUX1NFQ09ORFMpIC0+IHRocmVhZGluZy5FdmVudDoKICAgICIiIuWRqOacn+WUpOmGkuiwg+W6pue6v+eoiyhkYWVtb24p44CCbWFjT1Mg5LiKIEV2ZW50LndhaXQg55qE6ZW/5a6a5pe25Zyo57O757uf552h55yg5pyf6Ze0CiAgICDkuI3orqHml7Ys552h55yg5Lya5peg6ZmQ5ouJ6ZW/6LCD5bqm57q/56iL55qE562J5b6FO+W/g+i3s+aKiuWug+mZjee6p+S4uuavjyA2MCDnp5LkuIDmrKHnmoTova7or6IsCiAgICDmnLrlmajphpLnnYDml7bplJnov4fku7vliqHnmoTooaXot5Hlu7bov5/mnIDlpJrkuIDkuKrlv4Pot7PlkajmnJ/jgIIiIiIKICAgIHN0b3AgPSB0aHJlYWRpbmcuRXZlbnQoKQoKICAgIGRlZiBfYmVhdCgpOgogICAgICAgIHdoaWxlIG5vdCBzdG9wLndhaXQoaW50ZXJ2YWwpOgogICAgICAgICAgICBpZiBzY2hlZC5zdGF0ZSA9PSBTVEFURV9TVE9QUEVEOgogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHNjaGVkLndha2V1cCgpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246ICAjIG5vcWE6IEJMRTAwMSAtIOW/g+i3s+e7neS4jeW5suaJsOS4u+a1geeoiwogICAgICAgICAgICAgICAgcGFzcwoKICAgIHRocmVhZGluZy5UaHJlYWQodGFyZ2V0PV9iZWF0LCBkYWVtb249VHJ1ZSwgbmFtZT0ic2NoZWQtaGVhcnRiZWF0Iikuc3RhcnQoKQogICAgcmV0dXJuIHN0b3AKCgpkZWYgc3RvcF9oZWFydGJlYXQoc3RvcDogdGhyZWFkaW5nLkV2ZW50KSAtPiBOb25lOgogICAgc3RvcC5zZXQoKQoKCmRlZiBidWlsZF9zY2hlZHVsZXIoY2ZnOiBkaWN0IHwgTm9uZSA9IE5vbmUpIC0+IEJhY2tncm91bmRTY2hlZHVsZXIgfCBOb25lOgogICAgY2ZnID0gY2ZnIG9yIGxvYWRfY29uZmlnKCkKICAgIHNjID0gY2ZnLmdldCgic2NoZWR1bGUiLCB7fSkKICAgIGlmIG5vdCBzYy5nZXQoImVuYWJsZWQiLCBGYWxzZSk6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHNjaGVkID0gQmFja2dyb3VuZFNjaGVkdWxlcih0aW1lem9uZT1zYy5nZXQoInRpbWV6b25lIiwgIkFzaWEvU2hhbmdoYWkiKSkKICAgIGgsIG0gPSBfcGFyc2VfdGltZShzYy5nZXQoInBpcGVsaW5lX3RpbWUiLCAiMTU6NDUiKSkKICAgICMgbWlzZmlyZV9ncmFjZV90aW1lPU5vbmU66ZSZ6L+H55qE6Kem5Y+R5LiN5Lii5byDLOmGkuadpeihpei3kTtjb2FsZXNjZT1UcnVlOui/nuedoeWkmuaXpeWQiOW5tuaIkOS4gOasoeOAggogICAgc2NoZWQuYWRkX2pvYihfcGlwZWxpbmVfam9iLCAiY3JvbiIsIGRheV9vZl93ZWVrPSJtb24tZnJpIiwgaG91cj1oLCBtaW51dGU9bSwKICAgICAgICAgICAgICAgICAgbWlzZmlyZV9ncmFjZV90aW1lPU5vbmUsIGNvYWxlc2NlPVRydWUsCiAgICAgICAgICAgICAgICAgIGlkPSJkYWlseV9waXBlbGluZSIsIG5hbWU9Iuavj+aXpeivhOWIhua1geawtOe6vyIpCiAgICBiaCwgYm0gPSBfcGFyc2VfdGltZShzYy5nZXQoImJhY2t0ZXN0X3RpbWUiLCAiMTA6MDAiKSwgKDEwLCAwKSkKICAgIHNjaGVkLmFkZF9qb2IoX2JhY2t0ZXN0X2pvYiwgImNyb24iLCBkYXlfb2Zfd2Vlaz1zYy5nZXQoImJhY2t0ZXN0X2RheSIsICJzYXQiKSwKICAgICAgICAgICAgICAgICAgaG91cj1iaCwgbWludXRlPWJtLCBtaXNmaXJlX2dyYWNlX3RpbWU9Tm9uZSwgY29hbGVzY2U9VHJ1ZSwKICAgICAgICAgICAgICAgICAgaWQ9IndlZWtseV9iYWNrdGVzdCIsIG5hbWU9Iuavj+WRqOWbnua1i+abtOaWsCIpCiAgICByaCwgcm0gPSBfcGFyc2VfdGltZShzYy5nZXQoInJlcG9ydF90aW1lIiwgIjExOjAwIiksICgxMSwgMCkpCiAgICAjIOWPquaMguavj+WRqOaXpTpkYXk9IjEtNyIg5LiOIGRheV9vZl93ZWVrPSJzdW4iIOWQjOaXtue7meWHuuaYryBPUiDor63kuYkoQVBTY2hlZHVsZXIgY3JvbiksCiAgICAjIOWunumZheS8muinpuWPkSB+MTEg5qyhL+aciOOAgiLnrKzkuIDkuKrlkajml6Ui55SxIF9yZXBvcnRfam9iIOWGheeahCBfaXNfZmlyc3Rfc3VuZGF5IOWuiOWNq+aUtueqhOOAggogICAgc2NoZWQuYWRkX2pvYihfcmVwb3J0X2pvYiwgImNyb24iLCBkYXlfb2Zfd2Vlaz0ic3VuIiwKICAgICAgICAgICAgICAgICAgaG91cj1pbnQocmgpLCBtaW51dGU9aW50KHJtKSwgbWlzZmlyZV9ncmFjZV90aW1lPU5vbmUsIGNvYWxlc2NlPVRydWUsCiAgICAgICAgICAgICAgICAgIGlkPSJtb250aGx5X3JlcG9ydHMiLAogICAgICAgICAgICAgICAgICBuYW1lPSLmr4/mnIjlubTmiqUv5Y2K5bm05oql5qOA5p+lKOW5guetiSkiKQogICAgcmV0dXJuIHNjaGVkCgoKZGVmIG1haW4oKToKICAgIGltcG9ydCB0aW1lCiAgICBsb2dnaW5nLmJhc2ljQ29uZmlnKGxldmVsPWxvZ2dpbmcuSU5GTywgZm9ybWF0PSIlKGFzY3RpbWUpcyAlKGxldmVsbmFtZSlzICUobmFtZSlzOiAlKG1lc3NhZ2UpcyIpCiAgICBzY2hlZCA9IGJ1aWxkX3NjaGVkdWxlcigpCiAgICBpZiBzY2hlZCBpcyBOb25lOgogICAgICAgIHByaW50KCJjb25maWcuc2NoZWR1bGUuZW5hYmxlZCDkuLogZmFsc2Us5pyq5ZCv5Yqo6LCD5bqmIikKICAgICAgICByZXR1cm4KICAgIHNjaGVkLnN0YXJ0KCkKICAgIHN0YXJ0X2hlYXJ0YmVhdChzY2hlZCkKICAgIGZvciBqb2IgaW4gc2NoZWQuZ2V0X2pvYnMoKToKICAgICAgICBwcmludChmIuW3suazqOWGjOS7u+WKoToge2pvYi5uYW1lfSAtPiDkuIvmrKHov5DooYwge2pvYi5uZXh0X3J1bl90aW1lfSIpCiAgICB0cnk6CiAgICAgICAgd2hpbGUgVHJ1ZToKICAgICAgICAgICAgdGltZS5zbGVlcCgzNjAwKQogICAgZXhjZXB0IEtleWJvYXJkSW50ZXJydXB0OgogICAgICAgIHNjaGVkLnNodXRkb3duKCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+"""定时任务:每个交易日收盘后自动跑全流程,每周更新回测(需求文档第3节)。
+
+两种运行方式:
+1. 随 Web 服务自动启动(web/main.py lifespan,config.schedule.enabled 控制)
+2. 独立进程:uv run python -m mini_aladdin.scheduler
+
+交易日守卫(2026-09-18 审计):cron 只按周一~五触发,法定节假日照跑 ——
+旧实现会把上一个交易日的已发布评分用节假日新闻重算覆盖(历史被追溯改写)。
+现在用 akshare 交易日历跳过非交易日,日历接口失败时降级为仅跳过周末。
+
+2026-11-19 修复(评分停更两个月,根因):本机是笔记本,18:05 触发时刻大概率在
+睡眠;macOS 上 threading.Event.wait 的定时在系统睡眠期间不计时(mach_absolute_time),
+调度线程的等待被睡眠无限拉长,醒来后任务又过了 1 秒默认 misfire 宽限被静默跳过
+—— 定时评分自 09-18 起事实上从未跑过(仅 09-18 一次 scheduled 完成)。修复三层:
+1. misfire_grace_time=None + coalesce=True:错过的任务不丢弃,醒来补跑,多次错过合并一次;
+2. 心跳线程每 60 秒 wakeup() 调度器,把"长定时等待"降级为"60 秒轮询",
+   机器醒着时错过任务的补跑延迟最多一个心跳周期,不再依赖 Event.wait 长定时;
+3. 补跑判定从"今天是否交易日"改为"最近交易日是否已评分":错过周五的跑,
+   周六醒来也能补上,而不是被"今天非交易日"拦掉。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import logging
+import threading
+
+from apscheduler.schedulers.background import BackgroundScheduler
+from apscheduler.schedulers.base import STATE_STOPPED
+
+from .config import load_config
+
+log = logging.getLogger(__name__)
+
+_trade_days_cache: tuple[str, set[str]] | None = None
+
+
+def _trading_days() -> set[str]:
+    """akshare 交易日历(新浪源),按天缓存;失败返回空集合(调用方降级)。"""
+    global _trade_days_cache
+    today = dt.date.today().isoformat()
+    if _trade_days_cache and _trade_days_cache[0] == today:
+        return _trade_days_cache[1]
+    try:
+        import akshare as ak
+        from .data._net import NEWS_TIMEOUT, call_with_timeout
+        df = call_with_timeout(ak.tool_trade_date_hist_sina,
+                               timeout=NEWS_TIMEOUT, what="交易日历")
+        dates = {str(d)[:10] for d in df["trade_date"]}
+        _trade_days_cache = (today, dates)
+        return dates
+    except Exception as e:  # noqa: BLE001 - 日历失败降级为仅跳过周末
+        log.warning("交易日历获取失败,降级为仅跳过周末: %s", e)
+        return set()
+
+
+def _is_trading_day(d: dt.date | None = None) -> bool:
+    d = d or dt.date.today()
+    days = _trading_days()
+    if days:
+        return d.isoformat() in days
+    return d.weekday() < 5
+
+
+def _last_trading_day_str(today_s: str) -> str:
+    """<= today 的最近交易日(ISO 字符串)。日历不可用时降级为仅跳过周末。"""
+    days = _trading_days()
+    past = {d for d in days if d <= today_s}
+    if past:
+        return max(past)
+    d = dt.date.fromisoformat(today_s)
+    while d.weekday() >= 5:
+        d -= dt.timedelta(days=1)
+    return d.isoformat()
+
+
+def _latest_scored_date() -> str | None:
+    from .db import get_db
+    with get_db() as conn:
+        row = conn.execute("SELECT MAX(trade_date) FROM scores").fetchone()
+    return row[0] if row else None
+
+
+def _needs_run() -> bool:
+    """最近一个交易日是否尚无评分(补跑判定,替代"今天是否交易日")。
+
+    错过周五 18:05 的触发后,周六醒来也要补跑周五的评分;
+    而节假日/周末不再需要任何"今天"判定 —— 最近交易日已评分即跳过。
+    """
+    last_td = _last_trading_day_str(dt.date.today().isoformat())
+    latest = _latest_scored_date()
+    if latest and latest >= last_td:
+        log.info("最近交易日 %s 已有评分(%s),跳过定时补跑", last_td, latest)
+        return False
+    return True
+
+
+def _pipeline_job():
+    if not _needs_run():
+        return
+    now = dt.datetime.now()
+    # 当天是工作日且收盘线尚未发布(新浪 T 日线 16:20~17:42 间发布)时提前醒来:
+    # 此刻只能拿到 T-1 线,而正常触发能拿到当天线,现在跑会双倍浪费 LLM。
+    # V2.4:截止点由配置 pipeline_time 前推 15 分钟决定,不再硬编码 17:45
+    # (pipeline_time 18:05 -> 17:50 前的提前触发等待;配置不可用时退回旧值)。
+    try:
+        ph, pm = _parse_time(load_config().get("schedule", {}).get("pipeline_time", "15:45"))
+        cutoff = (dt.datetime.combine(now.date(), dt.time(ph, pm))
+                  - dt.timedelta(minutes=15)).time()
+    except Exception:  # noqa: BLE001 - 配置加载失败退回旧硬编码
+        cutoff = dt.time(17, 45)
+    if now.weekday() < 5 and now.time() < cutoff:
+        log.info("当天收盘线未发布,等待正常触发(pipeline_time 前 15 分钟)")
+        return
+    from .jobs import pipeline_status, start_pipeline
+    if not start_pipeline(trigger="scheduled"):
+        # 带上已运行时长和触发来源:过去只打一句"已有流水线在运行",
+        # 与"正常运行被跳过"长得一模一样,当天那次僵死就是这样被漏掉的。
+        st = pipeline_status()
+        log.warning("定时评分跳过:已有流水线在运行(已运行 %s 秒,trigger=%s)",
+                    st.get("running_seconds"), st.get("trigger"))
+
+
+def _backtest_job():
+    from .backtest.run import main as run_backtest
+    try:
+        run_backtest()
+        log.info("每周回测更新完成")
+    except Exception:  # noqa: BLE001
+        log.exception("每周回测失败")
+
+
+def _is_first_sunday(d: dt.date | None = None) -> bool:
+    """是否当月第一个周日(月度年报检查的实际触发条件)。"""
+    d = d or dt.date.today()
+    return d.weekday() == 6 and d.day <= 7
+
+
+def _report_job():
+    # 触发条件收窄到"当月第一个周日":cron 的 day="1-7" + day_of_week="sun"
+    # 在 APScheduler 是 OR 语义,会变成"每月1-7号每天 + 每个周日"约 11 次/月。
+    if not _is_first_sunday():
+        log.info("非本月第一个周日,年报检查跳过(今日 %s)", dt.date.today())
+        return
+    from .config import load_config
+    from .data.annual_report import sync_pool_reports
+    try:
+        cfg = load_config()
+        status = sync_pool_reports(cfg, limit_per_stock=cfg.get("reports", {}).get("per_stock", 1))
+        parsed = sum(1 for v in status.values() if "已解析" in v)
+        log.info("年报检查完成:%d 只有新报告解析入库", parsed)
+    except Exception:  # noqa: BLE001
+        log.exception("年报解析任务失败")
+
+
+def _parse_time(time_str: str, default: tuple[int, int] = (15, 45)) -> tuple[int, int]:
+    """安全解析 HH:MM 格式,解析失败返回默认值。"""
+    try:
+        parts = str(time_str).split(":")
+        if len(parts) != 2:
+            return default
+        h, m = int(parts[0]), int(parts[1])
+        if 0 <= h <= 23 and 0 <= m <= 59:
+            return h, m
+    except (ValueError, TypeError):
+        pass
+    log.warning("时间格式无效 '%s',使用默认值 %02d:%02d", time_str, *default)
+    return default
+
+
+HEARTBEAT_SECONDS = 60
+
+
+def start_heartbeat(sched: BackgroundScheduler,
+                    interval: float = HEARTBEAT_SECONDS) -> threading.Event:
+    """周期唤醒调度线程(daemon)。macOS 上 Event.wait 的长定时在系统睡眠期间
+    不计时,睡眠会无限拉长调度线程的等待;心跳把它降级为每 60 秒一次的轮询,
+    机器醒着时错过任务的补跑延迟最多一个心跳周期。"""
+    stop = threading.Event()
+
+    def _beat():
+        while not stop.wait(interval):
+            if sched.state == STATE_STOPPED:
+                return
+            try:
+                sched.wakeup()
+            except Exception:  # noqa: BLE001 - 心跳绝不干扰主流程
+                pass
+
+    threading.Thread(target=_beat, daemon=True, name="sched-heartbeat").start()
+    return stop
+
+
+def stop_heartbeat(stop: threading.Event) -> None:
+    stop.set()
+
+
+def build_scheduler(cfg: dict | None = None) -> BackgroundScheduler | None:
+    cfg = cfg or load_config()
+    sc = cfg.get("schedule", {})
+    if not sc.get("enabled", False):
+        return None
+    sched = BackgroundScheduler(timezone=sc.get("timezone", "Asia/Shanghai"))
+    h, m = _parse_time(sc.get("pipeline_time", "15:45"))
+    # misfire_grace_time=None:错过的触发不丢弃,醒来补跑;coalesce=True:连睡多日合并成一次。
+    sched.add_job(_pipeline_job, "cron", day_of_week="mon-fri", hour=h, minute=m,
+                  misfire_grace_time=None, coalesce=True,
+                  id="daily_pipeline", name="每日评分流水线")
+    bh, bm = _parse_time(sc.get("backtest_time", "10:00"), (10, 0))
+    sched.add_job(_backtest_job, "cron", day_of_week=sc.get("backtest_day", "sat"),
+                  hour=bh, minute=bm, misfire_grace_time=None, coalesce=True,
+                  id="weekly_backtest", name="每周回测更新")
+    rh, rm = _parse_time(sc.get("report_time", "11:00"), (11, 0))
+    # 只挂每周日:day="1-7" 与 day_of_week="sun" 同时给出是 OR 语义(APScheduler cron),
+    # 实际会触发 ~11 次/月。"第一个周日"由 _report_job 内的 _is_first_sunday 守卫收窄。
+    sched.add_job(_report_job, "cron", day_of_week="sun",
+                  hour=int(rh), minute=int(rm), misfire_grace_time=None, coalesce=True,
+                  id="monthly_reports",
+                  name="每月年报/半年报检查(幂等)")
+    return sched
+
+
+def main():
+    import time
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    sched = build_scheduler()
+    if sched is None:
+        print("config.schedule.enabled 为 false,未启动调度")
+        return
+    sched.start()
+    start_heartbeat(sched)
+    for job in sched.get_jobs():
+        print(f"已注册任务: {job.name} -> 下次运行 {job.next_run_time}")
+    try:
+        while True:
+            time.sleep(3600)
+    except KeyboardInterrupt:
+        sched.shutdown()
+
+
+if __name__ == "__main__":
+    main()

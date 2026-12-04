@@ -1,1 +1,58 @@
-IiIi5oqV56CU5aKe5by65qih5Z2XKFBoYXNlMTogQW50aHJvcGljIEZpbmFuY2lhbCBTZXJ2aWNlcyDpm4bmiJAp44CCCgrlsIYgaW5zdGl0dXRpb25hbC1xdWFsaXR5IOeahOeglOeptuaWueazleiuuue/u+ivkeS4uuWPr+i/kOihjOeahCBQeXRob24g5qih5Z2X44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IGxvZ2dpbmcKCmxvZyA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9fbmFtZV9fKQoKRElTQ0xBSU1FUiA9ICLmnKzmiqXlkYrkuLrph4/ljJbnoJTnqbblj4LogIMs5LiN5p6E5oiQ5oqV6LWE5bu66K6u44CC5pWw5o2u5p2l5rqQ6K+m6KeB5ZCE5a2X5q615qCH5rOo44CCIgoKCmRlZiBfbmFtZV9mb3IoY29kZTogc3RyLCBwb29sOiBsaXN0W2RpY3RdKSAtPiBzdHI6CiAgICBmb3IgcyBpbiBwb29sOgogICAgICAgIGlmIHNbImNvZGUiXSA9PSBjb2RlOgogICAgICAgICAgICByZXR1cm4gc1sibmFtZSJdCiAgICByZXR1cm4gY29kZQoKCmRlZiBfc2VjdG9yX2Zvcihjb2RlOiBzdHIsIHBvb2w6IGxpc3RbZGljdF0pIC0+IHN0cjoKICAgIGZvciBzIGluIHBvb2w6CiAgICAgICAgaWYgc1siY29kZSJdID09IGNvZGU6CiAgICAgICAgICAgIHJldHVybiBzLmdldCgic2VjdG9yIiwgIiIpCiAgICByZXR1cm4gIiIKCgpkZWYgbG9hZF90aGVzaXNfY29udGV4dChjb2RlOiBzdHIsIGNmZzogZGljdCkgLT4gZGljdDoKICAgICIiIuaehOW7uiBMTE0g55Sf5oiQ5oqV6LWE6K6654K55omA6ZyA55qE5pWw5o2u5LiK5LiL5paH44CCCgogICAg5rGH6ZuGOuacgOaWsOi0ouWKoeaMh+agh+OAgei/keacn+ivhOWIhui2i+WKv+OAgei/kTMw5aSp5paw6Ze75pGY6KaB44CCCiAgICAiIiIKICAgIGZyb20gLi5kYXRhLmZ1bmRhbWVudGFsIGltcG9ydCBsb2FkX2xhdGVzdF9maW5hbmNpYWxzCiAgICBmcm9tIC4uZGF0YS5zZW50aW1lbnRfZmVlZCBpbXBvcnQgbG9hZF9uZXdzCiAgICBmcm9tIC4uZGIgaW1wb3J0IGdldF9kYgoKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBzY29yZXMgPSBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICJTRUxFQ1QgdHJhZGVfZGF0ZSwgY29tcG9zaXRlLCBzaWduYWwgRlJPTSBzY29yZXMgIgogICAgICAgICAgICAiV0hFUkUgY29kZT0/IE9SREVSIEJZIHRyYWRlX2RhdGUgREVTQyBMSU1JVCAxMCIsIChjb2RlLCkKICAgICAgICApLmZldGNoYWxsKCkKCiAgICBmaW4gPSBsb2FkX2xhdGVzdF9maW5hbmNpYWxzKGNvZGUpCiAgICBuZXdzID0gbG9hZF9uZXdzKGNvZGUsIGRheXM9MzApCiAgICBuZXdzX3RleHRzID0gWyhuLmdldCgidGl0bGUiKSBvciAiIikgKyAi44CCIiArIChuLmdldCgicmF3X3RleHQiKSBvciAiIilbOjMwMF0KICAgICAgICAgICAgICAgICAgZm9yIG4gaW4gKG5ld3Mgb3IgW10pWzoyMF1dCgogICAgcmV0dXJuIHsKICAgICAgICAiY29kZSI6IGNvZGUsCiAgICAgICAgIm5hbWUiOiBfbmFtZV9mb3IoY29kZSwgY2ZnWyJzdG9ja19wb29sIl0pLAogICAgICAgICJzZWN0b3IiOiBfc2VjdG9yX2Zvcihjb2RlLCBjZmdbInN0b2NrX3Bvb2wiXSksCiAgICAgICAgImZpbmFuY2lhbHMiOiB7azogdiBmb3IgaywgdiBpbiAoZmluIG9yIHt9KS5pdGVtcygpCiAgICAgICAgICAgICAgICAgICAgICAgaWYgayBub3QgaW4gKCJyYXdfanNvbiIsICJzb3VyY2UiKSBhbmQgdiBpcyBub3QgTm9uZX0sCiAgICAgICAgInNjb3JlX3RyZW5kIjogW2RpY3QocikgZm9yIHIgaW4gKHNjb3JlcyBvciBbXSldLAogICAgICAgICJyZWNlbnRfbmV3cyI6IG5ld3NfdGV4dHMsCiAgICB9Cg==
+"""投研增强模块(Phase1: Anthropic Financial Services 集成)。
+
+将 institutional-quality 的研究方法论翻译为可运行的 Python 模块。
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+
+log = logging.getLogger(__name__)
+
+DISCLAIMER = "本报告为量化研究参考,不构成投资建议。数据来源详见各字段标注。"
+
+
+def _name_for(code: str, pool: list[dict]) -> str:
+    for s in pool:
+        if s["code"] == code:
+            return s["name"]
+    return code
+
+
+def _sector_for(code: str, pool: list[dict]) -> str:
+    for s in pool:
+        if s["code"] == code:
+            return s.get("sector", "")
+    return ""
+
+
+def load_thesis_context(code: str, cfg: dict) -> dict:
+    """构建 LLM 生成投资论点所需的数据上下文。
+
+    汇集:最新财务指标、近期评分趋势、近30天新闻摘要。
+    """
+    from ..data.fundamental import load_latest_financials
+    from ..data.sentiment_feed import load_news
+    from ..db import get_db
+
+    with get_db() as conn:
+        scores = conn.execute(
+            "SELECT trade_date, composite, signal FROM scores "
+            "WHERE code=? ORDER BY trade_date DESC LIMIT 10", (code,)
+        ).fetchall()
+
+    fin = load_latest_financials(code)
+    news = load_news(code, days=30)
+    news_texts = [(n.get("title") or "") + "。" + (n.get("raw_text") or "")[:300]
+                  for n in (news or [])[:20]]
+
+    return {
+        "code": code,
+        "name": _name_for(code, cfg["stock_pool"]),
+        "sector": _sector_for(code, cfg["stock_pool"]),
+        "financials": {k: v for k, v in (fin or {}).items()
+                       if k not in ("raw_json", "source") and v is not None},
+        "score_trend": [dict(r) for r in (scores or [])],
+        "recent_news": news_texts,
+    }

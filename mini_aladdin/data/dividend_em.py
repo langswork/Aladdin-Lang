@@ -1,1 +1,57 @@
-IiIi5Lic6LSi5YiG57qi5pa55qGIOuaMieWtl+auteWQjeWPluavj+iCoeiCoeWIqSzkuI3kvp3otZYgYWtzaGFyZSDnmoTliJfkvY3nva7jgIIiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBqc29uCmltcG9ydCBsb2dnaW5nCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGUKZnJvbSB1cmxsaWIucGFyc2UgaW1wb3J0IHVybGVuY29kZQpmcm9tIHVybGxpYi5yZXF1ZXN0IGltcG9ydCBSZXF1ZXN0LCB1cmxvcGVuCgpmcm9tIC55aWVsZF91bml0IGltcG9ydCBkaXZpZGVuZF9wZXJpb2RzLCB0cmFpbGluZ19kcHMKCmxvZyA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9fbmFtZV9fKQoKX1VSTCA9ICJodHRwczovL2RhdGFjZW50ZXItd2ViLmVhc3Rtb25leS5jb20vYXBpL2RhdGEvdjEvZ2V0IgoKCmRlZiBmZXRjaF9wbGFucyhjb2RlOiBzdHIsIHRpbWVvdXQ6IGZsb2F0ID0gMjApIC0+IGxpc3RbZGljdF06CiAgICAiIiLkuIDlj6ogQSDogqHnmoTlhajpg6jliIbnuqLmlrnmoYjjgILlpLHotKXov5Tlm57nqbrliJfooajjgIIiIiIKICAgIHF1ZXJ5ID0gdXJsZW5jb2RlKHsKICAgICAgICAicmVwb3J0TmFtZSI6ICJSUFRfU0hBUkVCT05VU19ERVQiLAogICAgICAgICJjb2x1bW5zIjogIlNFQ1VSSVRZX0NPREUsUkVQT1JUX0RBVEUsUFJFVEFYX0JPTlVTX1JNQixBU1NJR05fUFJPR1JFU1MsSU1QTF9QTEFOX1BST0ZJTEUiLAogICAgICAgICJwYWdlU2l6ZSI6ICI1MCIsCiAgICAgICAgInBhZ2VOdW1iZXIiOiAiMSIsCiAgICAgICAgInNvcnRDb2x1bW5zIjogIlJFUE9SVF9EQVRFIiwKICAgICAgICAic29ydFR5cGVzIjogIi0xIiwKICAgICAgICAic291cmNlIjogIldFQiIsCiAgICAgICAgImNsaWVudCI6ICJXRUIiLAogICAgICAgICJmaWx0ZXIiOiBmJyhTRUNVUklUWV9DT0RFPSJ7Y29kZX0iKScsCiAgICB9KQogICAgcmVxID0gUmVxdWVzdChfVVJMICsgIj8iICsgcXVlcnksIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogIm1pbmktYWxhZGRpbiJ9KQogICAgdHJ5OgogICAgICAgIHdpdGggdXJsb3BlbihyZXEsIHRpbWVvdXQ9dGltZW91dCkgYXMgcmVzcDoKICAgICAgICAgICAgcGF5bG9hZCA9IGpzb24ubG9hZHMocmVzcC5yZWFkKCkuZGVjb2RlKCJ1dGYtOCIpKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEgLSDljZXnpajlpLHotKXkuI3pmLvmlq0KICAgICAgICBsb2cud2FybmluZygi5YiG57qi5pa55qGI5ouJ5Y+W5aSx6LSlICVzOiAlcyIsIGNvZGUsIGUpCiAgICAgICAgcmV0dXJuIFtdCiAgICByb3dzID0gKChwYXlsb2FkLmdldCgicmVzdWx0Iikgb3Ige30pLmdldCgiZGF0YSIpKSBvciBbXQogICAgcGxhbnMgPSBbXQogICAgZm9yIHJvdyBpbiByb3dzOgogICAgICAgIHBsYW5zLmFwcGVuZCh7CiAgICAgICAgICAgICJyZXBvcnRfZGF0ZSI6IHN0cihyb3cuZ2V0KCJSRVBPUlRfREFURSIpIG9yICIiKVs6MTBdLAogICAgICAgICAgICAicHJldGF4X3Blcl8xMCI6IHJvdy5nZXQoIlBSRVRBWF9CT05VU19STUIiKSwKICAgICAgICAgICAgInByb2dyZXNzIjogcm93LmdldCgiQVNTSUdOX1BST0dSRVNTIikgb3IgIiIsCiAgICAgICAgfSkKICAgIHJldHVybiBwbGFucwoKCmRlZiBkaXZpZGVuZF95aWVsZF9wY3QoY29kZTogc3RyLCBjbG9zZTogZmxvYXQgfCBOb25lLCB0b2RheTogZGF0ZSB8IE5vbmUgPSBOb25lKSAtPiBmbG9hdCB8IE5vbmU6CiAgICAiIiLmnIDov5HlrozmlbTotKLlubTlubTmiqUr5Lit5oqlLOWKoOacrOW5tOS4reaKpSzpmaTku6XmnIDmlrDmlLbnm5jku7fjgIIiIiIKICAgIGlmIG5vdCBjbG9zZSBvciBjbG9zZSA8PSAwOgogICAgICAgIHJldHVybiBOb25lCiAgICB0b2RheSA9IHRvZGF5IG9yIGRhdGUudG9kYXkoKQogICAgZHBzID0gdHJhaWxpbmdfZHBzKGZldGNoX3BsYW5zKGNvZGUpLCBkaXZpZGVuZF9wZXJpb2RzKHRvZGF5LnllYXIsIHRvZGF5Lm1vbnRoKSkKICAgIGlmIGRwcyBpcyBOb25lOgogICAgICAgIHJldHVybiBOb25lCiAgICByZXR1cm4gcm91bmQoZHBzIC8gY2xvc2UgKiAxMDAsIDIpCg==
+"""东财分红方案:按字段名取每股股利,不依赖 akshare 的列位置。"""
+
+from __future__ import annotations
+
+import json
+import logging
+from datetime import date
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+from .yield_unit import dividend_periods, trailing_dps
+
+log = logging.getLogger(__name__)
+
+_URL = "https://datacenter-web.eastmoney.com/api/data/v1/get"
+
+
+def fetch_plans(code: str, timeout: float = 20) -> list[dict]:
+    """一只 A 股的全部分红方案。失败返回空列表。"""
+    query = urlencode({
+        "reportName": "RPT_SHAREBONUS_DET",
+        "columns": "SECURITY_CODE,REPORT_DATE,PRETAX_BONUS_RMB,ASSIGN_PROGRESS,IMPL_PLAN_PROFILE",
+        "pageSize": "50",
+        "pageNumber": "1",
+        "sortColumns": "REPORT_DATE",
+        "sortTypes": "-1",
+        "source": "WEB",
+        "client": "WEB",
+        "filter": f'(SECURITY_CODE="{code}")',
+    })
+    req = Request(_URL + "?" + query, headers={"User-Agent": "mini-aladdin"})
+    try:
+        with urlopen(req, timeout=timeout) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+    except Exception as e:  # noqa: BLE001 - 单票失败不阻断
+        log.warning("分红方案拉取失败 %s: %s", code, e)
+        return []
+    rows = ((payload.get("result") or {}).get("data")) or []
+    plans = []
+    for row in rows:
+        plans.append({
+            "report_date": str(row.get("REPORT_DATE") or "")[:10],
+            "pretax_per_10": row.get("PRETAX_BONUS_RMB"),
+            "progress": row.get("ASSIGN_PROGRESS") or "",
+        })
+    return plans
+
+
+def dividend_yield_pct(code: str, close: float | None, today: date | None = None) -> float | None:
+    """最近完整财年年报+中报,加本年中报,除以最新收盘价。"""
+    if not close or close <= 0:
+        return None
+    today = today or date.today()
+    dps = trailing_dps(fetch_plans(code), dividend_periods(today.year, today.month))
+    if dps is None:
+        return None
+    return round(dps / close * 100, 2)

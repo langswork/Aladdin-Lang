@@ -1,1 +1,25 @@
-IyBQeXRob24tZ2VuZXJhdGVkIGZpbGVzCl9fcHljYWNoZV9fLwoqLnB5W29jXQpidWlsZC8KZGlzdC8Kd2hlZWxzLwoqLmVnZy1pbmZvCgojIFZpcnR1YWwgZW52aXJvbm1lbnRzCi52ZW52CgojIOacrOWcsOmFjee9ruS4juWvhumSpQouZW52CgojIOi/kOihjOaXtuaVsOaNrjpTUUxpdGUg5bqT44CB5LiL6L2955qE5bm05oqlIFBERuOAgeeUn+aIkOeahOaKpeWRiijlnYflj6/ph43mlrDnlJ/miJAv5LiL6L29KQojIOW/hemhu+W4puWJjeWvvCAvIOmUmuWumuWIsOS7k+W6k+aguTrlkKbliJnkuZ/kvJrljLnphY0gbWluaV9hbGFkZGluL2RhdGEvIOi/meS4qua6kOeggeWMhQovZGF0YS8KL2xvZ3MvCgojIOa1i+ivleS4juezu+e7n+aWh+S7tgoucHl0ZXN0X2NhY2hlLwouRFNfU3RvcmUKCiMgQ2xhdWRlIENvZGUg5pys5py65Liq5Lq66YWN572uKOadg+mZkOaUvuihjOinhOWImeetiSzlm6DkurrogIzlvIIs5LiN5YWx5LqrKQouY2xhdWRlL3NldHRpbmdzLmxvY2FsLmpzb24K
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 本地配置与密钥
+.env
+
+# 运行时数据:SQLite 库、下载的年报 PDF、生成的报告(均可重新生成/下载)
+# 必须带前导 / 锚定到仓库根:否则也会匹配 mini_aladdin/data/ 这个源码包
+/data/
+/logs/
+
+# 测试与系统文件
+.pytest_cache/
+.DS_Store
+
+# Claude Code 本机个人配置(权限放行规则等,因人而异,不共享)
+.claude/settings.local.json

@@ -1,1 +1,114 @@
-IiIiRGVlcFNlZWsgQVBJIOWQjuerrzpPcGVuQUkg5YW85a655o6l5Y+jLOS4reaWh+mHkeiejeaWh+acrOihqOeOsOWlveS4lOaIkOacrOS9juOAggoK5LiOIENsYXVkZVNjb3JlciDlhbHnlKjlkIzkuIDku70gcnVicmljKOivhOWIhuWPo+W+hOi3qOWQjuerr+e7n+S4gCksSlNPTiDmqKHlvI/ovpPlh7os5oyH5pWw6YCA6YG/6YeN6K+V44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCB0aW1lCgppbXBvcnQgcmVxdWVzdHMKCmZyb20gLi5jb25maWcgaW1wb3J0IGxvYWRfY29uZmlnCmZyb20gLmJhc2UgaW1wb3J0IEJhc2VTY29yZXIsIExMTVNjb3JlLCBpbnB1dF9oYXNoLCB2YWxpZGF0ZV9sbG1fb3V0cHV0CmZyb20gLmNsYXVkZV9zY29yZXIgaW1wb3J0IFJVQlJJQ1MsIFBST01QVF9WRVJTSU9OCgoKZGVmIF9zYWZlX2pzb25fcGFyc2UocmF3OiBzdHIpIC0+IGRpY3Q6CiAgICAiIiLlrrnplJnop6PmnpBMTE3ov5Tlm57nmoRKU09OOiDlpITnkIZtYXJrZG93buS7o+eggeWdl+OAgeWkmuS9meaWh+acrOOAggoKICAgIOino+aekOWksei0peaKmyBWYWx1ZUVycm9yLOe7neS4jei/lOWbniLkuK3mgKc1MOWIhiLlhZzlupU65YWc5bqV5YC85Lya5L2c5Li65oiQ5Yqf57uT5p6cCiAgICDooqsgQ2FjaGVkU2NvcmVyIOWGmeWFpSBsbG1fc2NvcmVzIOe8k+WtmOW5tuawuOS5heWbuuWMlijnvJPlrZjplK7kuI3lkKvph43or5XorqHmlbApLAogICAg5LiA5qyh5Z2P6L6T5Ye65Lya5rGh5p+T5LmL5ZCO5omA5pyJ6YeN6LeR44CC5aSx6LSl5bqU6LWw6YeN6K+VLOmHjeivleWwveWImeaVtOaJueWksei0pSwKICAgIOS4jue9kee7nOWksei0peeahOWksei0peivreS5ieS4gOiHtOKAlOKAlOWugeWPr+acrOi9ruaXoOivhOWIhizkuI3pnZnpu5jlm7rljJblnY/mlbDmja7jgIIKICAgICIiIgogICAgaW1wb3J0IHJlCiAgICAjIDEuIOWwneivleebtOaOpeino+aekAogICAgdHJ5OgogICAgICAgIHJldHVybiBqc29uLmxvYWRzKHJhdykKICAgIGV4Y2VwdCAoanNvbi5KU09ORGVjb2RlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgIHBhc3MKICAgICMgMi4g5bCd6K+V5o+Q5Y+WIGBgYGpzb24gLi4uIGBgYCDku6PnoIHlnZcKICAgIG0gPSByZS5zZWFyY2gocidgYGAoPzpqc29uKT9ccyooXHsuKj9cfSlccypgYGAnLCByYXcsIHJlLkRPVEFMTCkKICAgIGlmIG06CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4ganNvbi5sb2FkcyhtLmdyb3VwKDEpKQogICAgICAgIGV4Y2VwdCAoanNvbi5KU09ORGVjb2RlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgICAgICBwYXNzCiAgICAjIDMuIOWwneivleaJvuesrOS4gOS4qiB7IOWIsOacgOWQjuS4gOS4qiB9CiAgICBtID0gcmUuc2VhcmNoKHInXHsuKlx9JywgcmF3LCByZS5ET1RBTEwpCiAgICBpZiBtOgogICAgICAgIHRyeToKICAgICAgICAgICAgcmV0dXJuIGpzb24ubG9hZHMobS5ncm91cCgwKSkKICAgICAgICBleGNlcHQgKGpzb24uSlNPTkRlY29kZUVycm9yLCBWYWx1ZUVycm9yKToKICAgICAgICAgICAgcGFzcwogICAgcmFpc2UgVmFsdWVFcnJvcihmIkxMTSDov5Tlm57ml6Dms5Xop6PmnpDkuLogSlNPTjoge3N0cihyYXcpWzoxMDBdIXJ9IikKCgpjbGFzcyBEZWVwU2Vla1Njb3JlcihCYXNlU2NvcmVyKToKICAgIG5hbWUgPSAiZGVlcHNlZWsiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNmZzogZGljdCB8IE5vbmUgPSBOb25lKToKICAgICAgICBjZmcgPSBjZmcgb3IgbG9hZF9jb25maWcoKQogICAgICAgIGMgPSBjZmdbImxsbSJdLmdldCgiZGVlcHNlZWsiLCB7fSkKICAgICAgICBzZWxmLm1vZGVsX2lkID0gYy5nZXQoIm1vZGVsIiwgImRlZXBzZWVrLWNoYXQiKQogICAgICAgIHNlbGYuYmFzZV91cmwgPSBjLmdldCgiYmFzZV91cmwiLCAiaHR0cHM6Ly9hcGkuZGVlcHNlZWsuY29tIikucnN0cmlwKCIvIikKICAgICAgICBzZWxmLm1heF9yZXRyaWVzID0gYy5nZXQoIm1heF9yZXRyaWVzIiwgMykKICAgICAgICBzZWxmLnByb21wdF92ZXJzaW9uID0gUFJPTVBUX1ZFUlNJT04KICAgICAgICBzZWxmLmFwaV9rZXkgPSBjLmdldCgiYXBpX2tleSIpIG9yIG9zLmVudmlyb24uZ2V0KCJERUVQU0VFS19BUElfS0VZIiwgIiIpCiAgICAgICAgaWYgbm90IHNlbGYuYXBpX2tleToKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCLmnKrphY3nva4gRGVlcFNlZWsgQVBJIGtleShjb25maWcubGxtLmRlZXBzZWVrLmFwaV9rZXkg5oiW546v5aKD5Y+Y6YePIERFRVBTRUVLX0FQSV9LRVkpIikKCiAgICBkZWYgX2NhbGxfb25lKHNlbGYsIHRleHQ6IHN0ciwgdGFzazogc3RyKSAtPiBMTE1TY29yZToKICAgICAgICBzeXN0ZW0gPSAoCiAgICAgICAgICAgIFJVQlJJQ1NbdGFza10KICAgICAgICAgICAgKyAnXG7lj6rov5Tlm57kuIDkuKpKU09O5a+56LGhLOagvOW8jzonCiAgICAgICAgICAgICd7InNjb3JlIjogPDAtMTAwPiwgImxhYmVsIjogInBvc2l0aXZlfG5ldXRyYWx8bmVnYXRpdmV8bi9hIiwgJwogICAgICAgICAgICAnImNvbmZpZGVuY2UiOiA8MC0xPiwgInJlYXNvbiI6ICLkuIDlj6Xor53nkIbnlLEs5LiN6LaF6L+HNTDlrZcifScKICAgICAgICApCiAgICAgICAgZGVsYXkgPSAyLjAKICAgICAgICBsYXN0X2VycjogRXhjZXB0aW9uIHwgTm9uZSA9IE5vbmUKICAgICAgICBmb3IgXyBpbiByYW5nZShzZWxmLm1heF9yZXRyaWVzKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcmVzcCA9IHJlcXVlc3RzLnBvc3QoCiAgICAgICAgICAgICAgICAgICAgZiJ7c2VsZi5iYXNlX3VybH0vY2hhdC9jb21wbGV0aW9ucyIsCiAgICAgICAgICAgICAgICAgICAgaGVhZGVycz17IkF1dGhvcml6YXRpb24iOiBmIkJlYXJlciB7c2VsZi5hcGlfa2V5fSJ9LAogICAgICAgICAgICAgICAgICAgIGpzb249ewogICAgICAgICAgICAgICAgICAgICAgICAibW9kZWwiOiBzZWxmLm1vZGVsX2lkLAogICAgICAgICAgICAgICAgICAgICAgICAibWVzc2FnZXMiOiBbeyJyb2xlIjogInN5c3RlbSIsICJjb250ZW50Ijogc3lzdGVtfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsicm9sZSI6ICJ1c2VyIiwgImNvbnRlbnQiOiB0ZXh0Wzo2MDAwXX1dLAogICAgICAgICAgICAgICAgICAgICAgICAidGVtcGVyYXR1cmUiOiAwLAogICAgICAgICAgICAgICAgICAgICAgICAibWF4X3Rva2VucyI6IDMwMCwKICAgICAgICAgICAgICAgICAgICAgICAgInJlc3BvbnNlX2Zvcm1hdCI6IHsidHlwZSI6ICJqc29uX29iamVjdCJ9LAogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgdGltZW91dD02MCwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHJlc3AucmFpc2VfZm9yX3N0YXR1cygpCiAgICAgICAgICAgICAgICAjIGNob2ljZXMg5Li656m6L+aXoCBjb250ZW50IOaXtueri+WNs+aKm+mUmei/m+mHjeivlSzkuI3opoEgSW5kZXhFcnJvciDnmb3nrYnkuIvkuIDova4KICAgICAgICAgICAgICAgIGNob2ljZXMgPSByZXNwLmpzb24oKS5nZXQoImNob2ljZXMiKSBvciBbXQogICAgICAgICAgICAgICAgaWYgbm90IGNob2ljZXM6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiRGVlcFNlZWsg5ZON5bqU5pegIGNob2ljZXMiKQogICAgICAgICAgICAgICAgcmF3ID0gKGNob2ljZXNbMF0uZ2V0KCJtZXNzYWdlIikgb3Ige30pLmdldCgiY29udGVudCIpCiAgICAgICAgICAgICAgICBpZiBub3QgcmF3OgogICAgICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIkRlZXBTZWVrIOWTjeW6lCBjb250ZW50IOS4uuepuiIpCiAgICAgICAgICAgICAgICAjIOWuuemUmTog5bCd6K+V5LuObWFya2Rvd27ku6PnoIHlnZfmj5Dlj5ZKU09OKOino+aekOWksei0peS8miByYWlzZSzotbDph43or5UpCiAgICAgICAgICAgICAgICBkYXRhID0gX3NhZmVfanNvbl9wYXJzZShyYXcpCiAgICAgICAgICAgICAgICBkYXRhID0gdmFsaWRhdGVfbGxtX291dHB1dChkYXRhKQogICAgICAgICAgICAgICAgcmV0dXJuIExMTVNjb3JlKAogICAgICAgICAgICAgICAgICAgIHRhc2s9dGFzaywgc2NvcmU9ZGF0YVsic2NvcmUiXSwgbGFiZWw9ZGF0YVsibGFiZWwiXSwKICAgICAgICAgICAgICAgICAgICBjb25maWRlbmNlPWRhdGFbImNvbmZpZGVuY2UiXSwgcmVhc29uPWRhdGFbInJlYXNvbiJdLAogICAgICAgICAgICAgICAgICAgICMg57yT5a2Y6ZSu55So6KO4IG1vZGVsX2lkKENhY2hlZFNjb3JlciDku6XmraTmn6Xor6Ip44CC5pu+5YaZICJkZWVwc2VlazpkZWVwc2Vlay1jaGF0IgogICAgICAgICAgICAgICAgICAgICMg5LiO5p+l6K+i6ZSuICJkZWVwc2Vlay1jaGF0IiDplJnkvY0sMTc2MiDmnaHnvJPlrZjlhajpg6jkuI3lj6/op4HjgIHmr4/ova7lhajph4/ph43ot5EKICAgICAgICAgICAgICAgICAgICBtb2RlbD1zZWxmLm1vZGVsX2lkLCBwcm9tcHRfdmVyc2lvbj1zZWxmLnByb21wdF92ZXJzaW9uLAogICAgICAgICAgICAgICAgICAgIGlucHV0X2hhc2g9aW5wdXRfaGFzaCh0ZXh0KSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEgLSDnvZHnu5wv6Kej5p6Q6ZSZ6K+v57uf5LiA6YCA6YG/6YeN6K+VCiAgICAgICAgICAgICAgICBsYXN0X2VyciA9IGUKICAgICAgICAgICAgICAgIHRpbWUuc2xlZXAoZGVsYXkpCiAgICAgICAgICAgICAgICBkZWxheSAqPSAyCiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKGYiRGVlcFNlZWsg6K+E5YiG5aSx6LSlKHtzZWxmLm1heF9yZXRyaWVzfeasoemHjeivleWQjikiKSBmcm9tIGxhc3RfZXJyCgogICAgZGVmIHNjb3JlX2JhdGNoKHNlbGYsIHRleHRzOiBsaXN0W3N0cl0sIHRhc2s6IHN0cikgLT4gbGlzdFtMTE1TY29yZV06CiAgICAgICAgcmV0dXJuIFtzZWxmLl9jYWxsX29uZSh0LCB0YXNrKSBmb3IgdCBpbiB0ZXh0c10K
+"""DeepSeek API 后端:OpenAI 兼容接口,中文金融文本表现好且成本低。
+
+与 ClaudeScorer 共用同一份 rubric(评分口径跨后端统一),JSON 模式输出,指数退避重试。
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import time
+
+import requests
+
+from ..config import load_config
+from .base import BaseScorer, LLMScore, input_hash, validate_llm_output
+from .claude_scorer import RUBRICS, PROMPT_VERSION
+
+
+def _safe_json_parse(raw: str) -> dict:
+    """容错解析LLM返回的JSON: 处理markdown代码块、多余文本。
+
+    解析失败抛 ValueError,绝不返回"中性50分"兜底:兜底值会作为成功结果
+    被 CachedScorer 写入 llm_scores 缓存并永久固化(缓存键不含重试计数),
+    一次坏输出会污染之后所有重跑。失败应走重试,重试尽则整批失败,
+    与网络失败的失败语义一致——宁可本轮无评分,不静默固化坏数据。
+    """
+    import re
+    # 1. 尝试直接解析
+    try:
+        return json.loads(raw)
+    except (json.JSONDecodeError, ValueError):
+        pass
+    # 2. 尝试提取 ```json ... ``` 代码块
+    m = re.search(r'```(?:json)?\s*(\{.*?\})\s*```', raw, re.DOTALL)
+    if m:
+        try:
+            return json.loads(m.group(1))
+        except (json.JSONDecodeError, ValueError):
+            pass
+    # 3. 尝试找第一个 { 到最后一个 }
+    m = re.search(r'\{.*\}', raw, re.DOTALL)
+    if m:
+        try:
+            return json.loads(m.group(0))
+        except (json.JSONDecodeError, ValueError):
+            pass
+    raise ValueError(f"LLM 返回无法解析为 JSON: {str(raw)[:100]!r}")
+
+
+class DeepSeekScorer(BaseScorer):
+    name = "deepseek"
+
+    def __init__(self, cfg: dict | None = None):
+        cfg = cfg or load_config()
+        c = cfg["llm"].get("deepseek", {})
+        self.model_id = c.get("model", "deepseek-chat")
+        self.base_url = c.get("base_url", "https://api.deepseek.com").rstrip("/")
+        self.max_retries = c.get("max_retries", 3)
+        self.prompt_version = PROMPT_VERSION
+        self.api_key = c.get("api_key") or os.environ.get("DEEPSEEK_API_KEY", "")
+        if not self.api_key:
+            raise RuntimeError("未配置 DeepSeek API key(config.llm.deepseek.api_key 或环境变量 DEEPSEEK_API_KEY)")
+
+    def _call_one(self, text: str, task: str) -> LLMScore:
+        system = (
+            RUBRICS[task]
+            + '\n只返回一个JSON对象,格式:'
+            '{"score": <0-100>, "label": "positive|neutral|negative|n/a", '
+            '"confidence": <0-1>, "reason": "一句话理由,不超过50字"}'
+        )
+        delay = 2.0
+        last_err: Exception | None = None
+        for _ in range(self.max_retries):
+            try:
+                resp = requests.post(
+                    f"{self.base_url}/chat/completions",
+                    headers={"Authorization": f"Bearer {self.api_key}"},
+                    json={
+                        "model": self.model_id,
+                        "messages": [{"role": "system", "content": system},
+                                     {"role": "user", "content": text[:6000]}],
+                        "temperature": 0,
+                        "max_tokens": 300,
+                        "response_format": {"type": "json_object"},
+                    },
+                    timeout=60,
+                )
+                resp.raise_for_status()
+                # choices 为空/无 content 时立即抛错进重试,不要 IndexError 白等下一轮
+                choices = resp.json().get("choices") or []
+                if not choices:
+                    raise ValueError("DeepSeek 响应无 choices")
+                raw = (choices[0].get("message") or {}).get("content")
+                if not raw:
+                    raise ValueError("DeepSeek 响应 content 为空")
+                # 容错: 尝试从markdown代码块提取JSON(解析失败会 raise,走重试)
+                data = _safe_json_parse(raw)
+                data = validate_llm_output(data)
+                return LLMScore(
+                    task=task, score=data["score"], label=data["label"],
+                    confidence=data["confidence"], reason=data["reason"],
+                    # 缓存键用裸 model_id(CachedScorer 以此查询)。曾写 "deepseek:deepseek-chat"
+                    # 与查询键 "deepseek-chat" 错位,1762 条缓存全部不可见、每轮全量重跑
+                    model=self.model_id, prompt_version=self.prompt_version,
+                    input_hash=input_hash(text),
+                )
+            except Exception as e:  # noqa: BLE001 - 网络/解析错误统一退避重试
+                last_err = e
+                time.sleep(delay)
+                delay *= 2
+        raise RuntimeError(f"DeepSeek 评分失败({self.max_retries}次重试后)") from last_err
+
+    def score_batch(self, texts: list[str], task: str) -> list[LLMScore]:
+        return [self._call_one(t, task) for t in texts]

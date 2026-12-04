@@ -1,1 +1,40 @@
-IiIi576O6IKh5o6l5YWl55qE57qv5Ye95pWw5rWL6K+VKOS4jeiuv+mXrue9kee7nCnjgIIiIiIKCmltcG9ydCBweXRlc3QKCmZyb20gbWluaV9hbGFkZGluLmRhdGEuZnVuZGFtZW50YWwgaW1wb3J0IG1hcF91c19pbmZvX3RvX2ZpbmFuY2lhbHMKCgpjbGFzcyBUZXN0TWFwVXNJbmZvOgogICAgZGVmIHRlc3RfZ3Jvd3RoX2FuZF9tYXJnaW5zKHNlbGYpOgogICAgICAgIGluZm8gPSB7CiAgICAgICAgICAgICJ0b3RhbFJldmVudWUiOiAxMDBfMDAwXzAwMCwKICAgICAgICAgICAgInJldmVudWVHcm93dGgiOiAwLjE3NywgICAgICMgWWFob28g5bCP5pWw5Y+j5b6EOjAuMTc3ID0gMTcuNyUKICAgICAgICAgICAgImVhcm5pbmdzR3Jvd3RoIjogMC4zMTcsCiAgICAgICAgICAgICJncm9zc01hcmdpbnMiOiAwLjY3OSwKICAgICAgICAgICAgInJlc2VhcmNoRGV2ZWxvcG1lbnQiOiA1XzAwMF8wMDAsCiAgICAgICAgICAgICJvcGVyYXRpbmdDYXNoZmxvdyI6IDIwXzAwMF8wMDAsCiAgICAgICAgICAgICJuZXRJbmNvbWVUb0NvbW1vbiI6IDE1XzAwMF8wMDAsCiAgICAgICAgICAgICJkZWJ0VG9FcXVpdHkiOiAyOS4xMTgsICAgICAjIOWUr+S4gOS+i+Wkljror6XlrZfmrrXlt7LmmK/nmb7liIbmlbAKICAgICAgICAgICAgInJldHVybk9uRXF1aXR5IjogMC4yNSwKICAgICAgICB9CiAgICAgICAgbSA9IG1hcF91c19pbmZvX3RvX2ZpbmFuY2lhbHMoaW5mbykKICAgICAgICBhc3NlcnQgbVsicmV2ZW51ZV95b3kiXSA9PSBweXRlc3QuYXBwcm94KDE3LjcpCiAgICAgICAgYXNzZXJ0IG1bInByb2ZpdF95b3kiXSA9PSBweXRlc3QuYXBwcm94KDMxLjcpCiAgICAgICAgYXNzZXJ0IG1bImdyb3NzX21hcmdpbiJdID09IHB5dGVzdC5hcHByb3goNjcuOSkKICAgICAgICBhc3NlcnQgbVsicmRfaW50ZW5zaXR5Il0gPT0gcHl0ZXN0LmFwcHJveCg1LjApCiAgICAgICAgYXNzZXJ0IG1bIm9jZl90b19wcm9maXQiXSA9PSBweXRlc3QuYXBwcm94KDEzMy4zMykgICMg5pig5bCE5bGC5L+d55WZ5Lik5L2N5bCP5pWwCiAgICAgICAgYXNzZXJ0IG1bInJvZSJdID09IHB5dGVzdC5hcHByb3goMjUuMCkKICAgICAgICAjIEQvRSAyOS4xMTglIC0+IOi0n+WAuueOhyA9IDAuMjkxMTggLyAxLjI5MTE4IOKJiCAyMi41NSUKICAgICAgICBhc3NlcnQgbVsiZGVidF9yYXRpbyJdID09IHB5dGVzdC5hcHByb3goMjIuNTUsIGFicz0wLjEpCgogICAgZGVmIHRlc3RfbWlzc2luZ19maWVsZHNfYXJlX25vbmUoc2VsZik6CiAgICAgICAgbSA9IG1hcF91c19pbmZvX3RvX2ZpbmFuY2lhbHMoeyJ0b3RhbFJldmVudWUiOiAxMDB9KQogICAgICAgIGFzc2VydCBtWyJyZXZlbnVlX3lveSJdIGlzIE5vbmUKICAgICAgICBhc3NlcnQgbVsicmRfaW50ZW5zaXR5Il0gaXMgTm9uZQogICAgICAgIGFzc2VydCBtWyJkZWJ0X3JhdGlvIl0gaXMgTm9uZQoKICAgIGRlZiB0ZXN0X25lZ2F0aXZlX2RlYnRfdG9fZXF1aXR5X25vdF9hYnN1cmQoc2VsZik6CiAgICAgICAgIyDogqHkuJzmnYPnm4rkuLrotJ/nmoTlhazlj7goRC9FIOS4uui0nyk66LSf5YC6546H5LiN6K6h566XLOe9riBOb25lCiAgICAgICAgbSA9IG1hcF91c19pbmZvX3RvX2ZpbmFuY2lhbHMoeyJkZWJ0VG9FcXVpdHkiOiAtNTAuMH0pCiAgICAgICAgYXNzZXJ0IG1bImRlYnRfcmF0aW8iXSBpcyBOb25lCg==
+"""美股接入的纯函数测试(不访问网络)。"""
+
+import pytest
+
+from mini_aladdin.data.fundamental import map_us_info_to_financials
+
+
+class TestMapUsInfo:
+    def test_growth_and_margins(self):
+        info = {
+            "totalRevenue": 100_000_000,
+            "revenueGrowth": 0.177,     # Yahoo 小数口径:0.177 = 17.7%
+            "earningsGrowth": 0.317,
+            "grossMargins": 0.679,
+            "researchDevelopment": 5_000_000,
+            "operatingCashflow": 20_000_000,
+            "netIncomeToCommon": 15_000_000,
+            "debtToEquity": 29.118,     # 唯一例外:该字段已是百分数
+            "returnOnEquity": 0.25,
+        }
+        m = map_us_info_to_financials(info)
+        assert m["revenue_yoy"] == pytest.approx(17.7)
+        assert m["profit_yoy"] == pytest.approx(31.7)
+        assert m["gross_margin"] == pytest.approx(67.9)
+        assert m["rd_intensity"] == pytest.approx(5.0)
+        assert m["ocf_to_profit"] == pytest.approx(133.33)  # 映射层保留两位小数
+        assert m["roe"] == pytest.approx(25.0)
+        # D/E 29.118% -> 负债率 = 0.29118 / 1.29118 ≈ 22.55%
+        assert m["debt_ratio"] == pytest.approx(22.55, abs=0.1)
+
+    def test_missing_fields_are_none(self):
+        m = map_us_info_to_financials({"totalRevenue": 100})
+        assert m["revenue_yoy"] is None
+        assert m["rd_intensity"] is None
+        assert m["debt_ratio"] is None
+
+    def test_negative_debt_to_equity_not_absurd(self):
+        # 股东权益为负的公司(D/E 为负):负债率不计算,置 None
+        m = map_us_info_to_financials({"debtToEquity": -50.0})
+        assert m["debt_ratio"] is None

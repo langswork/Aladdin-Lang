@@ -1,1 +1,294 @@
-IiIi5YKs5YyW5YmC5pel5Y6GKFBoYXNlMTogQW50aHJvcGljIEZpbmFuY2lhbCBTZXJ2aWNlcyBjYXRhbHlzdC1jYWxlbmRhciBza2lsbCDpm4bmiJAp44CCCgrlt6XkvZzmtYEoNeatpSk6CjEuIOWumuS5ieimhuebluiMg+WbtCAtPiAyLiDmlLbpm4blgqzljJbliYIgLT4gMy4g5pel5Y6G6KeG5Zu+IC0+IDQuIOWRqOmihOiniCAtPiA1LiDovpPlh7oKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgZGF0ZXRpbWUgYXMgZHQKaW1wb3J0IGxvZ2dpbmcKCmZyb20gLi5jb25maWcgaW1wb3J0IGxvYWRfY29uZmlnCmZyb20gLi5kYiBpbXBvcnQgZ2V0X2RiCgpsb2cgPSBsb2dnaW5nLmdldExvZ2dlcihfX25hbWVfXykKCkVWRU5UX1RZUEVTID0gWyJlYXJuaW5ncyIsICJwcm9kdWN0X2xhdW5jaCIsICJyZWd1bGF0b3J5IiwgImNvbmZlcmVuY2UiLCAiY29ycG9yYXRlIiwgIm1hY3JvIl0KSU1QQUNUX0xBQkVMUyA9IHsiaGlnaCI6ICLpq5giLCAibWVkaXVtIjogIuS4rSIsICJsb3ciOiAi5L2OIn0KCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIENSVUQKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCgpkZWYgYWRkX2NhdGFseXN0KGNvZGU6IHN0ciB8IE5vbmUsIGV2ZW50X2RhdGU6IHN0ciwgZXZlbnRfdHlwZTogc3RyLAogICAgICAgICAgICAgICAgIHRpdGxlOiBzdHIsIGV4cGVjdGVkX2ltcGFjdDogc3RyID0gIm1lZGl1bSIsCiAgICAgICAgICAgICAgICAgbm90ZXM6IHN0ciA9ICIiKSAtPiBpbnQ6CiAgICAiIiLmiYvliqjmt7vliqDlgqzljJbliYLkuovku7bjgIJjb2RlIOS4uiBOb25lIOihqOekuuWuj+ingi/ooYzkuJrkuovku7bjgIIKCiAgICBldmVudF90eXBlIOW/hemhu+aYrzogZWFybmluZ3MgLyBwcm9kdWN0X2xhdW5jaCAvIHJlZ3VsYXRvcnkgLyBjb25mZXJlbmNlIC8gY29ycG9yYXRlIC8gbWFjcm8KICAgICIiIgogICAgaWYgZXZlbnRfdHlwZSBub3QgaW4gRVZFTlRfVFlQRVM6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmImV2ZW50X3R5cGUg5b+F6aG75pivIHtFVkVOVF9UWVBFU30iKQogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIklOU0VSVCBJTlRPIGNhdGFseXN0cyhjb2RlLCBldmVudF9kYXRlLCBldmVudF90eXBlLCB0aXRsZSwgZXhwZWN0ZWRfaW1wYWN0LCAiCiAgICAgICAgICAgICJhY3R1YWxfb3V0Y29tZSkgVkFMVUVTKD8sPyw/LD8sPyw/KSIsCiAgICAgICAgICAgIChjb2RlLCBldmVudF9kYXRlLCBldmVudF90eXBlLCB0aXRsZSwgZXhwZWN0ZWRfaW1wYWN0LCBub3RlcyBvciBOb25lKSwKICAgICAgICApCiAgICAgICAgY29ubi5jb21taXQoKQogICAgICAgIGNpZCA9IGNvbm4uZXhlY3V0ZSgiU0VMRUNUIGxhc3RfaW5zZXJ0X3Jvd2lkKCkiKS5mZXRjaG9uZSgpWzBdCiAgICByZXR1cm4gY2lkCgoKZGVmIHJlbW92ZV9jYXRhbHlzdChjYXRhbHlzdF9pZDogaW50KSAtPiBib29sOgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIGNvbm4uZXhlY3V0ZSgiREVMRVRFIEZST00gY2F0YWx5c3RzIFdIRVJFIGlkPT8iLCAoY2F0YWx5c3RfaWQsKSkKICAgICAgICBjb25uLmNvbW1pdCgpCiAgICAgICAgcmV0dXJuIFRydWUKCgpkZWYgdXBkYXRlX291dGNvbWUoY2F0YWx5c3RfaWQ6IGludCwgYWN0dWFsX291dGNvbWU6IHN0cikgLT4gTm9uZToKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBjb25uLmV4ZWN1dGUoIlVQREFURSBjYXRhbHlzdHMgU0VUIGFjdHVhbF9vdXRjb21lPT8gV0hFUkUgaWQ9PyIsCiAgICAgICAgICAgICAgICAgICAgIChhY3R1YWxfb3V0Y29tZSwgY2F0YWx5c3RfaWQpKQogICAgICAgIGNvbm4uY29tbWl0KCkKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOafpeivogojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKCmRlZiB1cGNvbWluZyhjb2RlOiBzdHIgfCBOb25lID0gTm9uZSwgZGF5czogaW50ID0gMzAsCiAgICAgICAgICAgICBldmVudF90eXBlOiBzdHIgfCBOb25lID0gTm9uZSkgLT4gbGlzdFtkaWN0XToKICAgICIiIuacquadpSBOIOWkqeeahOWCrOWMluWJguWIl+ihqCzlj6/mjInogqHnpajlkoznsbvlnovov4fmu6TjgIIiIiIKICAgIHRvZGF5ID0gZHQuZGF0ZS50b2RheSgpLmlzb2Zvcm1hdCgpCiAgICBlbmQgPSAoZHQuZGF0ZS50b2RheSgpICsgZHQudGltZWRlbHRhKGRheXM9ZGF5cykpLmlzb2Zvcm1hdCgpCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgd2hlcmVzID0gWyJldmVudF9kYXRlIEJFVFdFRU4gPyBBTkQgPyJdCiAgICAgICAgcGFyYW1zOiBsaXN0ID0gW3RvZGF5LCBlbmRdCiAgICAgICAgaWYgY29kZToKICAgICAgICAgICAgd2hlcmVzLmFwcGVuZCgiY29kZT0/IikKICAgICAgICAgICAgcGFyYW1zLmFwcGVuZChjb2RlKQogICAgICAgIGlmIGV2ZW50X3R5cGU6CiAgICAgICAgICAgIHdoZXJlcy5hcHBlbmQoImV2ZW50X3R5cGU9PyIpCiAgICAgICAgICAgIHBhcmFtcy5hcHBlbmQoZXZlbnRfdHlwZSkKICAgICAgICBzcWwgPSAoIlNFTEVDVCAqIEZST00gY2F0YWx5c3RzIFdIRVJFICIgKyAiIEFORCAiLmpvaW4od2hlcmVzKQogICAgICAgICAgICAgICArICIgT1JERVIgQlkgZXZlbnRfZGF0ZSBBU0MsIGV4cGVjdGVkX2ltcGFjdCBERVNDIikKICAgICAgICByb3dzID0gY29ubi5leGVjdXRlKHNxbCwgcGFyYW1zKS5mZXRjaGFsbCgpCiAgICByZXR1cm4gW2RpY3QocikgZm9yIHIgaW4gcm93c10KCgpkZWYgdXBjb21pbmdfd2Vla2x5X3ByZXZpZXcoY29kZXM6IGxpc3Rbc3RyXSB8IE5vbmUgPSBOb25lLCBkYXlzOiBpbnQgPSA3KSAtPiBkaWN0OgogICAgIiIi55Sf5oiQ5pyq5p2l5LiA5ZGo5YKs5YyW5YmC6aKE6KeIKFN0ZXAgNDogV2Vla2x5IFByZXZpZXcp44CCCgogICAg6L+U5ZueIHsidGhpc193ZWVrIjogWy4uLl0sICJuZXh0X3dlZWsiOiBbLi4uXSwgImhpZ2hfaW1wYWN0IjogWy4uLl19CiAgICAiIiIKICAgIHRvZGF5ID0gZHQuZGF0ZS50b2RheSgpCiAgICB3ZWVrX2VuZCA9IHRvZGF5ICsgZHQudGltZWRlbHRhKGRheXM9NykKICAgIG5leHRfZW5kID0gdG9kYXkgKyBkdC50aW1lZGVsdGEoZGF5cz0xNCkKICAgIGFsbF9ldmVudHMgPSB1cGNvbWluZyhkYXlzPTE0KQoKICAgIGlmIGNvZGVzOgogICAgICAgIGFsbF9ldmVudHMgPSBbZSBmb3IgZSBpbiBhbGxfZXZlbnRzIGlmIGVbImNvZGUiXSBpbiBjb2RlcyBvciBlWyJjb2RlIl0gaXMgTm9uZV0KCiAgICB0aGlzX3dlZWsgPSBbZSBmb3IgZSBpbiBhbGxfZXZlbnRzIGlmIGVbImV2ZW50X2RhdGUiXSA8PSB3ZWVrX2VuZC5pc29mb3JtYXQoKV0KICAgIG5leHRfd2VlayA9IFtlIGZvciBlIGluIGFsbF9ldmVudHMKICAgICAgICAgICAgICAgICBpZiB3ZWVrX2VuZC5pc29mb3JtYXQoKSA8IGVbImV2ZW50X2RhdGUiXSA8PSBuZXh0X2VuZC5pc29mb3JtYXQoKV0KICAgIGhpZ2ggPSBbZSBmb3IgZSBpbiB0aGlzX3dlZWsgaWYgZVsiZXhwZWN0ZWRfaW1wYWN0Il0gPT0gImhpZ2giXQoKICAgIHJldHVybiB7CiAgICAgICAgImdlbmVyYXRlZF9hdCI6IHRvZGF5Lmlzb2Zvcm1hdCgpLAogICAgICAgICJsb29rYWhlYWRfZGF5cyI6IGRheXMsCiAgICAgICAgInRvdGFsX2V2ZW50cyI6IGxlbihhbGxfZXZlbnRzKSwKICAgICAgICAidGhpc193ZWVrIjogdGhpc193ZWVrLAogICAgICAgICJuZXh0X3dlZWsiOiBuZXh0X3dlZWssCiAgICAgICAgImhpZ2hfaW1wYWN0X3RoaXNfd2VlayI6IGhpZ2gsCiAgICAgICAgInN1bW1hcnkiOiAoCiAgICAgICAgICAgIGYi5pys5ZGoIHtsZW4odGhpc193ZWVrKX0g5Liq5LqL5Lu2KOmrmOW9seWTjSB7bGVuKGhpZ2gpfSDkuKopLCIKICAgICAgICAgICAgZiLkuIvlkagge2xlbihuZXh0X3dlZWspfSDkuKoiCiAgICAgICAgKSwKICAgIH0KCgpkZWYgcGFzdChjYXRhbHlzdF9pZDogaW50IHwgTm9uZSA9IE5vbmUsIGRheXM6IGludCA9IDkwKSAtPiBsaXN0W2RpY3RdOgogICAgIiIi5bey5Y+R55Sf55qE5YKs5YyW5YmC5Y6G5Y+y44CCIiIiCiAgICB0b2RheSA9IGR0LmRhdGUudG9kYXkoKS5pc29mb3JtYXQoKQogICAgc3RhcnQgPSAoZHQuZGF0ZS50b2RheSgpIC0gZHQudGltZWRlbHRhKGRheXM9ZGF5cykpLmlzb2Zvcm1hdCgpCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgd2hlcmVzID0gWyJldmVudF9kYXRlIDw9ID8iLCAiZXZlbnRfZGF0ZSA+PSA/Il0KICAgICAgICBwYXJhbXMgPSBbdG9kYXksIHN0YXJ0XQogICAgICAgIGlmIGNhdGFseXN0X2lkIGlzIG5vdCBOb25lOgogICAgICAgICAgICB3aGVyZXMuYXBwZW5kKCJpZD0/IikKICAgICAgICAgICAgcGFyYW1zLmFwcGVuZChzdHIoY2F0YWx5c3RfaWQpKQogICAgICAgIHJvd3MgPSBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICJTRUxFQ1QgKiBGUk9NIGNhdGFseXN0cyBXSEVSRSAiICsgIiBBTkQgIi5qb2luKHdoZXJlcykKICAgICAgICAgICAgKyAiIE9SREVSIEJZIGV2ZW50X2RhdGUgREVTQyIsIHBhcmFtcykuZmV0Y2hhbGwoKQogICAgcmV0dXJuIFtkaWN0KHIpIGZvciByIGluIHJvd3NdCgoKZGVmIHNob3VsZF9zY2FuKGludGVydmFsX2RheXM6IGludCA9IDcpIC0+IGJvb2w6CiAgICAiIiLot53kuIrmrKHmiavmj4/mmK/lkKblt7Lmu6Hpl7TpmpQo5oyJIGNhdGFseXN0cyDooaggTUFYKGNyZWF0ZWRfYXQpKTvnqbrooajov5Tlm54gVHJ1ZeOAggoKICAgICJhdXRvX3NjYW5fd2Vla2x5IiDnmoTlrojljas6c2Nhbl9hbmRfc2VlZCDpgJDnpajmiZPmlbDmja7mupDjgIHmnIDlnY8gMjArIOWIhumSnywKICAgIOayoeaciei/meS4quWuiOWNq+S8muavj+i9ruWFqOmHj+aJqyjlrqHorqHlj5HnjrAp44CCCiAgICAiIiIKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICByb3cgPSBjb25uLmV4ZWN1dGUoIlNFTEVDVCBNQVgoY3JlYXRlZF9hdCkgbSBGUk9NIGNhdGFseXN0cyIpLmZldGNob25lKCkKICAgIGlmIG5vdCByb3cgb3Igbm90IHJvd1sibSJdOgogICAgICAgIHJldHVybiBUcnVlCiAgICB0cnk6CiAgICAgICAgbGFzdCA9IGR0LmRhdGV0aW1lLmZyb21pc29mb3JtYXQocm93WyJtIl0pCiAgICBleGNlcHQgKFR5cGVFcnJvciwgVmFsdWVFcnJvcik6CiAgICAgICAgcmV0dXJuIFRydWUKICAgIHJldHVybiAoZHQuZGF0ZXRpbWUubm93KCkgLSBsYXN0KS5kYXlzID49IGludGVydmFsX2RheXMKCgpkZWYgc2Nhbl9hbmRfc2VlZChjZmc6IGRpY3QgfCBOb25lID0gTm9uZSkgLT4gZGljdFtzdHIsIGludF06CiAgICAiIiLku44gQUtTaGFyZSDotKLmiqXml6Xljoboh6rliqjloavlhYXlgqzljJbliYLnp43lrZAo5bmC562JOuW3suWtmOWcqOWImei3s+i/hynjgIIKCiAgICDov5Tlm54ge2NvZGU6IOaWsOWinuaVsOmHj33jgIIKICAgICIiIgogICAgY2ZnID0gY2ZnIG9yIGxvYWRfY29uZmlnKCkKICAgIGNvZGVzID0gW3NbImNvZGUiXSBmb3IgcyBpbiBjZmdbInN0b2NrX3Bvb2wiXV0KICAgIHRvZGF5ID0gZHQuZGF0ZS50b2RheSgpCgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIGV4aXN0aW5nOiBzZXRbdHVwbGVbc3RyLCBzdHIsIHN0cl1dID0gc2V0KCkKICAgICAgICBmb3IgciBpbiBjb25uLmV4ZWN1dGUoIlNFTEVDVCBjb2RlLCBldmVudF9kYXRlLCB0aXRsZSBGUk9NIGNhdGFseXN0cyIpLmZldGNoYWxsKCk6CiAgICAgICAgICAgIGV4aXN0aW5nLmFkZCgoclsiY29kZSJdIG9yICIiLCByWyJldmVudF9kYXRlIl0sIHJbInRpdGxlIl1bOjUwXSkpCgogICAgYWRkZWQ6IGRpY3Rbc3RyLCBpbnRdID0ge30KICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjogICMg5Y2V6L+e5o6l5aSN55SoLOS4jeWGjeavj+iCoeW8gOS4gOS4quaWsOi/nuaOpQogICAgICAgIGZvciBjb2RlIGluIGNvZGVzOgogICAgICAgICAgICBhZGRlZFtjb2RlXSA9IDAKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgZXZlbnRzID0gX2Rpc2NvdmVyX2Vhcm5pbmdzX2V2ZW50cyhjb2RlLCB0b2RheSkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICAgICAgIyDov5nph4zljp/mnaXmmK8gbG9nLmRlYnVnLOiAjOaXpeW/l+e6p+WIq+aYryBJTkZPIOKAlOKAlCDlvILluLjooqvlrozlhajlkJ7mjoksCiAgICAgICAgICAgICAgICAjIGNhdGFseXN0cyDooajnqbrkuoblh6DkuKrmnIjkuZ/msqHkurrnn6XpgZPjgILmlLnmiJAgd2FybmluZyDlubbluKbkuIrloIbmoIjjgIIKICAgICAgICAgICAgICAgIGxvZy53YXJuaW5nKCLlgqzljJbliYLlj5HnjrDlpLHotKUgJXM6ICVzIiwgY29kZSwgZSkKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGZvciBldiBpbiBldmVudHM6CiAgICAgICAgICAgICAgICBrZXkgPSAoY29kZSwgZXZbImV2ZW50X2RhdGUiXSwgZXZbInRpdGxlIl1bOjUwXSkKICAgICAgICAgICAgICAgIGlmIGtleSBpbiBleGlzdGluZzoKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgICAgICJJTlNFUlQgSU5UTyBjYXRhbHlzdHMoY29kZSwgZXZlbnRfZGF0ZSwgZXZlbnRfdHlwZSwgdGl0bGUsIGV4cGVjdGVkX2ltcGFjdCkgIgogICAgICAgICAgICAgICAgICAgICJWQUxVRVMoPyw/LD8sPyw/KSIsCiAgICAgICAgICAgICAgICAgICAgKGNvZGUsIGV2WyJldmVudF9kYXRlIl0sIGV2WyJldmVudF90eXBlIl0sIGV2WyJ0aXRsZSJdLCBldlsiZXhwZWN0ZWRfaW1wYWN0Il0pLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYWRkZWRbY29kZV0gKz0gMQogICAgICAgICAgICAgICAgZXhpc3RpbmcuYWRkKGtleSkKICAgICAgICAgICAgY29ubi5jb21taXQoKQogICAgICAgICAgICBpZiBhZGRlZFtjb2RlXToKICAgICAgICAgICAgICAgIGxvZy5pbmZvKCIlcyDmlrDlop4gJWQg5Liq5YKs5YyW5YmCIiwgY29kZSwgYWRkZWRbY29kZV0pCgogICAgdG90YWwgPSBzdW0oYWRkZWQudmFsdWVzKCkpCiAgICBsb2cuaW5mbygi5YKs5YyW5YmC5omr5o+P5a6M5oiQOuaAu+iuoeaWsOWiniAlZCDmnaEiLCB0b3RhbCkKICAgIHJldHVybiBhZGRlZAoKCiMg5a6a5pyf5oql5ZGK5rOV5a6a5oqr6Zyy5oiq5q2i5pelOuS4gOWto+aKpS/lubTmiqUgNC0zMCzljYrlubTmiqUgOC0zMSzkuInlraPmiqUgMTAtMzHjgIIKIyDkuI4gY29tcGxpYW5jZS9jaGVja3MucHkg55qEIERJU0NMT1NVUkVfREVBRExJTkVTIOWQjOWPo+W+hOOAggojIOWAvCA9ICjmiKrmraLmnIgsIOaIquatouaXpSwg5bm05Lu95YGP56e7KTrlubTmiqXnmoTmiqXlkYrmnJ/lnKjlubTmnKss5oiq5q2i5pel5Zyo5qyh5bm044CCCl9ERUFETElORV9CWV9QRVJJT0RfRU5EID0gewogICAgKDMsIDMxKTogKDQsIDMwLCAwKSwKICAgICg2LCAzMCk6ICg4LCAzMSwgMCksCiAgICAoOSwgMzApOiAoMTAsIDMxLCAwKSwKICAgICgxMiwgMzEpOiAoNCwgMzAsIDEpLAp9Cl9QRVJJT0RfTEFCRUxTID0gezM6ICLkuIDlraPmiqUiLCA2OiAi5Y2K5bm05oqlIiwgOTogIuS4ieWto+aKpSIsIDEyOiAi5bm05oqlIn0KCgpkZWYgX2RlYWRsaW5lX29mKHBlcmlvZF9lbmQ6IGR0LmRhdGUpIC0+IGR0LmRhdGUgfCBOb25lOgogICAgIiIi5oql5ZGK5pyf5pyf5pyr5pelIC0+IOazleWumuaKq+mcsuaIquatouaXpeOAgumdnuagh+WHhuacn+acq+aXpei/lOWbniBOb25l44CCIiIiCiAgICBzcGVjID0gX0RFQURMSU5FX0JZX1BFUklPRF9FTkQuZ2V0KChwZXJpb2RfZW5kLm1vbnRoLCBwZXJpb2RfZW5kLmRheSkpCiAgICBpZiBzcGVjIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIG1vbnRoLCBkYXksIHllYXJfc2hpZnQgPSBzcGVjCiAgICByZXR1cm4gZHQuZGF0ZShwZXJpb2RfZW5kLnllYXIgKyB5ZWFyX3NoaWZ0LCBtb250aCwgZGF5KQoKCmRlZiBfcGFyc2VfcmVwb3J0X3BlcmlvZChyYXc6IG9iamVjdCkgLT4gZHQuZGF0ZSB8IE5vbmU6CiAgICAiIiLop6PmnpDjgIzmiqXlkYrmnJ/jgI3jgIJBS1NoYXJlIOe7meeahOaYryAnMjAyNi0wNi0zMCco5bim5qiq57q/LOW9k+WJjeWunumZheagvOW8jyksCiAgICDkvYbkuZ/lhbzlrrkgJzIwMjYwNjMwJyDov5nnp43ntKflh5Hlhpnms5XigJTigJTml6fku6PnoIHmjInntKflh5HmoLzlvI/liIfniYcs5LqO5piv5oqKCiAgICAnMjAyNi0wNi0zMCcg5YiH5oiQICcyMDI2LTA2LS0zJyDlho0gZnJvbWlzb2Zvcm1hdCzmr4/kuIDooYzpg73mipsgVmFsdWVFcnJvciDooqsgY29udGludWUsCiAgICDnu5PmnpwgNTMg5Y+q6IKh56Wo5rC46L+c5omr5Ye6IDAg5p2h5LqL5Lu244CCIiIiCiAgICBzID0gc3RyKHJhdykuc3RyaXAoKQogICAgaWYgbm90IHM6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGZvciBmbXQgaW4gKCIlWS0lbS0lZCIsICIlWSVtJWQiKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJldHVybiBkdC5kYXRldGltZS5zdHJwdGltZShzLCBmbXQpLmRhdGUoKQogICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICBjb250aW51ZQogICAgcmV0dXJuIE5vbmUKCgpkZWYgX2Rpc2Nsb3NlZF9wZXJpb2RzKGNvZGU6IHN0cikgLT4gc2V0W2R0LmRhdGVdIHwgTm9uZToKICAgICIiIuivpeiCoeW3suaKq+mcsueahOaKpeWRiuacn+mbhuWQiOOAggoKICAgIOi/lOWbniBOb25lID0g5o6l5Y+j5oyC5LqGL+aXoOe9kee7nCjlj5bkuI3liLAs5LiN562J5LqOIuayoeacieaKq+mcsiIp4oCU4oCUCiAgICDosIPnlKjmlrnlv4XpobvljLrliIY65q2k5pe256eN5YWl5pyq5p2l5YWo6YOoIDQg5Liq5a2j5bqm5Lya5oqK5YGH5LqL5Lu25YaZ5ruh5pel5Y6G44CCCiAgICDov5Tlm57nqbrpm4YgPSDmjqXlj6PmraPluLgs56Gu5a6e5rKh5pyJ5bey5oqr6Zyy5oql5ZGK5pyf44CCCiAgICAiIiIKICAgIGltcG9ydCBha3NoYXJlIGFzIGFrCiAgICBmcm9tIC4uZGF0YS5fbmV0IGltcG9ydCBSRVBPUlRfVElNRU9VVCwgY2FsbF93aXRoX3RpbWVvdXQKICAgIHRyeToKICAgICAgICBkZiA9IGNhbGxfd2l0aF90aW1lb3V0KGFrLnN0b2NrX2ZpbmFuY2lhbF9hYnN0cmFjdF90aHMsIHN5bWJvbD1jb2RlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaW5kaWNhdG9yPSLmjInmiqXlkYrmnJ8iLCB0aW1lb3V0PVJFUE9SVF9USU1FT1VULAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd2hhdD1mIui0ouaKpeaRmOimgXtjb2RlfSIpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgIGxvZy53YXJuaW5nKCLotKLmiqXmkZjopoHmi4nlj5blpLHotKUgJXM6ICVzIiwgY29kZSwgZSkKICAgICAgICByZXR1cm4gTm9uZQogICAgaWYgZGYgaXMgTm9uZSBvciBkZi5lbXB0eToKICAgICAgICByZXR1cm4gc2V0KCkKICAgIG91dDogc2V0W2R0LmRhdGVdID0gc2V0KCkKICAgIGZvciByYXcgaW4gZGYuZ2V0KCLmiqXlkYrmnJ8iLCBbXSk6CiAgICAgICAgZCA9IF9wYXJzZV9yZXBvcnRfcGVyaW9kKHJhdykKICAgICAgICBpZiBkIGlzIG5vdCBOb25lOgogICAgICAgICAgICBvdXQuYWRkKGQpCiAgICByZXR1cm4gb3V0CgoKZGVmIF9kaXNjb3Zlcl9lYXJuaW5nc19ldmVudHMoY29kZTogc3RyLCB0b2RheTogZHQuZGF0ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9va2FoZWFkX2RheXM6IGludCA9IDQwMCkgLT4gbGlzdFtkaWN0XToKICAgICIiIuacquadpeW+heaKq+mcsueahOWumuacn+aKpeWRiuS6i+S7tuOAggoKICAgIOWPo+W+hOivtOaYjjpBS1NoYXJlIOeahOi0ouaKpeaRmOimgeaOpeWPo+WPquiDvee7meWHuioq5bey5oqr6ZyyKirnmoTmiqXlkYrmnJ8s5ou/5LiN5Yiw5YWs5Y+46aKE57qm5oqr6Zyy5pelCiAgICAoc3RvY2tfeXlzal9lbSAvIHN0b2NrX3JlcG9ydF9kaXNjbG9zdXJlIOi/meS4pOS4quecn+ato+eahOaXpeWOhuaOpeWPo+WcqOW9k+WJjeemu+e6v+a6kOS4i+Wdh+W3suWkseaViCnjgIIKICAgIOaJgOS7pei/memHjOeUqOW3suaKq+mcsuaKpeWRiuacn+aOqOaWreOAjOS4i+S4gOS4quWwmuacquaKq+mcsueahOaKpeWRiuacn+OAjSzlho3mjILliLDlroPnmoQqKuazleWumuaKq+mcsuaIquatouaXpSoq5LiK44CCCiAgICBldmVudF9kYXRlIOaYr+ebkeeuoeaIquatouaXpSzkuI3mmK/lhazlj7jlrp7pmYXpooTnuqbml6XigJTigJTmoIfpopjph4zlt7LmoIfmmI4s5LiN6KaB5b2T5oiQ6aKE57qm5pel5pyf55So44CCCgogICAg5o6l5Y+j5oyC5o6J5pe26L+U5ZueIFtdIOW5tuWRiuitpjrlroHlj68i6K+l6IKh5pys6L2u5peg5LqL5Lu2IizkuZ/kuI3mioogNCDkuKrlraPluqblhajnp43miJDlgYfkuovku7bjgIIKCiAgICBsb29rYWhlYWQg6buY6K6k57qmIDEzIOS4quaciDrkuIDmrKHmiormnKrmnaXlm5vkuKrlraPluqbpg73np43ov5vooajph4ws6L+Z5qC35Lik5qyh5omr5o+P5LmL6Ze0CiAgICAoYXV0b19zY2FuX3dlZWtseSnml6XljobkuZ/kuI3kvJrnqbo755yf5q2j5Yaz5a6a6aG16Z2i5pi+56S66IyD5Zu055qE5pivIHVwY29taW5nKGRheXM9Li4uKeOAggogICAgIiIiCiAgICBob3Jpem9uID0gdG9kYXkgKyBkdC50aW1lZGVsdGEoZGF5cz1sb29rYWhlYWRfZGF5cykKICAgIGRpc2Nsb3NlZCA9IF9kaXNjbG9zZWRfcGVyaW9kcyhjb2RlKQogICAgaWYgZGlzY2xvc2VkIGlzIE5vbmU6CiAgICAgICAgbG9nLndhcm5pbmcoIui0ouaKpeaRmOimgeaOpeWPo+S4jeWPr+eUqCzot7Pov4fkuovku7blj5HnjrAgJXMo5LiN56eN5YWl5Lu75L2V5LqL5Lu2KSIsIGNvZGUpCiAgICAgICAgcmV0dXJuIFtdCgogICAgZXZlbnRzOiBsaXN0W2RpY3RdID0gW10KICAgIGZvciB5ZWFyIGluICh0b2RheS55ZWFyLCB0b2RheS55ZWFyICsgMSwgdG9kYXkueWVhciArIDIpOgogICAgICAgIGZvciBtb250aCBpbiAoMywgNiwgOSwgMTIpOgogICAgICAgICAgICBwZXJpb2RfZW5kID0gZHQuZGF0ZSh5ZWFyLCBtb250aCwgMzAgaWYgbW9udGggIT0gMyBlbHNlIDMxKQogICAgICAgICAgICBkZWFkbGluZSA9IF9kZWFkbGluZV9vZihwZXJpb2RfZW5kKQogICAgICAgICAgICBpZiBkZWFkbGluZSBpcyBOb25lIG9yIGRlYWRsaW5lIDwgdG9kYXkgb3IgZGVhZGxpbmUgPiBob3Jpem9uOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaWYgcGVyaW9kX2VuZCBpbiBkaXNjbG9zZWQ6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBsYWJlbCA9IF9QRVJJT0RfTEFCRUxTW21vbnRoXQogICAgICAgICAgICBldmVudHMuYXBwZW5kKHsKICAgICAgICAgICAgICAgICJldmVudF9kYXRlIjogZGVhZGxpbmUuaXNvZm9ybWF0KCksCiAgICAgICAgICAgICAgICAiZXZlbnRfdHlwZSI6ICJlYXJuaW5ncyIsCiAgICAgICAgICAgICAgICAidGl0bGUiOiBmIntjb2RlfSB7eWVhcn17bGFiZWx95rOV5a6a5oqr6Zyy5oiq5q2i5pelKOaKpeWRiuacnyB7cGVyaW9kX2VuZC5pc29mb3JtYXQoKX0pIiwKICAgICAgICAgICAgICAgICJleHBlY3RlZF9pbXBhY3QiOiAiaGlnaCIgaWYgZGVhZGxpbmUgPD0gdG9kYXkgKyBkdC50aW1lZGVsdGEoZGF5cz0zMCkgZWxzZSAibWVkaXVtIiwKICAgICAgICAgICAgfSkKICAgIHJldHVybiBldmVudHMK
+"""催化剂日历(Phase1: Anthropic Financial Services catalyst-calendar skill 集成)。
+
+工作流(5步):
+1. 定义覆盖范围 -> 2. 收集催化剂 -> 3. 日历视图 -> 4. 周预览 -> 5. 输出
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import logging
+
+from ..config import load_config
+from ..db import get_db
+
+log = logging.getLogger(__name__)
+
+EVENT_TYPES = ["earnings", "product_launch", "regulatory", "conference", "corporate", "macro"]
+IMPACT_LABELS = {"high": "高", "medium": "中", "low": "低"}
+
+
+# ---------------------------------------------------------------------------
+# CRUD
+# ---------------------------------------------------------------------------
+
+
+def add_catalyst(code: str | None, event_date: str, event_type: str,
+                 title: str, expected_impact: str = "medium",
+                 notes: str = "") -> int:
+    """手动添加催化剂事件。code 为 None 表示宏观/行业事件。
+
+    event_type 必须是: earnings / product_launch / regulatory / conference / corporate / macro
+    """
+    if event_type not in EVENT_TYPES:
+        raise ValueError(f"event_type 必须是 {EVENT_TYPES}")
+    with get_db() as conn:
+        conn.execute(
+            "INSERT INTO catalysts(code, event_date, event_type, title, expected_impact, "
+            "actual_outcome) VALUES(?,?,?,?,?,?)",
+            (code, event_date, event_type, title, expected_impact, notes or None),
+        )
+        conn.commit()
+        cid = conn.execute("SELECT last_insert_rowid()").fetchone()[0]
+    return cid
+
+
+def remove_catalyst(catalyst_id: int) -> bool:
+    with get_db() as conn:
+        conn.execute("DELETE FROM catalysts WHERE id=?", (catalyst_id,))
+        conn.commit()
+        return True
+
+
+def update_outcome(catalyst_id: int, actual_outcome: str) -> None:
+    with get_db() as conn:
+        conn.execute("UPDATE catalysts SET actual_outcome=? WHERE id=?",
+                     (actual_outcome, catalyst_id))
+        conn.commit()
+
+
+# ---------------------------------------------------------------------------
+# 查询
+# ---------------------------------------------------------------------------
+
+
+def upcoming(code: str | None = None, days: int = 30,
+             event_type: str | None = None) -> list[dict]:
+    """未来 N 天的催化剂列表,可按股票和类型过滤。"""
+    today = dt.date.today().isoformat()
+    end = (dt.date.today() + dt.timedelta(days=days)).isoformat()
+    with get_db() as conn:
+        wheres = ["event_date BETWEEN ? AND ?"]
+        params: list = [today, end]
+        if code:
+            wheres.append("code=?")
+            params.append(code)
+        if event_type:
+            wheres.append("event_type=?")
+            params.append(event_type)
+        sql = ("SELECT * FROM catalysts WHERE " + " AND ".join(wheres)
+               + " ORDER BY event_date ASC, expected_impact DESC")
+        rows = conn.execute(sql, params).fetchall()
+    return [dict(r) for r in rows]
+
+
+def upcoming_weekly_preview(codes: list[str] | None = None, days: int = 7) -> dict:
+    """生成未来一周催化剂预览(Step 4: Weekly Preview)。
+
+    返回 {"this_week": [...], "next_week": [...], "high_impact": [...]}
+    """
+    today = dt.date.today()
+    week_end = today + dt.timedelta(days=7)
+    next_end = today + dt.timedelta(days=14)
+    all_events = upcoming(days=14)
+
+    if codes:
+        all_events = [e for e in all_events if e["code"] in codes or e["code"] is None]
+
+    this_week = [e for e in all_events if e["event_date"] <= week_end.isoformat()]
+    next_week = [e for e in all_events
+                 if week_end.isoformat() < e["event_date"] <= next_end.isoformat()]
+    high = [e for e in this_week if e["expected_impact"] == "high"]
+
+    return {
+        "generated_at": today.isoformat(),
+        "lookahead_days": days,
+        "total_events": len(all_events),
+        "this_week": this_week,
+        "next_week": next_week,
+        "high_impact_this_week": high,
+        "summary": (
+            f"本周 {len(this_week)} 个事件(高影响 {len(high)} 个),"
+            f"下周 {len(next_week)} 个"
+        ),
+    }
+
+
+def past(catalyst_id: int | None = None, days: int = 90) -> list[dict]:
+    """已发生的催化剂历史。"""
+    today = dt.date.today().isoformat()
+    start = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    with get_db() as conn:
+        wheres = ["event_date <= ?", "event_date >= ?"]
+        params = [today, start]
+        if catalyst_id is not None:
+            wheres.append("id=?")
+            params.append(str(catalyst_id))
+        rows = conn.execute(
+            "SELECT * FROM catalysts WHERE " + " AND ".join(wheres)
+            + " ORDER BY event_date DESC", params).fetchall()
+    return [dict(r) for r in rows]
+
+
+def should_scan(interval_days: int = 7) -> bool:
+    """距上次扫描是否已满间隔(按 catalysts 表 MAX(created_at));空表返回 True。
+
+    "auto_scan_weekly" 的守卫:scan_and_seed 逐票打数据源、最坏 20+ 分钟,
+    没有这个守卫会每轮全量扫(审计发现)。
+    """
+    with get_db() as conn:
+        row = conn.execute("SELECT MAX(created_at) m FROM catalysts").fetchone()
+    if not row or not row["m"]:
+        return True
+    try:
+        last = dt.datetime.fromisoformat(row["m"])
+    except (TypeError, ValueError):
+        return True
+    return (dt.datetime.now() - last).days >= interval_days
+
+
+def scan_and_seed(cfg: dict | None = None) -> dict[str, int]:
+    """从 AKShare 财报日历自动填充催化剂种子(幂等:已存在则跳过)。
+
+    返回 {code: 新增数量}。
+    """
+    cfg = cfg or load_config()
+    codes = [s["code"] for s in cfg["stock_pool"]]
+    today = dt.date.today()
+
+    with get_db() as conn:
+        existing: set[tuple[str, str, str]] = set()
+        for r in conn.execute("SELECT code, event_date, title FROM catalysts").fetchall():
+            existing.add((r["code"] or "", r["event_date"], r["title"][:50]))
+
+    added: dict[str, int] = {}
+    with get_db() as conn:  # 单连接复用,不再每股开一个新连接
+        for code in codes:
+            added[code] = 0
+            try:
+                events = _discover_earnings_events(code, today)
+            except Exception as e:
+                # 这里原来是 log.debug,而日志级别是 INFO —— 异常被完全吞掉,
+                # catalysts 表空了几个月也没人知道。改成 warning 并带上堆栈。
+                log.warning("催化剂发现失败 %s: %s", code, e)
+                continue
+            for ev in events:
+                key = (code, ev["event_date"], ev["title"][:50])
+                if key in existing:
+                    continue
+                conn.execute(
+                    "INSERT INTO catalysts(code, event_date, event_type, title, expected_impact) "
+                    "VALUES(?,?,?,?,?)",
+                    (code, ev["event_date"], ev["event_type"], ev["title"], ev["expected_impact"]),
+                )
+                added[code] += 1
+                existing.add(key)
+            conn.commit()
+            if added[code]:
+                log.info("%s 新增 %d 个催化剂", code, added[code])
+
+    total = sum(added.values())
+    log.info("催化剂扫描完成:总计新增 %d 条", total)
+    return added
+
+
+# 定期报告法定披露截止日:一季报/年报 4-30,半年报 8-31,三季报 10-31。
+# 与 compliance/checks.py 的 DISCLOSURE_DEADLINES 同口径。
+# 值 = (截止月, 截止日, 年份偏移):年报的报告期在年末,截止日在次年。
+_DEADLINE_BY_PERIOD_END = {
+    (3, 31): (4, 30, 0),
+    (6, 30): (8, 31, 0),
+    (9, 30): (10, 31, 0),
+    (12, 31): (4, 30, 1),
+}
+_PERIOD_LABELS = {3: "一季报", 6: "半年报", 9: "三季报", 12: "年报"}
+
+
+def _deadline_of(period_end: dt.date) -> dt.date | None:
+    """报告期期末日 -> 法定披露截止日。非标准期末日返回 None。"""
+    spec = _DEADLINE_BY_PERIOD_END.get((period_end.month, period_end.day))
+    if spec is None:
+        return None
+    month, day, year_shift = spec
+    return dt.date(period_end.year + year_shift, month, day)
+
+
+def _parse_report_period(raw: object) -> dt.date | None:
+    """解析「报告期」。AKShare 给的是 '2026-06-30'(带横线,当前实际格式),
+    但也兼容 '20260630' 这种紧凑写法——旧代码按紧凑格式切片,于是把
+    '2026-06-30' 切成 '2026-06--3' 再 fromisoformat,每一行都抛 ValueError 被 continue,
+    结果 53 只股票永远扫出 0 条事件。"""
+    s = str(raw).strip()
+    if not s:
+        return None
+    for fmt in ("%Y-%m-%d", "%Y%m%d"):
+        try:
+            return dt.datetime.strptime(s, fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
+def _disclosed_periods(code: str) -> set[dt.date] | None:
+    """该股已披露的报告期集合。
+
+    返回 None = 接口挂了/无网络(取不到,不等于"没有披露")——
+    调用方必须区分:此时种入未来全部 4 个季度会把假事件写满日历。
+    返回空集 = 接口正常,确实没有已披露报告期。
+    """
+    import akshare as ak
+    from ..data._net import REPORT_TIMEOUT, call_with_timeout
+    try:
+        df = call_with_timeout(ak.stock_financial_abstract_ths, symbol=code,
+                               indicator="按报告期", timeout=REPORT_TIMEOUT,
+                               what=f"财报摘要{code}")
+    except Exception as e:  # noqa: BLE001
+        log.warning("财报摘要拉取失败 %s: %s", code, e)
+        return None
+    if df is None or df.empty:
+        return set()
+    out: set[dt.date] = set()
+    for raw in df.get("报告期", []):
+        d = _parse_report_period(raw)
+        if d is not None:
+            out.add(d)
+    return out
+
+
+def _discover_earnings_events(code: str, today: dt.date,
+                              lookahead_days: int = 400) -> list[dict]:
+    """未来待披露的定期报告事件。
+
+    口径说明:AKShare 的财报摘要接口只能给出**已披露**的报告期,拿不到公司预约披露日
+    (stock_yysj_em / stock_report_disclosure 这两个真正的日历接口在当前离线源下均已失效)。
+    所以这里用已披露报告期推断「下一个尚未披露的报告期」,再挂到它的**法定披露截止日**上。
+    event_date 是监管截止日,不是公司实际预约日——标题里已标明,不要当成预约日期用。
+
+    接口挂掉时返回 [] 并告警:宁可"该股本轮无事件",也不把 4 个季度全种成假事件。
+
+    lookahead 默认约 13 个月:一次把未来四个季度都种进表里,这样两次扫描之间
+    (auto_scan_weekly)日历也不会空;真正决定页面显示范围的是 upcoming(days=...)。
+    """
+    horizon = today + dt.timedelta(days=lookahead_days)
+    disclosed = _disclosed_periods(code)
+    if disclosed is None:
+        log.warning("财报摘要接口不可用,跳过事件发现 %s(不种入任何事件)", code)
+        return []
+
+    events: list[dict] = []
+    for year in (today.year, today.year + 1, today.year + 2):
+        for month in (3, 6, 9, 12):
+            period_end = dt.date(year, month, 30 if month != 3 else 31)
+            deadline = _deadline_of(period_end)
+            if deadline is None or deadline < today or deadline > horizon:
+                continue
+            if period_end in disclosed:
+                continue
+            label = _PERIOD_LABELS[month]
+            events.append({
+                "event_date": deadline.isoformat(),
+                "event_type": "earnings",
+                "title": f"{code} {year}{label}法定披露截止日(报告期 {period_end.isoformat()})",
+                "expected_impact": "high" if deadline <= today + dt.timedelta(days=30) else "medium",
+            })
+    return events

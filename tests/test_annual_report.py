@@ -1,1 +1,144 @@
-IiIi5bm05oql6Kej5p6Q5qih5Z2XKOmcgOaxgiA3LjYp56Gu5a6a5oCn55So5L6LOueroOiKguaPkOWPli/mraPliJkvTExNIOeUqCBtb2NrLOS4jeinpue9keS4jeinpuW6k+OAgiIiIgoKZnJvbSBtaW5pX2FsYWRkaW4uZGF0YS5hbm51YWxfcmVwb3J0IGltcG9ydCAoCiAgICBhbmFseXplX3JlcG9ydCwKICAgIGV4dHJhY3RfcmRfaW50ZW5zaXR5LAogICAgZXh0cmFjdF9zZWN0aW9uc19mcm9tX3RleHQsCiAgICBwZXJpb2RfZnJvbV90aXRsZSwKICAgIHJlcG9ydF9yaXNrX2FkanVzdG1lbnQsCikKZnJvbSBtaW5pX2FsYWRkaW4ubGxtLm1vY2tfc2NvcmVyIGltcG9ydCBNb2NrU2NvcmVyCgoKZGVmIHRlc3RfcGVyaW9kX2Zyb21fdGl0bGUoKToKICAgIGFzc2VydCBwZXJpb2RfZnJvbV90aXRsZSgiMjAyNeW5tOW5tOW6puaKpeWRiiIsICIyMDI2LTA0LTI5IikgPT0gIjIwMjUtMTItMzEiCiAgICBhc3NlcnQgcGVyaW9kX2Zyb21fdGl0bGUoIjIwMjXlubTljYrlubTluqbmiqXlkYoiLCAiMjAyNS0wOC0yMiIpID09ICIyMDI1LTA2LTMwIgogICAgYXNzZXJ0IHBlcmlvZF9mcm9tX3RpdGxlKCLnp5HlpKforq/po546MjAyNCDlubTlubTluqbmiqXlkYoo5pu05q2j5ZCOKSIsICIyMDI1LTA2LTAxIikgPT0gIjIwMjQtMTItMzEiCiAgICBhc3NlcnQgcGVyaW9kX2Zyb21fdGl0bGUoIuWFs+S6juWPrOW8gOiCoeS4nOWkp+S8mueahOmAmuefpSIsICIyMDI1LTA1LTAxIikgaXMgTm9uZQoKCmRlZiBfZmFrZV9yZXBvcnQoKSAtPiBzdHI6CiAgICB0b2MgPSAi55uu5b2VXG7nrKzkuIDoioIg6YeN6KaB5o+Q56S6XG7nrKzkuozoioIg5YWs5Y+4566A5LuLXG7nrKzkuInoioIg566h55CG5bGC6K6o6K665LiO5YiG5p6QXG7nrKzlm5voioIg5YWs5Y+45rK755CGXG4iCiAgICBib2R5ID0gKAogICAgICAgICLnrKzkuIDoioIg6YeN6KaB5o+Q56S6XG7nlaXjgIJcbiIKICAgICAgICAi56ys5LqM6IqCIOWFrOWPuOeugOS7i1xu55Wl44CCXG4iCiAgICAgICAgIuesrOS4ieiKgiDnrqHnkIblsYLorqjorrrkuI7liIbmnpBcbiIKICAgICAgICAi5LiA44CB5oql5ZGK5pyf5YaF5YWs5Y+45omA5aSE6KGM5Lia5oOF5Ya1XG4iICsgIuWFrOWPuOa3seiAleS6uuW3peaZuuiDveihjOS4muOAgiIgKiA1MCArCiAgICAgICAgIlxu5oql5ZGK5pyf5YaF56CU5Y+R5oqV5YWl5ZCI6K6hIDM4Ljkg5Lq/5YWDLOeglOWPkeaKleWFpeWNoOiQpeS4muaUtuWFpeeahOavlOS+i+S4uiAxNi41JSzkv53mjIHpq5jlvLrluqbmipXlhaXjgIJcbiIKICAgICAgICAi5YWs5Y+45Zyo5bu65Lqn6IO95YyF5ous5ZCI6IKl5pm6566X5Lit5b+D5LqM5pyfLOWJjeS6lOWQjeWuouaIt+aUtuWFpeWNoOavlCA0NSXjgIJcbiIKICAgICAgICAi5Y2B5LiA44CB5YWs5Y+46Z2i5Li055qE6aOO6Zmp5ZKM5bqU5a+55o6q5pa9XG4iCiAgICAgICAgIijkuIAp5a6P6KeC6aOO6ZmpOuWtmOi0p+WHj+WAvOS4juW6lOaUtui0puasvuWbnuaUtumjjumZqeS4iuWNhzvlrZjlnKjmnKrlhrPor4norrwgMiDotbcs5a+55aSW5ouF5L+d5L2Z6aKdIDMg5Lq/5YWD44CCXG4iCiAgICAgICAgKyAi6aOO6Zmp5bqU5a+55o6q5pa96K+05piO44CCIiAqIDMwICsKICAgICAgICAiXG7nrKzlm5voioIg5YWs5Y+45rK755CGXG7nlaXjgIJcbiIKICAgICkKICAgIHJldHVybiB0b2MgKyBib2R5CgoKZGVmIHRlc3RfZXh0cmFjdF9zZWN0aW9uc19waWNrc19ib2R5X25vdF90b2MoKToKICAgIHNlY3Rpb25zID0gZXh0cmFjdF9zZWN0aW9uc19mcm9tX3RleHQoX2Zha2VfcmVwb3J0KCkpCiAgICBhc3NlcnQgIueglOWPkeaKleWFpSIgaW4gc2VjdGlvbnNbIm1kYSJdCiAgICBhc3NlcnQgc2VjdGlvbnNbIm1kYSJdLnN0YXJ0c3dpdGgoIlxu5LiA44CB5oql5ZGK5pyf5YaFIikgICMg5q2j5paH6ICM6Z2e55uu5b2V6KGMCiAgICBhc3NlcnQgIumdouS4tOeahOmjjumZqSIgaW4gc2VjdGlvbnNbInJpc2siXQogICAgYXNzZXJ0ICLmnKrlhrPor4norrwiIGluIHNlY3Rpb25zWyJyaXNrIl0KCgpkZWYgdGVzdF9leHRyYWN0X3NlY3Rpb25zX21pc3NpbmdfcmV0dXJuc19lbXB0eSgpOgogICAgYXNzZXJ0IGV4dHJhY3Rfc2VjdGlvbnNfZnJvbV90ZXh0KCLml6DlhbPmlofmnKwiKSA9PSB7Im1kYSI6ICIiLCAicmlzayI6ICIifQoKCmRlZiB0ZXN0X3NlY3Rpb25fYm91bmRhcnlfaWdub3Jlc19pbmxpbmVfY3Jvc3NfcmVmZXJlbmNlKCk6CiAgICAiIiLmraPmlofph4znmoQi56ysWOiKgiLkuqTlj4nlvJXnlKjkuI3mmK/nq6DoioLovrnnlYwo5Zue5b2SOuenkeWkp+iur+mjniAyMDI1IOW5tOaKpSnjgIIKCiAgICDor6XlubTmiqXnrKzkuInoioLmraPmloflkKsi6K+m6KeB5pys5oql5ZGKIuesrOS6lOiKgiDph43opoHkuovpobnkuYsi5LiDIuOAgeKApiLjgILml6flrp7njrDmjInku7vmhI/kvY3nva7ljLnphY0KICAgIOeroOiKguagh+mimCzmiorov5nlj6Xor53lvZPmiJDnq6DoioLovrnnlYwsTURBIOeql+WPo+WcqOatpOaPkOWJjeaIquaWrSzpo47pmanlsI/oioLpmo/kuYvokL3liLDnqpflj6PlpJYsCiAgICDmnIDnu4jku6Ui5bm05oql5peg6aOO6ZmpIueahOW9ouW8j+WFjeaOiemjjumZqeaJo+WIhuOAggogICAgIiIiCiAgICB0ZXh0ID0gKAogICAgICAgICLnrKzkuInoioIg566h55CG5bGC6K6o6K665LiO5YiG5p6QXG4iCiAgICAgICAgIuS4gOOAgeS4u+imgeS4muWKoVxuIiArICLlhazlj7jmt7HogJXkurrlt6Xmmbrog73ooYzkuJrjgIIiICogMzAgKyAiXG4iCiAgICAgICAgIuivpuingeacrOaKpeWRiuKAnOesrOS6lOiKgiDph43opoHkuovpobnkuYvigJzkuIPigJ3jgIHkuI7kuIrlubTluqbotKLliqHmiqXlkYrnm7jmr5TvvIzlkIjlubbmiqXooajojIPlm7Tlj5HnlJ/lj5jljJbnmoTmg4XlhrXor7TmmI7igJ3jgIJcbiIKICAgICAgICArICLmiqXlkYrmnJ/lhoXkuLvopoHlrqLmiLfkuI7kvpvlupTllYbmg4XlhrXjgIIiICogMzAgKyAiXG4iCiAgICAgICAgIuWNgeS4gOOAgeWFrOWPuOmdouS4tOeahOmjjumZqeWSjOW6lOWvueaOquaWvVxuIgogICAgICAgICIo5LiAKee7j+iQpeS4mue7qeWto+iKguaAp+azouWKqOmjjumZqTrlrZjlnKjlrZjotKflh4/lgLzpo47pmanjgIJcbiIgKyAi6aOO6Zmp5bqU5a+55o6q5pa96K+05piO44CCIiAqIDMwICsKICAgICAgICAiXG7nrKzlm5voioIg5YWs5Y+45rK755CGXG7nlaXjgIJcbiIKICAgICkKICAgIHNlY3Rpb25zID0gZXh0cmFjdF9zZWN0aW9uc19mcm9tX3RleHQodGV4dCkKICAgIGFzc2VydCAi6Z2i5Li055qE6aOO6ZmpIiBpbiBzZWN0aW9uc1sicmlzayJdCiAgICBhc3NlcnQgIuWto+iKguaAp+azouWKqCIgaW4gc2VjdGlvbnNbInJpc2siXQogICAgYXNzZXJ0ICLkvpvlupTllYbmg4XlhrUiIGluIHNlY3Rpb25zWyJtZGEiXSAgIyDkuqTlj4nlvJXnlKjlkI7nmoTmraPmlofku43lnKjnqpflj6PlhoUKCgpkZWYgdGVzdF9leHRyYWN0X3JkX2ludGVuc2l0eSgpOgogICAgYXNzZXJ0IGV4dHJhY3RfcmRfaW50ZW5zaXR5KCLnoJTlj5HmipXlhaXljaDokKXkuJrmlLblhaXnmoTmr5TkvovkuLogMTYuNSUs5ZCM5q+U5o+Q5Y2HIikgPT0gMTYuNQogICAgYXNzZXJ0IGV4dHJhY3RfcmRfaW50ZW5zaXR5KCLmsqHmnInnm7jlhbPooajov7AiKSBpcyBOb25lCgoKZGVmIHRlc3RfYW5hbHl6ZV9yZXBvcnRfd2l0aF9tb2NrX3Njb3JlcigpOgogICAgc2VjdGlvbnMgPSBleHRyYWN0X3NlY3Rpb25zX2Zyb21fdGV4dChfZmFrZV9yZXBvcnQoKSkKICAgIGV4dHJhY3QgPSBhbmFseXplX3JlcG9ydCgiMDAyMjMwIiwgIuenkeWkp+iur+mjniIsICIyMDI1LTEyLTMxIiwgc2VjdGlvbnMsIE1vY2tTY29yZXIoKSkKICAgIGFzc2VydCBzZXQoZXh0cmFjdFsiYXNwZWN0cyJdKSA9PSB7ImNhcGFjaXR5IiwgImN1c3RvbWVyIiwgImludmVudG9yeSIsICJsYXdzdWl0In0KICAgIGFzc2VydCBleHRyYWN0WyJvdmVyYWxsIl1bInNjb3JlIl0gPT0gNTAuMAogICAgYXNzZXJ0IGV4dHJhY3RbInJkX2ludGVuc2l0eV9yZXBvcnRlZCJdID09IDE2LjUKICAgIGFzc2VydCBleHRyYWN0WyJtb2RlbCJdID09ICJtb2NrLXYwIgogICAgYXNzZXJ0IGV4dHJhY3RbInJpc2tfc2VjdGlvbl9mb3VuZCJdIGlzIFRydWUKCgpjbGFzcyBfU3B5U2NvcmVyKE1vY2tTY29yZXIpOgogICAgIiIi6K6w5b2V5ZaC57uZ5qih5Z6L55qE5paH5pysLOeUqOS6juaWreiogCBwcm9tcHQg6YeM5a+55p2Q5paZ5p2l5rqQ55qE6KGo6L+w44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYpOgogICAgICAgIHNlbGYuc2VlbjogbGlzdFtzdHJdID0gW10KCiAgICBkZWYgc2NvcmVfYmF0Y2goc2VsZiwgdGV4dHMsIHRhc2spOgogICAgICAgIHNlbGYuc2VlbiA9IGxpc3QodGV4dHMpCiAgICAgICAgcmV0dXJuIHN1cGVyKCkuc2NvcmVfYmF0Y2godGV4dHMsIHRhc2spCgoKZGVmIHRlc3RfbWlzc2luZ19yaXNrX3NlY3Rpb25faXNfZmxhZ2dlZF9hbmRfbGFiZWxlZCgpOgogICAgIiIi6aOO6Zmp5bCP6IqC5a6a5L2N5aSx6LSl5pe2LOaXouimgeeVmeeXlSzkuZ/opoHlnKggcHJvbXB0IOmHjOivtOaYjuadpea6kOOAggoKICAgIOWQpuWImeaooeWei+S8muaKiiLmsqHnnIvliLDpo47pmannq6DoioIi5b2T5L2cIuW5tOaKpeayoeaciemjjumZqSIs57uZ5Ye65Lit5oCn57uT6K665bm25YWN5o6J6aOO6Zmp5omj5YiG44CCCiAgICAiIiIKICAgIHNweSA9IF9TcHlTY29yZXIoKQogICAgc2VjdGlvbnMgPSB7Im1kYSI6ICLkuIDjgIHkuLvopoHkuJrliqFcbiIgKyAi5YWs5Y+457uP6JCl5oOF5Ya16Imv5aW944CCIiAqIDUwLCAicmlzayI6ICIifQogICAgZXh0cmFjdCA9IGFuYWx5emVfcmVwb3J0KCIwMDIyMzAiLCAi56eR5aSn6K6v6aOeIiwgIjIwMjUtMTItMzEiLCBzZWN0aW9ucywgc3B5KQoKICAgIGFzc2VydCBleHRyYWN0WyJyaXNrX3NlY3Rpb25fZm91bmQiXSBpcyBGYWxzZQogICAgYXNzZXJ0IGV4dHJhY3RbInJpc2tfY2hhcnMiXSA9PSAwCiAgICBhc3NlcnQgIuacquWumuS9jeWIsOmjjumZqeeroOiKgiIgaW4gc3B5LnNlZW5bLTFdCiAgICBhc3NlcnQgIuS4jeS7o+ihqOaXoOmjjumZqSIgaW4gc3B5LnNlZW5bLTFdCgoKZGVmIHRlc3RfZm91bmRfcmlza19zZWN0aW9uX2xhYmVsZWRfYXNfcmlza19jaGFwdGVyKCk6CiAgICBzcHkgPSBfU3B5U2NvcmVyKCkKICAgIHNlY3Rpb25zID0gZXh0cmFjdF9zZWN0aW9uc19mcm9tX3RleHQoX2Zha2VfcmVwb3J0KCkpCiAgICBleHRyYWN0ID0gYW5hbHl6ZV9yZXBvcnQoIjAwMjIzMCIsICLnp5HlpKforq/po54iLCAiMjAyNS0xMi0zMSIsIHNlY3Rpb25zLCBzcHkpCgogICAgYXNzZXJ0IGV4dHJhY3RbInJpc2tfc2VjdGlvbl9mb3VuZCJdIGlzIFRydWUKICAgIGFzc2VydCAi6aOO6Zmp56ug6IqCOiIgaW4gc3B5LnNlZW5bLTFdCiAgICBhc3NlcnQgIuacquWumuS9jeWIsOmjjumZqeeroOiKgiIgbm90IGluIHNweS5zZWVuWy0xXQoKCmRlZiB0ZXN0X3JlcG9ydF9yaXNrX2FkanVzdG1lbnQoKToKICAgIGFzc2VydCByZXBvcnRfcmlza19hZGp1c3RtZW50KE5vbmUpID09ICgwLjAsIE5vbmUpCiAgICBuZXV0cmFsID0geyJvdmVyYWxsIjogeyJzY29yZSI6IDUwLCAibGFiZWwiOiAibmV1dHJhbCJ9LCAiYXNwZWN0cyI6IHt9fQogICAgYXNzZXJ0IHJlcG9ydF9yaXNrX2FkanVzdG1lbnQobmV1dHJhbCkgPT0gKDAuMCwgTm9uZSkKICAgIGJhZCA9IHsib3ZlcmFsbCI6IHsic2NvcmUiOiA4MC4wLCAibGFiZWwiOiAibmVnYXRpdmUifSwKICAgICAgICAgICAiYXNwZWN0cyI6IHsibGF3c3VpdCI6IHsibGFiZWxfY24iOiAi6K+J6K685LiO5a+55aSW5ouF5L+dIiwgInNjb3JlIjogODUuMCwgImxhYmVsIjogIm5lZ2F0aXZlIn19fQogICAgZGVsdGEsIG5vdGUgPSByZXBvcnRfcmlza19hZGp1c3RtZW50KGJhZCkKICAgIGFzc2VydCBkZWx0YSA9PSAtOC4wICAjIOS4pOS4quinpuWPkTotKDUrMykKICAgIGFzc2VydCAi6K+J6K68IiBpbiBub3RlIGFuZCAi5pW05L2TIiBpbiBub3RlCgoKZGVmIHRlc3Rfc2VsZWN0X3RvZG9fbm9ybWFsX3NraXBzX2V4aXN0aW5nKCk6CiAgICBmcm9tIG1pbmlfYWxhZGRpbi5kYXRhLmFubnVhbF9yZXBvcnQgaW1wb3J0IF9zZWxlY3RfdG9kbwogICAgcmVwb3J0cyA9IFt7InBlcmlvZCI6ICIyMDI1LTEyLTMxIn0sIHsicGVyaW9kIjogIjIwMjUtMDYtMzAifSwgeyJwZXJpb2QiOiAiMjAyNC0xMi0zMSJ9XQogICAgYXNzZXJ0IF9zZWxlY3RfdG9kbyhyZXBvcnRzLCB7IjIwMjUtMTItMzEifSwgMSwgZm9yY2U9RmFsc2UpID09IFt7InBlcmlvZCI6ICIyMDI1LTA2LTMwIn1dCiAgICBhc3NlcnQgX3NlbGVjdF90b2RvKHJlcG9ydHMsIHNldCgpLCAyLCBmb3JjZT1GYWxzZSkgPT0gcmVwb3J0c1s6Ml0KCgpkZWYgdGVzdF9zZWxlY3RfdG9kb19mb3JjZV9yZXBhcnNlc19sYXRlc3QoKToKICAgIGZyb20gbWluaV9hbGFkZGluLmRhdGEuYW5udWFsX3JlcG9ydCBpbXBvcnQgX3NlbGVjdF90b2RvCiAgICByZXBvcnRzID0gW3sicGVyaW9kIjogIjIwMjUtMTItMzEifSwgeyJwZXJpb2QiOiAiMjAyNS0wNi0zMCJ9XQogICAgIyBmb3JjZSDlv73nlaXlt7LlhaXlupPmnJ/pl7Qs5Y+W5pyA5pawIE4g5pyfKOWdj+aPkOWPlueahOiHque6oOmAg+eUn+WPoykKICAgIGFzc2VydCBfc2VsZWN0X3RvZG8ocmVwb3J0cywgeyIyMDI1LTEyLTMxIiwgIjIwMjUtMDYtMzAifSwgMSwgZm9yY2U9VHJ1ZSkgPT0gW3sicGVyaW9kIjogIjIwMjUtMTItMzEifV0K
+"""年报解析模块(需求 7.6)确定性用例:章节提取/正则/LLM 用 mock,不触网不触库。"""
+
+from mini_aladdin.data.annual_report import (
+    analyze_report,
+    extract_rd_intensity,
+    extract_sections_from_text,
+    period_from_title,
+    report_risk_adjustment,
+)
+from mini_aladdin.llm.mock_scorer import MockScorer
+
+
+def test_period_from_title():
+    assert period_from_title("2025年年度报告", "2026-04-29") == "2025-12-31"
+    assert period_from_title("2025年半年度报告", "2025-08-22") == "2025-06-30"
+    assert period_from_title("科大讯飞:2024 年年度报告(更正后)", "2025-06-01") == "2024-12-31"
+    assert period_from_title("关于召开股东大会的通知", "2025-05-01") is None
+
+
+def _fake_report() -> str:
+    toc = "目录\n第一节 重要提示\n第二节 公司简介\n第三节 管理层讨论与分析\n第四节 公司治理\n"
+    body = (
+        "第一节 重要提示\n略。\n"
+        "第二节 公司简介\n略。\n"
+        "第三节 管理层讨论与分析\n"
+        "一、报告期内公司所处行业情况\n" + "公司深耕人工智能行业。" * 50 +
+        "\n报告期内研发投入合计 38.9 亿元,研发投入占营业收入的比例为 16.5%,保持高强度投入。\n"
+        "公司在建产能包括合肥智算中心二期,前五名客户收入占比 45%。\n"
+        "十一、公司面临的风险和应对措施\n"
+        "(一)宏观风险:存货减值与应收账款回收风险上升;存在未决诉讼 2 起,对外担保余额 3 亿元。\n"
+        + "风险应对措施说明。" * 30 +
+        "\n第四节 公司治理\n略。\n"
+    )
+    return toc + body
+
+
+def test_extract_sections_picks_body_not_toc():
+    sections = extract_sections_from_text(_fake_report())
+    assert "研发投入" in sections["mda"]
+    assert sections["mda"].startswith("\n一、报告期内")  # 正文而非目录行
+    assert "面临的风险" in sections["risk"]
+    assert "未决诉讼" in sections["risk"]
+
+
+def test_extract_sections_missing_returns_empty():
+    assert extract_sections_from_text("无关文本") == {"mda": "", "risk": ""}
+
+
+def test_section_boundary_ignores_inline_cross_reference():
+    """正文里的"第X节"交叉引用不是章节边界(回归:科大讯飞 2025 年报)。
+
+    该年报第三节正文含"详见本报告"第五节 重要事项之"七"、…"。旧实现按任意位置匹配
+    章节标题,把这句话当成章节边界,MDA 窗口在此提前截断,风险小节随之落到窗口外,
+    最终以"年报无风险"的形式免掉风险扣分。
+    """
+    text = (
+        "第三节 管理层讨论与分析\n"
+        "一、主要业务\n" + "公司深耕人工智能行业。" * 30 + "\n"
+        "详见本报告“第五节 重要事项之“七”、与上年度财务报告相比，合并报表范围发生变化的情况说明”。\n"
+        + "报告期内主要客户与供应商情况。" * 30 + "\n"
+        "十一、公司面临的风险和应对措施\n"
+        "(一)经营业绩季节性波动风险:存在存货减值风险。\n" + "风险应对措施说明。" * 30 +
+        "\n第四节 公司治理\n略。\n"
+    )
+    sections = extract_sections_from_text(text)
+    assert "面临的风险" in sections["risk"]
+    assert "季节性波动" in sections["risk"]
+    assert "供应商情况" in sections["mda"]  # 交叉引用后的正文仍在窗口内
+
+
+def test_extract_rd_intensity():
+    assert extract_rd_intensity("研发投入占营业收入的比例为 16.5%,同比提升") == 16.5
+    assert extract_rd_intensity("没有相关表述") is None
+
+
+def test_analyze_report_with_mock_scorer():
+    sections = extract_sections_from_text(_fake_report())
+    extract = analyze_report("002230", "科大讯飞", "2025-12-31", sections, MockScorer())
+    assert set(extract["aspects"]) == {"capacity", "customer", "inventory", "lawsuit"}
+    assert extract["overall"]["score"] == 50.0
+    assert extract["rd_intensity_reported"] == 16.5
+    assert extract["model"] == "mock-v0"
+    assert extract["risk_section_found"] is True
+
+
+class _SpyScorer(MockScorer):
+    """记录喂给模型的文本,用于断言 prompt 里对材料来源的表述。"""
+
+    def __init__(self):
+        self.seen: list[str] = []
+
+    def score_batch(self, texts, task):
+        self.seen = list(texts)
+        return super().score_batch(texts, task)
+
+
+def test_missing_risk_section_is_flagged_and_labeled():
+    """风险小节定位失败时,既要留痕,也要在 prompt 里说明来源。
+
+    否则模型会把"没看到风险章节"当作"年报没有风险",给出中性结论并免掉风险扣分。
+    """
+    spy = _SpyScorer()
+    sections = {"mda": "一、主要业务\n" + "公司经营情况良好。" * 50, "risk": ""}
+    extract = analyze_report("002230", "科大讯飞", "2025-12-31", sections, spy)
+
+    assert extract["risk_section_found"] is False
+    assert extract["risk_chars"] == 0
+    assert "未定位到风险章节" in spy.seen[-1]
+    assert "不代表无风险" in spy.seen[-1]
+
+
+def test_found_risk_section_labeled_as_risk_chapter():
+    spy = _SpyScorer()
+    sections = extract_sections_from_text(_fake_report())
+    extract = analyze_report("002230", "科大讯飞", "2025-12-31", sections, spy)
+
+    assert extract["risk_section_found"] is True
+    assert "风险章节:" in spy.seen[-1]
+    assert "未定位到风险章节" not in spy.seen[-1]
+
+
+def test_report_risk_adjustment():
+    assert report_risk_adjustment(None) == (0.0, None)
+    neutral = {"overall": {"score": 50, "label": "neutral"}, "aspects": {}}
+    assert report_risk_adjustment(neutral) == (0.0, None)
+    bad = {"overall": {"score": 80.0, "label": "negative"},
+           "aspects": {"lawsuit": {"label_cn": "诉讼与对外担保", "score": 85.0, "label": "negative"}}}
+    delta, note = report_risk_adjustment(bad)
+    assert delta == -8.0  # 两个触发:-(5+3)
+    assert "诉讼" in note and "整体" in note
+
+
+def test_select_todo_normal_skips_existing():
+    from mini_aladdin.data.annual_report import _select_todo
+    reports = [{"period": "2025-12-31"}, {"period": "2025-06-30"}, {"period": "2024-12-31"}]
+    assert _select_todo(reports, {"2025-12-31"}, 1, force=False) == [{"period": "2025-06-30"}]
+    assert _select_todo(reports, set(), 2, force=False) == reports[:2]
+
+
+def test_select_todo_force_reparses_latest():
+    from mini_aladdin.data.annual_report import _select_todo
+    reports = [{"period": "2025-12-31"}, {"period": "2025-06-30"}]
+    # force 忽略已入库期间,取最新 N 期(坏提取的自纠逃生口)
+    assert _select_todo(reports, {"2025-12-31", "2025-06-30"}, 1, force=True) == [{"period": "2025-12-31"}]

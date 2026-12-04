@@ -1,1 +1,257 @@
-IiIi5Zue5rWL5byV5pOOKOmcgOaxguaWh+aho+esrDEy6IqCKTrmr4/mnIjosIPku5PjgIHmjIHmnInnu7zlkIjliIbliY1O5ZCN44CCCgrojIPlm7TkuI7pmLLliY3op4Y6Ci0g5LuF55So5Y+v5a6M5pW06YeN5bu65Y6G5Y+y55qE5LiJ57u0OuWfuuacrOmdoijotKLmiqXmjIki5rOV5a6a5oqr6Zyy5oiq5q2i5pelIuaJjeWPr+eUqCnjgIHmioDmnK/pnaLjgIHpo47pmanpnaI7CiAg5pS/562WL+iIhuaDheWOhuWPsuivhOWIhuaXoOazlemHjeW7uijmlrDpl7vmjqXlj6Plj6rnlZnlrZjov5HmnJ8pLOS4jee6s+WFpeWbnua1iwotIOavj+S4quiwg+S7k+aXpeWPqueUqOivpeaXpeWPiuS5i+WJjeeahOihjOaDheS4jiLlt7LmiqvpnLIi6LSi5oql5omT5YiGCue6r+WHveaVsOiuvuiuoSzkvr/kuo7mtYvor5U75YWIIHByZWNvbXB1dGUg5ZCE6LCD5LuT5pel5LiJ57u05YiGLOadg+mHjee9keagvOaQnOe0ouaXtuaXoOmcgOmHjeWkjeaJk+WIhuOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBkYXRldGltZSBhcyBkdAoKaW1wb3J0IG51bXB5IGFzIG5wCmltcG9ydCBwYW5kYXMgYXMgcGQKCmZyb20gLi5zY29yaW5nLmZ1bmRhbWVudGFsIGltcG9ydCBzY29yZV9mdW5kYW1lbnRhbF9wb29sCmZyb20gLi5zY29yaW5nLnJpc2sgaW1wb3J0IHNjb3JlX3Jpc2tfcG9vbApmcm9tIC4uc2NvcmluZy50ZWNobmljYWwgaW1wb3J0IHNjb3JlX3RlY2huaWNhbAoKQlRfRElNUyA9ICgiZnVuZGFtZW50YWwiLCAidGVjaG5pY2FsIiwgInJpc2siKQoKCmRlZiBtb250aF9lbmRfZGF0ZXModHJhZGVfZGF0ZXM6IGxpc3Rbc3RyXSkgLT4gbGlzdFtzdHJdOgogICAgIiIi5q+P5Liq6Ieq54S25pyI55qE5pyA5ZCO5LiA5Liq5Lqk5piT5pel44CCdHJhZGVfZGF0ZXMg5Li65Y2H5bqPIFlZWVktTU0tRETjgIIiIiIKICAgIG91dCA9IFtdCiAgICBmb3IgaSwgZCBpbiBlbnVtZXJhdGUodHJhZGVfZGF0ZXMpOgogICAgICAgIGlmIGkgPT0gbGVuKHRyYWRlX2RhdGVzKSAtIDEgb3IgdHJhZGVfZGF0ZXNbaSArIDFdWzo3XSAhPSBkWzo3XToKICAgICAgICAgICAgb3V0LmFwcGVuZChkKQogICAgcmV0dXJuIG91dAoKCmRlZiBfcmVwb3J0X2F2YWlsYWJsZV9kYXRlKHJlcG9ydF9kYXRlOiBzdHIpIC0+IGR0LmRhdGU6CiAgICAiIiLotKLmiqXop4bkuLrlj6/nlKjnmoTml6XmnJ865oql5ZGK5pyf55qE5rOV5a6a5oqr6Zyy5oiq5q2i5pelKOS/neWuiOWPo+W+hCnjgIIKCiAgICDlupPph4zmsqHmnInlhazlkYrml6Uo5oqr6Zyy5pel5Y6G5o6l5Y+j5bey5aSx5pWIKSzlj6rog73mjInmiqXlkYrmnJ/mjqjjgILml6flj6PlvoQi5oql5ZGK5pyfKzQ15aSpIgogICAg5a+55bm05oql5YmN6KeG5Lil6YeN4oCU4oCUMTItMzEgKyA0NWQgPSAwMi0xNSzml6nkuo7ms5XlrprmiKrmraIgMDQtMzAg5Lik5Liq5Y2K5pyILAogICAg5Zue5rWL5Lya5ZyoIDIg5pyI5bCxIueci+WIsCLlubTmiqU75a+55a2j5oql5Y+N6ICM6L+H5bqm5L+d5a6I44CC5a6B5Y+v5pma55So44CB5LiN5Y+v5YmN6KeGOgogICAg5bm05oqlL+S4gOWto+aKpSAwNC0zMCzljYrlubTmiqUgMDgtMzEs5LiJ5a2j5oqlIDEwLTMx44CCCiAgICAiIiIKICAgIHJkID0gZHQuZGF0ZS5mcm9taXNvZm9ybWF0KHJlcG9ydF9kYXRlKQogICAgaWYgcmQubW9udGggPT0gMTI6CiAgICAgICAgcmV0dXJuIGR0LmRhdGUocmQueWVhciArIDEsIDQsIDMwKQogICAgaWYgcmQubW9udGggPT0gNjoKICAgICAgICByZXR1cm4gZHQuZGF0ZShyZC55ZWFyLCA4LCAzMSkKICAgIGlmIHJkLm1vbnRoID09IDM6CiAgICAgICAgcmV0dXJuIGR0LmRhdGUocmQueWVhciwgNCwgMzApCiAgICBpZiByZC5tb250aCA9PSA5OgogICAgICAgIHJldHVybiBkdC5kYXRlKHJkLnllYXIsIDEwLCAzMSkKICAgIHJldHVybiByZCArIGR0LnRpbWVkZWx0YShkYXlzPTQ1KQoKCmRlZiBwaXRfZmluYW5jaWFsKGZpbnM6IGxpc3RbZGljdF0sIGFzb2Y6IHN0cikgLT4gZGljdCB8IE5vbmU6CiAgICAiIiLml7bngrnotKLmiqU65rOV5a6a5oqr6Zyy5oiq5q2i5pelIDw9IGFzb2Yg55qE5pyA6L+R5LiA5pyfKOmYsuWJjeinhinjgIIiIiIKICAgIHVzYWJsZSA9IE5vbmUKICAgIGFzb2ZfZCA9IGR0LmRhdGUuZnJvbWlzb2Zvcm1hdChhc29mKQogICAgZm9yIGYgaW4gZmluczogICMgZmlucyDmjIkgcmVwb3J0X2RhdGUg5Y2H5bqPCiAgICAgICAgaWYgX3JlcG9ydF9hdmFpbGFibGVfZGF0ZShmWyJyZXBvcnRfZGF0ZSJdKSA8PSBhc29mX2Q6CiAgICAgICAgICAgIHVzYWJsZSA9IGYKICAgIHJldHVybiB1c2FibGUKCgpkZWYgcHJlY29tcHV0ZV9kaW1faGlzdG9yeShxdW90ZXNfbWFwOiBkaWN0W3N0ciwgcGQuRGF0YUZyYW1lXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgZmluYW5jaWFsc19tYXA6IGRpY3Rbc3RyLCBsaXN0W2RpY3RdXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgcmViYWxhbmNlX2RhdGVzOiBsaXN0W3N0cl0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgIGJlbmNobWFyazogcGQuRGF0YUZyYW1lIHwgTm9uZSA9IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldF9jYXBpdGFsOiBmbG9hdCA9IDFfMDAwXzAwMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgbWF4X3Bvc2l0aW9uX3BjdDogZmxvYXQgPSAwLjE1LAogICAgICAgICAgICAgICAgICAgICAgICAgICBjYXRlZ29yeV9tYXA6IGRpY3Rbc3RyLCBzdHJdIHwgTm9uZSA9IE5vbmUpIC0+IGRpY3Rbc3RyLCBkaWN0W3N0ciwgZGljdFtzdHIsIGZsb2F0XV1dOgogICAgIiIi6L+U5ZueIHvosIPku5Pml6U6IHtjb2RlOiB7ZnVuZGFtZW50YWwsIHRlY2huaWNhbCwgcmlza319feOAggoKICAgIGNhdGVnb3J5X21hcCDmj5Dkvpvml7Ys5Z+65pys6Z2iL+mjjumZqemdouaMieWIhuexu+WGheeZvuWIhuS9jeaJk+WIhijkuI7lrp7nm5jmtYHmsLTnur/lj6PlvoTkuIDoh7Qp44CCCiAgICAiIiIKICAgIGhpc3Rvcnk6IGRpY3Rbc3RyLCBkaWN0W3N0ciwgZGljdFtzdHIsIGZsb2F0XV1dID0ge30KICAgIGZvciBkIGluIHJlYmFsYW5jZV9kYXRlczoKICAgICAgICB0cnVuYyA9IHtjOiBxW3FbInRyYWRlX2RhdGUiXSA8PSBkXSBmb3IgYywgcSBpbiBxdW90ZXNfbWFwLml0ZW1zKCl9CiAgICAgICAgdHJ1bmMgPSB7YzogcSBmb3IgYywgcSBpbiB0cnVuYy5pdGVtcygpIGlmIGxlbihxKSA+PSA3MH0gICMg5pWw5o2u5aSq55+t55qE5YmU6ZmkCiAgICAgICAgaWYgbGVuKHRydW5jKSA8IDI6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgYmVuY2hfdCA9IGJlbmNobWFya1tiZW5jaG1hcmtbInRyYWRlX2RhdGUiXSA8PSBkXSBpZiBiZW5jaG1hcmsgaXMgbm90IE5vbmUgZWxzZSBOb25lCiAgICAgICAgZmlucyA9IHtjOiBwaXRfZmluYW5jaWFsKGZpbmFuY2lhbHNfbWFwLmdldChjLCBbXSksIGQpIGZvciBjIGluIHRydW5jfQogICAgICAgIGdyb3VwczogZGljdFtzdHIsIGxpc3Rbc3RyXV0gPSB7fQogICAgICAgIGZvciBjIGluIHRydW5jOgogICAgICAgICAgICBncm91cHMuc2V0ZGVmYXVsdCgoY2F0ZWdvcnlfbWFwIG9yIHt9KS5nZXQoYywgIl9hbGwiKSwgW10pLmFwcGVuZChjKQogICAgICAgIGZ1bmQ6IGRpY3QgPSB7fQogICAgICAgIHJpc2s6IGRpY3QgPSB7fQogICAgICAgIGZvciBjb2Rlc19nIGluIGdyb3Vwcy52YWx1ZXMoKToKICAgICAgICAgICAgZnVuZC51cGRhdGUoc2NvcmVfZnVuZGFtZW50YWxfcG9vbCh7YzogZmluc1tjXSBmb3IgYyBpbiBjb2Rlc19nfSkpCiAgICAgICAgICAgIHJpc2sudXBkYXRlKHNjb3JlX3Jpc2tfcG9vbCh7YzogdHJ1bmNbY10gZm9yIGMgaW4gY29kZXNfZ30sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0YXJnZXRfY2FwaXRhbCwgbWF4X3Bvc2l0aW9uX3BjdCkpCiAgICAgICAgaGlzdG9yeVtkXSA9IHt9CiAgICAgICAgZm9yIGMsIHEgaW4gdHJ1bmMuaXRlbXMoKToKICAgICAgICAgICAgdGVjaCA9IHNjb3JlX3RlY2huaWNhbChxLCBiZW5jaF90KQogICAgICAgICAgICBmYywgcmMgPSBmdW5kLmdldChjKSBvciB7fSwgcmlzay5nZXQoYykgb3Ige30KICAgICAgICAgICAgIyDnu7TluqbkuI3lj6/nlKgo5omT5YiG5Ye95pWw5paw5aKeIGF2YWlsYWJsZSDmoIflv5cp5pe26K+l5pel5YmU6Zmk6K+l56WoLAogICAgICAgICAgICAjIOS4jeiuqeWNoOS9jeWIhuaxoeafk+adg+mHjeagoeWHhijlrqHorqE6Iue8uuWkseKJoOS4reaApyLlupTlnKjlm57mtYvlkIzmoLfmiJDnq4spCiAgICAgICAgICAgIGlmIG5vdCAoZmMuZ2V0KCJhdmFpbGFibGUiLCBUcnVlKSBhbmQgcmMuZ2V0KCJhdmFpbGFibGUiLCBUcnVlKQogICAgICAgICAgICAgICAgICAgIGFuZCB0ZWNoLmdldCgiYXZhaWxhYmxlIiwgVHJ1ZSkpOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaGlzdG9yeVtkXVtjXSA9IHsiZnVuZGFtZW50YWwiOiBmY1sic2NvcmUiXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAidGVjaG5pY2FsIjogdGVjaFsic2NvcmUiXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAicmlzayI6IHJjWyJzY29yZSJdfQogICAgcmV0dXJuIGhpc3RvcnkKCgpkZWYgX25vcm1fd2VpZ2h0cyh3ZWlnaHRzOiBkaWN0W3N0ciwgZmxvYXRdKSAtPiBkaWN0W3N0ciwgZmxvYXRdOgogICAgdyA9IHtrOiB3ZWlnaHRzW2tdIGZvciBrIGluIEJUX0RJTVN9CiAgICB0b3RhbCA9IHN1bSh3LnZhbHVlcygpKQogICAgcmV0dXJuIHtrOiB2IC8gdG90YWwgZm9yIGssIHYgaW4gdy5pdGVtcygpfQoKCmRlZiBydW5fYmFja3Rlc3QoZGltX2hpc3Rvcnk6IGRpY3Rbc3RyLCBkaWN0W3N0ciwgZGljdFtzdHIsIGZsb2F0XV1dLAogICAgICAgICAgICAgICAgIHF1b3Rlc19tYXA6IGRpY3Rbc3RyLCBwZC5EYXRhRnJhbWVdLAogICAgICAgICAgICAgICAgIHRyYWRlX2RhdGVzOiBsaXN0W3N0cl0sCiAgICAgICAgICAgICAgICAgd2VpZ2h0czogZGljdFtzdHIsIGZsb2F0XSwKICAgICAgICAgICAgICAgICB0b3BfbjogaW50ID0gMikgLT4gZGljdDoKICAgICIiIuaMiee7meWumuadg+mHjeWbnuaUvjrosIPku5Pml6XpgInnu7zlkIjliIbliY1O5ZCNLOetieadg+aMgeacieWIsOS4i+S4quiwg+S7k+aXpeOAggoKICAgIOi/lOWbniB7ImRhdGVzIiwgIm5hdiIsICJob2xkaW5ncyI6IHvosIPku5Pml6U6IFtjb2Rlc119feOAggogICAgIiIiCiAgICB3ID0gX25vcm1fd2VpZ2h0cyh3ZWlnaHRzKQogICAgY2xvc2VzID0ge2M6IHEuc2V0X2luZGV4KCJ0cmFkZV9kYXRlIilbImNsb3NlIl0gZm9yIGMsIHEgaW4gcXVvdGVzX21hcC5pdGVtcygpfQogICAgcmViYWwgPSBzb3J0ZWQoZGltX2hpc3Rvcnkua2V5cygpKQogICAgaWYgbm90IHJlYmFsOgogICAgICAgIHJldHVybiB7ImRhdGVzIjogW10sICJuYXYiOiBbXSwgImhvbGRpbmdzIjoge319CgogICAgaG9sZGluZ3M6IGRpY3Rbc3RyLCBsaXN0W3N0cl1dID0ge30KICAgIGZvciBkIGluIHJlYmFsOgogICAgICAgIHNjb3JlcyA9IHtjOiBzdW0odltrXSAqIHdba10gZm9yIGsgaW4gQlRfRElNUykgZm9yIGMsIHYgaW4gZGltX2hpc3RvcnlbZF0uaXRlbXMoKX0KICAgICAgICBob2xkaW5nc1tkXSA9IFtjIGZvciBjLCBfIGluIHNvcnRlZChzY29yZXMuaXRlbXMoKSwga2V5PWxhbWJkYSB4OiAteFsxXSlbOnRvcF9uXV0KCiAgICBzdGFydCA9IHJlYmFsWzBdCiAgICBkYXRlcyA9IFtkIGZvciBkIGluIHRyYWRlX2RhdGVzIGlmIGQgPiBzdGFydF0KICAgIG5hdiwgY3VyID0gW10sIDEuMAogICAgaGVsZDogbGlzdFtzdHJdID0gaG9sZGluZ3Nbc3RhcnRdCiAgICByaSA9IDAKICAgIHByZXZfZCA9IHN0YXJ0CiAgICBmb3IgZCBpbiBkYXRlczoKICAgICAgICAjIOiLpei3qOi/h+S6huaWsOeahOiwg+S7k+aXpSzliIfmjaLmjIHku5Mo6LCD5LuT5pel5pS255uY5ZCO55Sf5pWIKQogICAgICAgIHdoaWxlIHJpICsgMSA8IGxlbihyZWJhbCkgYW5kIHJlYmFsW3JpICsgMV0gPD0gcHJldl9kOgogICAgICAgICAgICByaSArPSAxCiAgICAgICAgICAgIGhlbGQgPSBob2xkaW5nc1tyZWJhbFtyaV1dCiAgICAgICAgcmV0cyA9IFtdCiAgICAgICAgZm9yIGMgaW4gaGVsZDoKICAgICAgICAgICAgcyA9IGNsb3Nlc1tjXQogICAgICAgICAgICBpZiBkIGluIHMuaW5kZXggYW5kIHByZXZfZCBpbiBzLmluZGV4IGFuZCBzW3ByZXZfZF0gPiAwOgogICAgICAgICAgICAgICAgcmV0cy5hcHBlbmQoc1tkXSAvIHNbcHJldl9kXSAtIDEuMCkKICAgICAgICBjdXIgKj0gMS4wICsgKGZsb2F0KG5wLm1lYW4ocmV0cykpIGlmIHJldHMgZWxzZSAwLjApCiAgICAgICAgbmF2LmFwcGVuZChjdXIpCiAgICAgICAgcHJldl9kID0gZAogICAgcmV0dXJuIHsiZGF0ZXMiOiBkYXRlcywgIm5hdiI6IG5hdiwgImhvbGRpbmdzIjogaG9sZGluZ3N9CgoKZGVmIHBlcmZfbWV0cmljcyhkYXRlczogbGlzdFtzdHJdLCBuYXY6IGxpc3RbZmxvYXRdLAogICAgICAgICAgICAgICAgIGJlbmNoX25hdjogbGlzdFtmbG9hdF0gfCBOb25lID0gTm9uZSkgLT4gZGljdDoKICAgICIiIuW5tOWMluaUtuebiuOAgeW5tOWMluazouWKqOOAgeWkj+aZrihyZj0wKeOAgeacgOWkp+WbnuaSpOOAgSjlr7nln7rlh4Yp5pyI5bqm6IOc546H44CCIiIiCiAgICBpZiBsZW4obmF2KSA8IDIwOgogICAgICAgIHJldHVybiB7ImVycm9yIjogIuagt+acrOS4jei2syJ9CiAgICBzID0gcGQuU2VyaWVzKG5hdiwgaW5kZXg9cGQudG9fZGF0ZXRpbWUoZGF0ZXMpKQogICAgcmV0ID0gcy5wY3RfY2hhbmdlKCkuZHJvcG5hKCkKICAgIG4gPSBsZW4ocmV0KQogICAgYW5uX3JldCA9IGZsb2F0KChuYXZbLTFdKSAqKiAoMjUwIC8gbikgLSAxKQogICAgYW5uX3ZvbCA9IGZsb2F0KHJldC5zdGQoKSAqIG5wLnNxcnQoMjUwKSkKICAgIHNoYXJwZSA9IGZsb2F0KHJldC5tZWFuKCkgLyByZXQuc3RkKCkgKiBucC5zcXJ0KDI1MCkpIGlmIHJldC5zdGQoKSA+IDAgZWxzZSAwLjAKICAgICMg5Zue5pKk5Z+657q/5ZCr6LW35aeL5pys6YeRIDEuMDpuYXYg6aaW54K55pivIuiwg+S7k+aXpS0+5qyh5pelIuWHgOWAvCzml6flhpnms5XmvI/mjokKICAgICMg6LW35aeL54K5LOmmluaXpeS6j+aNnyjlpoIgbmF2PVswLjksLi4uXSnooqvnrpfmiJAgMCDlm57mkqQo5a6h6K6h5Y+R546wKQogICAgcGVhayA9IG5wLm1heGltdW0uYWNjdW11bGF0ZShbMS4wXSArIGxpc3QobmF2KSlbMTpdCiAgICBtZGQgPSBmbG9hdCgobnAuYXJyYXkobmF2KSAvIHBlYWsgLSAxKS5taW4oKSkKICAgIG91dCA9IHsiYW5uX3JldHVybiI6IHJvdW5kKGFubl9yZXQsIDQpLCAiYW5uX3ZvbCI6IHJvdW5kKGFubl92b2wsIDQpLAogICAgICAgICAgICJzaGFycGUiOiByb3VuZChzaGFycGUsIDMpLCAibWF4X2RyYXdkb3duIjogcm91bmQoYWJzKG1kZCksIDQpLAogICAgICAgICAgICJkYXlzIjogbn0KICAgIGlmIGJlbmNoX25hdiBhbmQgbGVuKGJlbmNoX25hdikgPT0gbGVuKG5hdik6CiAgICAgICAgYiA9IHBkLlNlcmllcyhiZW5jaF9uYXYsIGluZGV4PXBkLnRvX2RhdGV0aW1lKGRhdGVzKSkKICAgICAgICBwbSA9IHMucmVzYW1wbGUoIk1FIikubGFzdCgpLnBjdF9jaGFuZ2UoKS5kcm9wbmEoKQogICAgICAgIGJtID0gYi5yZXNhbXBsZSgiTUUiKS5sYXN0KCkucGN0X2NoYW5nZSgpLmRyb3BuYSgpCiAgICAgICAgY29tbW9uID0gcG0uaW5kZXguaW50ZXJzZWN0aW9uKGJtLmluZGV4KQogICAgICAgIGlmIGxlbihjb21tb24pID4gMDoKICAgICAgICAgICAgb3V0WyJtb250aGx5X3dpbl9yYXRlIl0gPSByb3VuZChmbG9hdCgocG1bY29tbW9uXSA+IGJtW2NvbW1vbl0pLm1lYW4oKSksIDMpCiAgICAgICAgYnJldCA9IGIucGN0X2NoYW5nZSgpLmRyb3BuYSgpCiAgICAgICAgb3V0WyJiZW5jaF9hbm5fcmV0dXJuIl0gPSByb3VuZChmbG9hdChiZW5jaF9uYXZbLTFdICoqICgyNTAgLyBsZW4oYnJldCkpIC0gMSksIDQpCiAgICByZXR1cm4gb3V0CgoKZGVmIGdyaWRfd2VpZ2h0cyhzdGVwOiBmbG9hdCA9IDAuMSwgZmxvb3I6IGZsb2F0ID0gMC4xKSAtPiBsaXN0W2RpY3Rbc3RyLCBmbG9hdF1dOgogICAgIiIi5LiJ57u05p2D6YeN572R5qC8KOWSjOS4ujEs5q+P57u04omlZmxvb3Ip44CCc3RlcD0wLjEgLT4gMzbnu4TjgIIiIiIKICAgIGNvbWJvcyA9IFtdCiAgICBuID0gcm91bmQoMS4wIC8gc3RlcCkKICAgIGxvID0gcm91bmQoZmxvb3IgLyBzdGVwKQogICAgZm9yIGEgaW4gcmFuZ2UobG8sIG4gLSAyICogbG8gKyAxKToKICAgICAgICBmb3IgYiBpbiByYW5nZShsbywgbiAtIGEgLSBsbyArIDEpOgogICAgICAgICAgICBjID0gbiAtIGEgLSBiCiAgICAgICAgICAgIGlmIGMgPCBsbzoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGNvbWJvcy5hcHBlbmQoeyJmdW5kYW1lbnRhbCI6IGEgKiBzdGVwLCAidGVjaG5pY2FsIjogYiAqIHN0ZXAsICJyaXNrIjogYyAqIHN0ZXB9KQogICAgcmV0dXJuIGNvbWJvcwoKCmRlZiBzdGFiaWxpdHlfb2JqZWN0aXZlKG06IGRpY3QpIC0+IGZsb2F0OgogICAgIiIi56iz5a6a55uu5qCH5YiGKDIwMjYtMTEtMTkg55So5oi355uu5qCHOuW5tOWMliB+MTAlIOeahOeos+WumuaKlei1hCzkuI3ov73pq5jmlLbnm4op44CCCgogICAg6L6T5YWl5Li6IHBlcmZfbWV0cmljcyDnmoTlsI/mlbDlj6PlvoQoMC4xMCA9IDEwJSnjgILlubTljJbmlLbnm4ogMTUlIOWwgemhtuiuoemFrAogICAgKOi2hei/h+S4jeWlluWKsSzpgb/lhY3ov73pgJDpq5jmlLbnm4rnu4TlkIgpO+azouWKqOeOhyA+MTUlIOmAkOeCueaJo+WIhiwKICAgIOacgOWkp+WbnuaSpCA+MjAlIOavj+eCueaJoyAwLjUg4oCU4oCUIOS4jiLnqLPlrpoi55uu5qCH5ZCM5ZCR44CCCiAgICAiIiIKICAgIHJld2FyZCA9IG1pbihtLmdldCgiYW5uX3JldHVybiIsIDAuMCksIDAuMTUpCiAgICBwZW5hbHR5ID0gKG1heCgwLjAsIG0uZ2V0KCJhbm5fdm9sIiwgMC4wKSAtIDAuMTUpCiAgICAgICAgICAgICAgICsgMC41ICogbWF4KDAuMCwgbS5nZXQoIm1heF9kcmF3ZG93biIsIDAuMCkgLSAwLjIwKSkKICAgIHJldHVybiByb3VuZChyZXdhcmQgLSBwZW5hbHR5LCA0KQoKCmRlZiBjYWxpYnJhdGUoZGltX2hpc3Rvcnk6IGRpY3QsIHF1b3Rlc19tYXA6IGRpY3QsIHRyYWRlX2RhdGVzOiBsaXN0W3N0cl0sCiAgICAgICAgICAgICAgdG9wX246IGludCwgdHJhaW5fcmF0aW86IGZsb2F0LCBkZWZhdWx0X3dlaWdodHM6IGRpY3Rbc3RyLCBmbG9hdF0sCiAgICAgICAgICAgICAgb3ZlcmZpdF9kcm9wOiBmbG9hdCA9IDAuMzApIC0+IGRpY3Q6CiAgICAiIiLnvZHmoLzmkJzntKI66K6t57uD5pyf6YCJ56iz5a6a55uu5qCH5YiG5pyA5LyY5p2D6YeNLOmqjOivgeacn+ajgOmqjDvov4fmi5/lkIjliJnlm57pgIDpu5jorqTmnYPph43jgIIKCiAgICAyMDI2LTExLTE5IOS5i+WJjeaMieWkj+aZrumAieadg+mHjTvnjrDmjIkgc3RhYmlsaXR5X29iamVjdGl2ZSjmlLbnm4rlsIHpobYr5rOi5YqoL+WbnuaSpOaJo+WIhikKICAgIOWvuem9kOeUqOaItyLlubTljJYgfjEwJSDnqLPlrpoi55qE55uu5qCH44CC5aSP5pmu5LuN6L6T5Ye65L6b5Y+C6ICD44CCCiAgICAiIiIKICAgIHJlYmFsID0gc29ydGVkKGRpbV9oaXN0b3J5LmtleXMoKSkKICAgIHNwbGl0X2lkeCA9IGludChsZW4ocmViYWwpICogdHJhaW5fcmF0aW8pCiAgICBpZiBzcGxpdF9pZHggPCA2IG9yIGxlbihyZWJhbCkgLSBzcGxpdF9pZHggPCAzOgogICAgICAgIHJldHVybiB7ImVycm9yIjogIuiwg+S7k+acn+aVsOS4jei2syzml6Dms5XlgZrorq3nu4Mv6aqM6K+B5YiH5YiGIiwgIm5fcmViYWxhbmNlIjogbGVuKHJlYmFsKX0KICAgIHNwbGl0X2RhdGUgPSByZWJhbFtzcGxpdF9pZHhdCiAgICB0cmFpbl9oaXN0ID0ge2Q6IHYgZm9yIGQsIHYgaW4gZGltX2hpc3RvcnkuaXRlbXMoKSBpZiBkIDwgc3BsaXRfZGF0ZX0KICAgIHZhbGlkX2hpc3QgPSB7ZDogdiBmb3IgZCwgdiBpbiBkaW1faGlzdG9yeS5pdGVtcygpIGlmIGQgPj0gc3BsaXRfZGF0ZX0KICAgIHRyYWluX2RhdGVzID0gW2QgZm9yIGQgaW4gdHJhZGVfZGF0ZXMgaWYgZCA8IHNwbGl0X2RhdGVdCiAgICB2YWxpZF9kYXRlcyA9IFtkIGZvciBkIGluIHRyYWRlX2RhdGVzIGlmIGQgPj0gc3BsaXRfZGF0ZV0KCiAgICByb3dzID0gW10KICAgIGZvciB3IGluIGdyaWRfd2VpZ2h0cygpOgogICAgICAgIGJ0ID0gcnVuX2JhY2t0ZXN0KHRyYWluX2hpc3QsIHF1b3Rlc19tYXAsIHRyYWluX2RhdGVzLCB3LCB0b3BfbikKICAgICAgICBtID0gcGVyZl9tZXRyaWNzKGJ0WyJkYXRlcyJdLCBidFsibmF2Il0pCiAgICAgICAgaWYgImVycm9yIiBub3QgaW4gbToKICAgICAgICAgICAgcm93cy5hcHBlbmQoeyJ3ZWlnaHRzIjogdywgInRyYWluX3N0YWIiOiBzdGFiaWxpdHlfb2JqZWN0aXZlKG0pLAogICAgICAgICAgICAgICAgICAgICAgICAgInRyYWluX3NoYXJwZSI6IG1bInNoYXJwZSJdLCAidHJhaW5fYW5uIjogbVsiYW5uX3JldHVybiJdfSkKICAgIGlmIG5vdCByb3dzOgogICAgICAgIHJldHVybiB7ImVycm9yIjogIuiuree7g+acn+agt+acrOS4jei2syJ9CiAgICByb3dzLnNvcnQoa2V5PWxhbWJkYSByOiAtclsidHJhaW5fc3RhYiJdKQogICAgYmVzdCA9IHJvd3NbMF0KCiAgICBidF92ID0gcnVuX2JhY2t0ZXN0KHZhbGlkX2hpc3QsIHF1b3Rlc19tYXAsIHZhbGlkX2RhdGVzLCBiZXN0WyJ3ZWlnaHRzIl0sIHRvcF9uKQogICAgbXYgPSBwZXJmX21ldHJpY3MoYnRfdlsiZGF0ZXMiXSwgYnRfdlsibmF2Il0pCiAgICB2YWxpZF9zdGFiID0gc3RhYmlsaXR5X29iamVjdGl2ZShtdikKICAgIHZhbGlkX3NoYXJwZSA9IG12LmdldCgic2hhcnBlIiwgMC4wKQogICAgb3ZlcmZpdCA9IChiZXN0WyJ0cmFpbl9zdGFiIl0gPiAwCiAgICAgICAgICAgICAgIGFuZCB2YWxpZF9zdGFiIDwgYmVzdFsidHJhaW5fc3RhYiJdICogKDEgLSBvdmVyZml0X2Ryb3ApKQogICAgcmV0dXJuIHsKICAgICAgICAic3BsaXRfZGF0ZSI6IHNwbGl0X2RhdGUsCiAgICAgICAgImJlc3Rfd2VpZ2h0cyI6IGJlc3RbIndlaWdodHMiXSwKICAgICAgICAidHJhaW5fc3RhYiI6IGJlc3RbInRyYWluX3N0YWIiXSwKICAgICAgICAidHJhaW5fc2hhcnBlIjogYmVzdFsidHJhaW5fc2hhcnBlIl0sCiAgICAgICAgInZhbGlkX3N0YWIiOiB2YWxpZF9zdGFiLAogICAgICAgICJ2YWxpZF9zaGFycGUiOiB2YWxpZF9zaGFycGUsCiAgICAgICAgIm92ZXJmaXQiOiBib29sKG92ZXJmaXQpLAogICAgICAgICJjaG9zZW5fd2VpZ2h0cyI6IF9ub3JtX3dlaWdodHMoZGVmYXVsdF93ZWlnaHRzKSBpZiBvdmVyZml0IGVsc2UgYmVzdFsid2VpZ2h0cyJdLAogICAgICAgICJ0b3A1Ijogcm93c1s6NV0sCiAgICB9Cg==
+"""回测引擎(需求文档第12节):每月调仓、持有综合分前N名。
+
+范围与防前视:
+- 仅用可完整重建历史的三维:基本面(财报按"法定披露截止日"才可用)、技术面、风险面;
+  政策/舆情历史评分无法重建(新闻接口只留存近期),不纳入回测
+- 每个调仓日只用该日及之前的行情与"已披露"财报打分
+纯函数设计,便于测试;先 precompute 各调仓日三维分,权重网格搜索时无需重复打分。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+
+import numpy as np
+import pandas as pd
+
+from ..scoring.fundamental import score_fundamental_pool
+from ..scoring.risk import score_risk_pool
+from ..scoring.technical import score_technical
+
+BT_DIMS = ("fundamental", "technical", "risk")
+
+
+def month_end_dates(trade_dates: list[str]) -> list[str]:
+    """每个自然月的最后一个交易日。trade_dates 为升序 YYYY-MM-DD。"""
+    out = []
+    for i, d in enumerate(trade_dates):
+        if i == len(trade_dates) - 1 or trade_dates[i + 1][:7] != d[:7]:
+            out.append(d)
+    return out
+
+
+def _report_available_date(report_date: str) -> dt.date:
+    """财报视为可用的日期:报告期的法定披露截止日(保守口径)。
+
+    库里没有公告日(披露日历接口已失效),只能按报告期推。旧口径"报告期+45天"
+    对年报前视严重——12-31 + 45d = 02-15,早于法定截止 04-30 两个半月,
+    回测会在 2 月就"看到"年报;对季报反而过度保守。宁可晚用、不可前视:
+    年报/一季报 04-30,半年报 08-31,三季报 10-31。
+    """
+    rd = dt.date.fromisoformat(report_date)
+    if rd.month == 12:
+        return dt.date(rd.year + 1, 4, 30)
+    if rd.month == 6:
+        return dt.date(rd.year, 8, 31)
+    if rd.month == 3:
+        return dt.date(rd.year, 4, 30)
+    if rd.month == 9:
+        return dt.date(rd.year, 10, 31)
+    return rd + dt.timedelta(days=45)
+
+
+def pit_financial(fins: list[dict], asof: str) -> dict | None:
+    """时点财报:法定披露截止日 <= asof 的最近一期(防前视)。"""
+    usable = None
+    asof_d = dt.date.fromisoformat(asof)
+    for f in fins:  # fins 按 report_date 升序
+        if _report_available_date(f["report_date"]) <= asof_d:
+            usable = f
+    return usable
+
+
+def precompute_dim_history(quotes_map: dict[str, pd.DataFrame],
+                           financials_map: dict[str, list[dict]],
+                           rebalance_dates: list[str],
+                           benchmark: pd.DataFrame | None = None,
+                           target_capital: float = 1_000_000,
+                           max_position_pct: float = 0.15,
+                           category_map: dict[str, str] | None = None) -> dict[str, dict[str, dict[str, float]]]:
+    """返回 {调仓日: {code: {fundamental, technical, risk}}}。
+
+    category_map 提供时,基本面/风险面按分类内百分位打分(与实盘流水线口径一致)。
+    """
+    history: dict[str, dict[str, dict[str, float]]] = {}
+    for d in rebalance_dates:
+        trunc = {c: q[q["trade_date"] <= d] for c, q in quotes_map.items()}
+        trunc = {c: q for c, q in trunc.items() if len(q) >= 70}  # 数据太短的剔除
+        if len(trunc) < 2:
+            continue
+        bench_t = benchmark[benchmark["trade_date"] <= d] if benchmark is not None else None
+        fins = {c: pit_financial(financials_map.get(c, []), d) for c in trunc}
+        groups: dict[str, list[str]] = {}
+        for c in trunc:
+            groups.setdefault((category_map or {}).get(c, "_all"), []).append(c)
+        fund: dict = {}
+        risk: dict = {}
+        for codes_g in groups.values():
+            fund.update(score_fundamental_pool({c: fins[c] for c in codes_g}))
+            risk.update(score_risk_pool({c: trunc[c] for c in codes_g},
+                                        target_capital, max_position_pct))
+        history[d] = {}
+        for c, q in trunc.items():
+            tech = score_technical(q, bench_t)
+            fc, rc = fund.get(c) or {}, risk.get(c) or {}
+            # 维度不可用(打分函数新增 available 标志)时该日剔除该票,
+            # 不让占位分污染权重校准(审计:"缺失≠中性"应在回测同样成立)
+            if not (fc.get("available", True) and rc.get("available", True)
+                    and tech.get("available", True)):
+                continue
+            history[d][c] = {"fundamental": fc["score"],
+                             "technical": tech["score"],
+                             "risk": rc["score"]}
+    return history
+
+
+def _norm_weights(weights: dict[str, float]) -> dict[str, float]:
+    w = {k: weights[k] for k in BT_DIMS}
+    total = sum(w.values())
+    return {k: v / total for k, v in w.items()}
+
+
+def run_backtest(dim_history: dict[str, dict[str, dict[str, float]]],
+                 quotes_map: dict[str, pd.DataFrame],
+                 trade_dates: list[str],
+                 weights: dict[str, float],
+                 top_n: int = 2) -> dict:
+    """按给定权重回放:调仓日选综合分前N名,等权持有到下个调仓日。
+
+    返回 {"dates", "nav", "holdings": {调仓日: [codes]}}。
+    """
+    w = _norm_weights(weights)
+    closes = {c: q.set_index("trade_date")["close"] for c, q in quotes_map.items()}
+    rebal = sorted(dim_history.keys())
+    if not rebal:
+        return {"dates": [], "nav": [], "holdings": {}}
+
+    holdings: dict[str, list[str]] = {}
+    for d in rebal:
+        scores = {c: sum(v[k] * w[k] for k in BT_DIMS) for c, v in dim_history[d].items()}
+        holdings[d] = [c for c, _ in sorted(scores.items(), key=lambda x: -x[1])[:top_n]]
+
+    start = rebal[0]
+    dates = [d for d in trade_dates if d > start]
+    nav, cur = [], 1.0
+    held: list[str] = holdings[start]
+    ri = 0
+    prev_d = start
+    for d in dates:
+        # 若跨过了新的调仓日,切换持仓(调仓日收盘后生效)
+        while ri + 1 < len(rebal) and rebal[ri + 1] <= prev_d:
+            ri += 1
+            held = holdings[rebal[ri]]
+        rets = []
+        for c in held:
+            s = closes[c]
+            if d in s.index and prev_d in s.index and s[prev_d] > 0:
+                rets.append(s[d] / s[prev_d] - 1.0)
+        cur *= 1.0 + (float(np.mean(rets)) if rets else 0.0)
+        nav.append(cur)
+        prev_d = d
+    return {"dates": dates, "nav": nav, "holdings": holdings}
+
+
+def perf_metrics(dates: list[str], nav: list[float],
+                 bench_nav: list[float] | None = None) -> dict:
+    """年化收益、年化波动、夏普(rf=0)、最大回撤、(对基准)月度胜率。"""
+    if len(nav) < 20:
+        return {"error": "样本不足"}
+    s = pd.Series(nav, index=pd.to_datetime(dates))
+    ret = s.pct_change().dropna()
+    n = len(ret)
+    ann_ret = float((nav[-1]) ** (250 / n) - 1)
+    ann_vol = float(ret.std() * np.sqrt(250))
+    sharpe = float(ret.mean() / ret.std() * np.sqrt(250)) if ret.std() > 0 else 0.0
+    # 回撤基线含起始本金 1.0:nav 首点是"调仓日->次日"净值,旧写法漏掉
+    # 起始点,首日亏损(如 nav=[0.9,...])被算成 0 回撤(审计发现)
+    peak = np.maximum.accumulate([1.0] + list(nav))[1:]
+    mdd = float((np.array(nav) / peak - 1).min())
+    out = {"ann_return": round(ann_ret, 4), "ann_vol": round(ann_vol, 4),
+           "sharpe": round(sharpe, 3), "max_drawdown": round(abs(mdd), 4),
+           "days": n}
+    if bench_nav and len(bench_nav) == len(nav):
+        b = pd.Series(bench_nav, index=pd.to_datetime(dates))
+        pm = s.resample("ME").last().pct_change().dropna()
+        bm = b.resample("ME").last().pct_change().dropna()
+        common = pm.index.intersection(bm.index)
+        if len(common) > 0:
+            out["monthly_win_rate"] = round(float((pm[common] > bm[common]).mean()), 3)
+        bret = b.pct_change().dropna()
+        out["bench_ann_return"] = round(float(bench_nav[-1] ** (250 / len(bret)) - 1), 4)
+    return out
+
+
+def grid_weights(step: float = 0.1, floor: float = 0.1) -> list[dict[str, float]]:
+    """三维权重网格(和为1,每维≥floor)。step=0.1 -> 36组。"""
+    combos = []
+    n = round(1.0 / step)
+    lo = round(floor / step)
+    for a in range(lo, n - 2 * lo + 1):
+        for b in range(lo, n - a - lo + 1):
+            c = n - a - b
+            if c < lo:
+                continue
+            combos.append({"fundamental": a * step, "technical": b * step, "risk": c * step})
+    return combos
+
+
+def stability_objective(m: dict) -> float:
+    """稳定目标分(2026-11-19 用户目标:年化 ~10% 的稳定投资,不追高收益)。
+
+    输入为 perf_metrics 的小数口径(0.10 = 10%)。年化收益 15% 封顶计酬
+    (超过不奖励,避免追逐高收益组合);波动率 >15% 逐点扣分,
+    最大回撤 >20% 每点扣 0.5 —— 与"稳定"目标同向。
+    """
+    reward = min(m.get("ann_return", 0.0), 0.15)
+    penalty = (max(0.0, m.get("ann_vol", 0.0) - 0.15)
+               + 0.5 * max(0.0, m.get("max_drawdown", 0.0) - 0.20))
+    return round(reward - penalty, 4)
+
+
+def calibrate(dim_history: dict, quotes_map: dict, trade_dates: list[str],
+              top_n: int, train_ratio: float, default_weights: dict[str, float],
+              overfit_drop: float = 0.30) -> dict:
+    """网格搜索:训练期选稳定目标分最优权重,验证期检验;过拟合则回退默认权重。
+
+    2026-11-19 之前按夏普选权重;现按 stability_objective(收益封顶+波动/回撤扣分)
+    对齐用户"年化 ~10% 稳定"的目标。夏普仍输出供参考。
+    """
+    rebal = sorted(dim_history.keys())
+    split_idx = int(len(rebal) * train_ratio)
+    if split_idx < 6 or len(rebal) - split_idx < 3:
+        return {"error": "调仓期数不足,无法做训练/验证切分", "n_rebalance": len(rebal)}
+    split_date = rebal[split_idx]
+    train_hist = {d: v for d, v in dim_history.items() if d < split_date}
+    valid_hist = {d: v for d, v in dim_history.items() if d >= split_date}
+    train_dates = [d for d in trade_dates if d < split_date]
+    valid_dates = [d for d in trade_dates if d >= split_date]
+
+    rows = []
+    for w in grid_weights():
+        bt = run_backtest(train_hist, quotes_map, train_dates, w, top_n)
+        m = perf_metrics(bt["dates"], bt["nav"])
+        if "error" not in m:
+            rows.append({"weights": w, "train_stab": stability_objective(m),
+                         "train_sharpe": m["sharpe"], "train_ann": m["ann_return"]})
+    if not rows:
+        return {"error": "训练期样本不足"}
+    rows.sort(key=lambda r: -r["train_stab"])
+    best = rows[0]
+
+    bt_v = run_backtest(valid_hist, quotes_map, valid_dates, best["weights"], top_n)
+    mv = perf_metrics(bt_v["dates"], bt_v["nav"])
+    valid_stab = stability_objective(mv)
+    valid_sharpe = mv.get("sharpe", 0.0)
+    overfit = (best["train_stab"] > 0
+               and valid_stab < best["train_stab"] * (1 - overfit_drop))
+    return {
+        "split_date": split_date,
+        "best_weights": best["weights"],
+        "train_stab": best["train_stab"],
+        "train_sharpe": best["train_sharpe"],
+        "valid_stab": valid_stab,
+        "valid_sharpe": valid_sharpe,
+        "overfit": bool(overfit),
+        "chosen_weights": _norm_weights(default_weights) if overfit else best["weights"],
+        "top5": rows[:5],
+    }

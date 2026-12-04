@@ -1,1 +1,76 @@
-IiIi5YKs5YyW5YmC5pel5Y6G5qih5Z2X5rWL6K+VOumHjeeCueimhuebliLml6XmnJ/op6PmnpAgKyDliY3nnrvnqpflj6Mi6L+Z5q615pu+57uP6Z2Z6buY5aSx5pWI55qE6YC76L6R44CCCgrog4zmma865pen5a6e546w5oyJ57Sn5YeR5qC85byPIGByZFs6NF0tcmRbNDo2XS1yZFs2OjhdYCDliIcgQUtTaGFyZSDnmoTjgIzmiqXlkYrmnJ/jgI0s6ICM5a6e6ZmF6L+U5Zue55qE5pivCicyMDI2LTA2LTMwJyzliIflh7rmnaXmmK8gJzIwMjYtMDYtLTMnLGZyb21pc29mb3JtYXQg5oqbIFZhbHVlRXJyb3Ig6KKrIGNvbnRpbnVlIOKAlOKAlCA1MyDlj6rogqHnpagK5rC46L+c5omr5Ye6IDAg5p2h5LqL5Lu2LOiAjOW8guW4uOiiqyBgbG9nLmRlYnVnYCDlkJ7mjoks6KGo56m65LqG5Yeg5Liq5pyI5rKh5Lq65Y+R546w44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGRhdGV0aW1lIGFzIGR0Cgpmcm9tIG1pbmlfYWxhZGRpbi5yZXNlYXJjaCBpbXBvcnQgY2F0YWx5c3QKCgpjbGFzcyBUZXN0UGFyc2VSZXBvcnRQZXJpb2Q6CiAgICBkZWYgdGVzdF9hY2NlcHRzX2Rhc2hlZF9mb3JtYXQoc2VsZik6CiAgICAgICAgIiIiQUtTaGFyZSDlvZPliY3lrp7pmYXov5Tlm57nmoTmoLzlvI/jgIIiIiIKICAgICAgICBhc3NlcnQgY2F0YWx5c3QuX3BhcnNlX3JlcG9ydF9wZXJpb2QoIjIwMjYtMDYtMzAiKSA9PSBkdC5kYXRlKDIwMjYsIDYsIDMwKQoKICAgIGRlZiB0ZXN0X2FjY2VwdHNfY29tcGFjdF9mb3JtYXQoc2VsZik6CiAgICAgICAgIiIi5pen5Luj56CB5YGH6K6+55qE5qC85byPLOe7p+e7reWFvOWuueOAgiIiIgogICAgICAgIGFzc2VydCBjYXRhbHlzdC5fcGFyc2VfcmVwb3J0X3BlcmlvZCgiMjAyNjA2MzAiKSA9PSBkdC5kYXRlKDIwMjYsIDYsIDMwKQoKICAgIGRlZiB0ZXN0X3JlamVjdHNfZ2FyYmFnZShzZWxmKToKICAgICAgICBmb3IgYmFkIGluICgiIiwgImFiYyIsIE5vbmUsICIyMDI2LTEzLTQ1IiwgIjIwMjYtMDYiKToKICAgICAgICAgICAgYXNzZXJ0IGNhdGFseXN0Ll9wYXJzZV9yZXBvcnRfcGVyaW9kKGJhZCkgaXMgTm9uZQoKCmNsYXNzIFRlc3REZWFkbGluZU9mOgogICAgZGVmIHRlc3Rfc3RhdHV0b3J5X2RlYWRsaW5lcyhzZWxmKToKICAgICAgICBhc3NlcnQgY2F0YWx5c3QuX2RlYWRsaW5lX29mKGR0LmRhdGUoMjAyNiwgMywgMzEpKSA9PSBkdC5kYXRlKDIwMjYsIDQsIDMwKQogICAgICAgIGFzc2VydCBjYXRhbHlzdC5fZGVhZGxpbmVfb2YoZHQuZGF0ZSgyMDI2LCA2LCAzMCkpID09IGR0LmRhdGUoMjAyNiwgOCwgMzEpCiAgICAgICAgYXNzZXJ0IGNhdGFseXN0Ll9kZWFkbGluZV9vZihkdC5kYXRlKDIwMjYsIDksIDMwKSkgPT0gZHQuZGF0ZSgyMDI2LCAxMCwgMzEpCiAgICAgICAgIyDlubTmiqXnmoTmiqXlkYrmnJ/lnKjlubTmnKss5oiq5q2i5pel5Zyo5qyh5bm0IDQtMzAKICAgICAgICBhc3NlcnQgY2F0YWx5c3QuX2RlYWRsaW5lX29mKGR0LmRhdGUoMjAyNiwgMTIsIDMxKSkgPT0gZHQuZGF0ZSgyMDI3LCA0LCAzMCkKCiAgICBkZWYgdGVzdF9ub25fcGVyaW9kX2VuZF9oYXNfbm9fZGVhZGxpbmUoc2VsZik6CiAgICAgICAgYXNzZXJ0IGNhdGFseXN0Ll9kZWFkbGluZV9vZihkdC5kYXRlKDIwMjYsIDUsIDE1KSkgaXMgTm9uZQoKCmNsYXNzIFRlc3REaXNjb3ZlckVhcm5pbmdzRXZlbnRzOgogICAgZGVmIHRlc3RfcmV0dXJuc19vbmx5X2Z1dHVyZV9ldmVudHMoc2VsZiwgbW9ua2V5cGF0Y2gpOgogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIoY2F0YWx5c3QsICJfZGlzY2xvc2VkX3BlcmlvZHMiLCBsYW1iZGEgY29kZTogc2V0KCkpCiAgICAgICAgdG9kYXkgPSBkdC5kYXRlKDIwMjYsIDksIDE3KQogICAgICAgIGV2ZW50cyA9IGNhdGFseXN0Ll9kaXNjb3Zlcl9lYXJuaW5nc19ldmVudHMoIjYwMDkwMCIsIHRvZGF5KQogICAgICAgIGFzc2VydCBldmVudHMsICLlupTmiavlh7rmnKrmnaXkuovku7Yo6L+Z5q2j5piv5pen5Luj56CB5oGS6L+U5Zue56m655qE5Zyw5pa5KSIKICAgICAgICBmb3IgZSBpbiBldmVudHM6CiAgICAgICAgICAgIGFzc2VydCBkdC5kYXRlLmZyb21pc29mb3JtYXQoZVsiZXZlbnRfZGF0ZSJdKSA+PSB0b2RheQogICAgICAgICMg5LiJ5a2j5oql5oiq5q2iIDIwMjYtMTAtMzEg5Zyo56qX5Y+j5YaFCiAgICAgICAgYXNzZXJ0ICIyMDI2LTEwLTMxIiBpbiBbZVsiZXZlbnRfZGF0ZSJdIGZvciBlIGluIGV2ZW50c10KCiAgICBkZWYgdGVzdF9za2lwc19hbHJlYWR5X2Rpc2Nsb3NlZF9wZXJpb2RzKHNlbGYsIG1vbmtleXBhdGNoKToKICAgICAgICAiIiLlt7LmiqvpnLLnmoTmiqXlkYrmnJ/kuI3lupTlho3kvZzkuLoi5b6F5oqr6ZyyIuS6i+S7tuWHuueOsOOAgiIiIgogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIoCiAgICAgICAgICAgIGNhdGFseXN0LCAiX2Rpc2Nsb3NlZF9wZXJpb2RzIiwKICAgICAgICAgICAgbGFtYmRhIGNvZGU6IHtkdC5kYXRlKDIwMjYsIDksIDMwKSwgZHQuZGF0ZSgyMDI2LCA2LCAzMCl9KQogICAgICAgIGV2ZW50cyA9IGNhdGFseXN0Ll9kaXNjb3Zlcl9lYXJuaW5nc19ldmVudHMoIjYwMDkwMCIsIGR0LmRhdGUoMjAyNiwgOSwgMTcpKQogICAgICAgICMg5LiJ5a2j5oqlKOaKpeWRiuacnyAyMDI2LTA5LTMwKeW3suaKq+mcsiAtPiDlroPnmoQgMTAtMzEg5oiq5q2i5pel5LiN6K+l5Ye6546wCiAgICAgICAgYXNzZXJ0ICIyMDI2LTEwLTMxIiBub3QgaW4gW2VbImV2ZW50X2RhdGUiXSBmb3IgZSBpbiBldmVudHNdCiAgICAgICAgIyDlubTmiqUo5oql5ZGK5pyfIDIwMjYtMTItMzEp5bCa5pyq5oqr6ZyyIC0+IOW6lOWcqAogICAgICAgIGFzc2VydCAiMjAyNy0wNC0zMCIgaW4gW2VbImV2ZW50X2RhdGUiXSBmb3IgZSBpbiBldmVudHNdCgogICAgZGVmIHRlc3RfdGl0bGVfc2F5c19zdGF0dXRvcnlfZGVhZGxpbmVfbm90X2FwcG9pbnRtZW50KHNlbGYsIG1vbmtleXBhdGNoKToKICAgICAgICAiIiLmoIfpopjlv4XpobvmoIfmmI7ov5nmmK/ms5XlrprmiKrmraLml6Us5LiN6IO96K6p5Lq66K+v5b2T5oiQ5YWs5Y+46aKE57qm5oqr6Zyy5pel44CCIiIiCiAgICAgICAgbW9ua2V5cGF0Y2guc2V0YXR0cihjYXRhbHlzdCwgIl9kaXNjbG9zZWRfcGVyaW9kcyIsIGxhbWJkYSBjb2RlOiBzZXQoKSkKICAgICAgICBldmVudHMgPSBjYXRhbHlzdC5fZGlzY292ZXJfZWFybmluZ3NfZXZlbnRzKCI2MDA5MDAiLCBkdC5kYXRlKDIwMjYsIDksIDE3KSkKICAgICAgICBhc3NlcnQgYWxsKCLms5XlrprmiqvpnLLmiKrmraLml6UiIGluIGVbInRpdGxlIl0gZm9yIGUgaW4gZXZlbnRzKQoKICAgIGRlZiB0ZXN0X2FwaV9kb3duX3JldHVybnNfbm9fZXZlbnRzKHNlbGYsIG1vbmtleXBhdGNoKToKICAgICAgICAiIiLmjqXlj6PmjILmjokoX2Rpc2Nsb3NlZF9wZXJpb2RzIOi/lOWbniBOb25lKeaXtuS4jeW+l+enjeWFpeS7u+S9leS6i+S7tuOAggoKICAgICAgICDml6fooYzkuLrmioogTm9uZSDlvZPnqbrpm4Ys57uZ5q+P6IKh56eN5ruh5pyq5p2lIDQg5Liq5a2j5bqm55qE5rOV5a6a5oiq5q2i5pel5YGH5LqL5Lu2LOaxoeafk+aXpeWOhuOAggogICAgICAgICIiIgogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIoY2F0YWx5c3QsICJfZGlzY2xvc2VkX3BlcmlvZHMiLCBsYW1iZGEgY29kZTogTm9uZSkKICAgICAgICBldmVudHMgPSBjYXRhbHlzdC5fZGlzY292ZXJfZWFybmluZ3NfZXZlbnRzKCI2MDA5MDAiLCBkdC5kYXRlKDIwMjYsIDksIDE3KSkKICAgICAgICBhc3NlcnQgZXZlbnRzID09IFtdCg==
+"""催化剂日历模块测试:重点覆盖"日期解析 + 前瞻窗口"这段曾经静默失效的逻辑。
+
+背景:旧实现按紧凑格式 `rd[:4]-rd[4:6]-rd[6:8]` 切 AKShare 的「报告期」,而实际返回的是
+'2026-06-30',切出来是 '2026-06--3',fromisoformat 抛 ValueError 被 continue —— 53 只股票
+永远扫出 0 条事件,而异常被 `log.debug` 吞掉,表空了几个月没人发现。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+
+from mini_aladdin.research import catalyst
+
+
+class TestParseReportPeriod:
+    def test_accepts_dashed_format(self):
+        """AKShare 当前实际返回的格式。"""
+        assert catalyst._parse_report_period("2026-06-30") == dt.date(2026, 6, 30)
+
+    def test_accepts_compact_format(self):
+        """旧代码假设的格式,继续兼容。"""
+        assert catalyst._parse_report_period("20260630") == dt.date(2026, 6, 30)
+
+    def test_rejects_garbage(self):
+        for bad in ("", "abc", None, "2026-13-45", "2026-06"):
+            assert catalyst._parse_report_period(bad) is None
+
+
+class TestDeadlineOf:
+    def test_statutory_deadlines(self):
+        assert catalyst._deadline_of(dt.date(2026, 3, 31)) == dt.date(2026, 4, 30)
+        assert catalyst._deadline_of(dt.date(2026, 6, 30)) == dt.date(2026, 8, 31)
+        assert catalyst._deadline_of(dt.date(2026, 9, 30)) == dt.date(2026, 10, 31)
+        # 年报的报告期在年末,截止日在次年 4-30
+        assert catalyst._deadline_of(dt.date(2026, 12, 31)) == dt.date(2027, 4, 30)
+
+    def test_non_period_end_has_no_deadline(self):
+        assert catalyst._deadline_of(dt.date(2026, 5, 15)) is None
+
+
+class TestDiscoverEarningsEvents:
+    def test_returns_only_future_events(self, monkeypatch):
+        monkeypatch.setattr(catalyst, "_disclosed_periods", lambda code: set())
+        today = dt.date(2026, 9, 17)
+        events = catalyst._discover_earnings_events("600900", today)
+        assert events, "应扫出未来事件(这正是旧代码恒返回空的地方)"
+        for e in events:
+            assert dt.date.fromisoformat(e["event_date"]) >= today
+        # 三季报截止 2026-10-31 在窗口内
+        assert "2026-10-31" in [e["event_date"] for e in events]
+
+    def test_skips_already_disclosed_periods(self, monkeypatch):
+        """已披露的报告期不应再作为"待披露"事件出现。"""
+        monkeypatch.setattr(
+            catalyst, "_disclosed_periods",
+            lambda code: {dt.date(2026, 9, 30), dt.date(2026, 6, 30)})
+        events = catalyst._discover_earnings_events("600900", dt.date(2026, 9, 17))
+        # 三季报(报告期 2026-09-30)已披露 -> 它的 10-31 截止日不该出现
+        assert "2026-10-31" not in [e["event_date"] for e in events]
+        # 年报(报告期 2026-12-31)尚未披露 -> 应在
+        assert "2027-04-30" in [e["event_date"] for e in events]
+
+    def test_title_says_statutory_deadline_not_appointment(self, monkeypatch):
+        """标题必须标明这是法定截止日,不能让人误当成公司预约披露日。"""
+        monkeypatch.setattr(catalyst, "_disclosed_periods", lambda code: set())
+        events = catalyst._discover_earnings_events("600900", dt.date(2026, 9, 17))
+        assert all("法定披露截止日" in e["title"] for e in events)
+
+    def test_api_down_returns_no_events(self, monkeypatch):
+        """接口挂掉(_disclosed_periods 返回 None)时不得种入任何事件。
+
+        旧行为把 None 当空集,给每股种满未来 4 个季度的法定截止日假事件,污染日历。
+        """
+        monkeypatch.setattr(catalyst, "_disclosed_periods", lambda code: None)
+        events = catalyst._discover_earnings_events("600900", dt.date(2026, 9, 17))
+        assert events == []

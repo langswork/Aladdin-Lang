@@ -1,1 +1,133 @@
-IiIiMjAyNi0wOS0xOCDlhajph4/lrqHmn6XnrKzkuIDmibnkv67lpI3nmoTlm57lvZLmtYvor5Uo57qvIGJ1ZyDkv67lpI0s5LiN5raJ5Y+K6K+E5YiG5Y+j5b6EKeOAggoK6KaG55uWOkRlZXBTZWVrIOe8k+WtmOmUruS4gOiHtOOAgea1geawtOe6v+aDhee7quivhOWIhumZjee6p+OAgeeci+mXqOeLl+aNoumUgeWQjueahOeKtuaAgemalOemu+OAgQpDU1JGL+i3qOermemYsuaKpOOAgWFkanVzdC1jYXBpdGFsIOaciemZkOaAp+agoemqjOOAgeS4nOi0ouaNouaJi+eOh+W9kuS4gOOAgeebmOWQjuWNoeeJhyBOVUxMIOWuiOWNq+OAggoiIiIKCmltcG9ydCB0aHJlYWRpbmcKCmltcG9ydCBwYW5kYXMgYXMgcGQKZnJvbSBmYXN0YXBpLnRlc3RjbGllbnQgaW1wb3J0IFRlc3RDbGllbnQKCmZyb20gbWluaV9hbGFkZGluLndlYi5tYWluIGltcG9ydCBhcHAKCgpjbGFzcyBUZXN0RGVlcFNlZWtDYWNoZUtleToKICAgIGRlZiB0ZXN0X3dyaXRlc19iYXJlX21vZGVsX2lkKHNlbGYsIG1vbmtleXBhdGNoKToKICAgICAgICAiIiLokL3lupPplK7lv4XpobvkuI4gQ2FjaGVkU2NvcmVyIOeahOafpeivoumUrihpbm5lci5tb2RlbF9pZCnkuIDoh7TjgIIKCiAgICAgICAg5pen5Luj56CB5YaZICJkZWVwc2VlazpkZWVwc2Vlay1jaGF0IiDogIzmn6Xor6LnlKggImRlZXBzZWVrLWNoYXQiLAogICAgICAgIDE3NjIg5p2h57yT5a2Y5YWo6YOo5aSx6YWN44CB5q+P6L2u5YWo6YeP6YeN6LeRIEFQSeOAggogICAgICAgICIiIgogICAgICAgIGZyb20gbWluaV9hbGFkZGluLmxsbS5kZWVwc2Vla19zY29yZXIgaW1wb3J0IERlZXBTZWVrU2NvcmVyCgogICAgICAgIGNsYXNzIFJlc3A6CiAgICAgICAgICAgIGRlZiByYWlzZV9mb3Jfc3RhdHVzKHNlbGYpOgogICAgICAgICAgICAgICAgcGFzcwoKICAgICAgICAgICAgZGVmIGpzb24oc2VsZik6CiAgICAgICAgICAgICAgICByZXR1cm4geyJjaG9pY2VzIjogW3sibWVzc2FnZSI6IHsiY29udGVudCI6CiAgICAgICAgICAgICAgICAgICAgJ3sic2NvcmUiOiA4NSwgImxhYmVsIjogInBvc2l0aXZlIiwgImNvbmZpZGVuY2UiOiAwLjksICJyZWFzb24iOiAib2sifSd9fV19CgogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIoCiAgICAgICAgICAgICJtaW5pX2FsYWRkaW4ubGxtLmRlZXBzZWVrX3Njb3Jlci5yZXF1ZXN0cy5wb3N0IiwgbGFtYmRhICphLCAqKms6IFJlc3AoKSkKICAgICAgICBzY29yZXIgPSBEZWVwU2Vla1Njb3Jlcih7ImxsbSI6IHsiZGVlcHNlZWsiOiB7Im1vZGVsIjogImRlZXBzZWVrLWNoYXQiLCAiYXBpX2tleSI6ICJ0In19fSkKICAgICAgICBvdXQgPSBzY29yZXIuX2NhbGxfb25lKCLmtYvor5XmlrDpl7siLCAic2VudGltZW50IikKICAgICAgICBhc3NlcnQgb3V0Lm1vZGVsID09ICJkZWVwc2Vlay1jaGF0IgoKCmNsYXNzIFRlc3RQaXBlbGluZVNlbnRpbWVudERlZ3JhZGU6CiAgICBkZWYgdGVzdF9zZW50aW1lbnRfZmFpbHVyZV9vbmx5X2Ryb3BzX3NlbnRpbWVudChzZWxmKToKICAgICAgICAiIiJzY29yZV9iYXRjaCDlpLHotKXml7Ygc2VudF9hdmFpbD1GYWxzZSzlhbbkvZnnu7TluqbnhafluLg75pW06L2u5LiN5Lit5q2i44CCIiIiCiAgICAgICAgZnJvbSBtaW5pX2FsYWRkaW4gaW1wb3J0IHBpcGVsaW5lIGFzIHBsCiAgICAgICAgIyDlj6rpqozor4HpmY3nuqfliIbmlK/nmoTmnoTpgKDpgLvovpE6YXZhaWxhYmxlIOmHjCBzZW50aW1lbnQgPSBzZW50X2F2YWlsIGFuZCBzZW5fYXZhaWxhYmxlCiAgICAgICAgIyDnmoTku6PnoIHot6/lvoTnlLEgcGlwZWxpbmUg5rqQ56CB5L+d6K+BO+i/memHjOmUgeS9jyBzY29yZV9zZW50aW1lbnQg55qE5Y+v55So5oCn6K+t5LmJCiAgICAgICAgZnJvbSBtaW5pX2FsYWRkaW4uc2NvcmluZy5zZW50aW1lbnQgaW1wb3J0IHNjb3JlX3NlbnRpbWVudAogICAgICAgIGltcG9ydCBkYXRldGltZSBhcyBkdAogICAgICAgIHNlbiA9IHNjb3JlX3NlbnRpbWVudChbXSwgZHQuZGF0ZS50b2RheSgpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb29rYmFja19kYXlzPTE0LCBoZWF0X3Nob3J0PTcsIGhlYXRfbG9uZz0zMCkKICAgICAgICBhc3NlcnQgc2VuWyJhdmFpbGFibGUiXSBpcyBGYWxzZSAgIyDml6DmlrDpl7sgLT4g57u05bqm5LiN5Y+v55SoLOi1sOmHjeW9kuS4gOWMlgoKCmNsYXNzIFRlc3RKb2JzU3RhdGVHdWFyZDoKICAgIGRlZiB0ZXN0X3N0YWxlX3J1bl9kb2VzX25vdF9jbG9iYmVyX3N0YXRlKHNlbGYsIG1vbmtleXBhdGNoKToKICAgICAgICAiIiLnnIvpl6jni5fmjaLplIHlkI4s5pen57q/56iL6IuP6YaS5a6M5oiQ5pe25LiN5b6X6KaG55uW5paw5LiA6L2u55qEIHJ1bm5pbmcvb2svZXJyb3LjgIIiIiIKICAgICAgICBpbXBvcnQgbWluaV9hbGFkZGluLmpvYnMgYXMgam9icwoKICAgICAgICAjIOaWsOS4gOi9rihydW5faWQ9MinmraPlnKjov5DooYwKICAgICAgICBqb2JzLl9zdGF0ZS51cGRhdGUocnVubmluZz1UcnVlLCBvaz1Ob25lLCBlcnJvcj1Ob25lLCBydW5faWQ9MiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRlZF9hdD0iMjAyNi0wOS0xOFQwMDowMDowMCIpCiAgICAgICAgbW9ua2V5cGF0Y2guc2V0YXR0cigibWluaV9hbGFkZGluLnBpcGVsaW5lLnJ1bl9waXBlbGluZSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYW1iZGEgc2tpcF9mZXRjaD1GYWxzZTogW10pCiAgICAgICAgbG9jayA9IHRocmVhZGluZy5Mb2NrKCkKICAgICAgICBsb2NrLmFjcXVpcmUoKQogICAgICAgIGpvYnMuX3J1bigi5pen57q/56iLIiwgRmFsc2UsIGxvY2ssIHJ1bl9pZD0xKQogICAgICAgIGFzc2VydCBqb2JzLl9zdGF0ZVsicnVubmluZyJdIGlzIFRydWUgICAgICMg5LiN6KKr5pen57q/56iL572uIEZhbHNlCiAgICAgICAgYXNzZXJ0IGpvYnMuX3N0YXRlWyJydW5faWQiXSA9PSAyCiAgICAgICAgYXNzZXJ0IGpvYnMuX3N0YXRlWyJvayJdIGlzIE5vbmUgICAgICAgICAgIyDml6fnur/nqIvnmoQgb2s9VHJ1ZSDooqvlv73nlaUKICAgICAgICBhc3NlcnQgam9icy5fc3RhdGVbImZpbmlzaGVkX2F0Il0gaXMgTm9uZQogICAgICAgICMg5pen57q/56iL5LuN6YeK5pS+5LqG6Ieq5bex5o2V6I6355qE6ZSB5a+56LGhCiAgICAgICAgYXNzZXJ0IGxvY2subG9ja2VkKCkgaXMgRmFsc2UKCgpjbGFzcyBUZXN0TG9jYWxBY2Nlc3NHdWFyZDoKICAgIGRlZiB0ZXN0X2Nyb3NzX29yaWdpbl9wb3N0X3JlamVjdGVkKHNlbGYpOgogICAgICAgIGMgPSBUZXN0Q2xpZW50KGFwcCkKICAgICAgICByID0gYy5wb3N0KCIvYXBpL3BvcnRmb2xpby9yZXNldCIsIGhlYWRlcnM9eyJPcmlnaW4iOiAiaHR0cHM6Ly9ldmlsLmV4YW1wbGUifSkKICAgICAgICBhc3NlcnQgci5zdGF0dXNfY29kZSA9PSA0MDMKCiAgICBkZWYgdGVzdF9iYWRfaG9zdF9yZWplY3RlZChzZWxmKToKICAgICAgICBjID0gVGVzdENsaWVudChhcHApCiAgICAgICAgciA9IGMuZ2V0KCIvYXBpL3Njb3JlcyIsIGhlYWRlcnM9eyJIb3N0IjogImV2aWwuY29tIn0pCiAgICAgICAgYXNzZXJ0IHIuc3RhdHVzX2NvZGUgPT0gNDAzCgogICAgZGVmIHRlc3Rfc2FtZV9vcmlnaW5fcG9zdF9wYXNzZXNfZ3VhcmQoc2VsZik6CiAgICAgICAgYyA9IFRlc3RDbGllbnQoYXBwKQogICAgICAgIHIgPSBjLnBvc3QoIi9hcGkvcG9ydGZvbGlvL2J1eSIsIGpzb249eyJjb2RlIjogIiIsICJzaGFyZXMiOiAxfSwKICAgICAgICAgICAgICAgICAgIGhlYWRlcnM9eyJPcmlnaW4iOiAiaHR0cDovLzEyNy4wLjAuMTo4MDgwIn0pCiAgICAgICAgYXNzZXJ0IHIuc3RhdHVzX2NvZGUgPT0gMjAwCiAgICAgICAgYXNzZXJ0IHIuanNvbigpWyJzdWNjZXNzIl0gaXMgRmFsc2UgICMg6L+H5LqG6Ziy5oqk5bGCLOeUseWPguaVsOagoemqjOaLkue7nQoKCmNsYXNzIFRlc3RBZGp1c3RDYXBpdGFsRmluaXRlOgogICAgZGVmIHRlc3RfaW5maW5pdHlfcmVqZWN0ZWQoc2VsZik6CiAgICAgICAgYyA9IFRlc3RDbGllbnQoYXBwKQogICAgICAgIHIgPSBjLnBvc3QoIi9hcGkvcG9ydGZvbGlvL2FkanVzdC1jYXBpdGFsIiwKICAgICAgICAgICAgICAgICAgIGNvbnRlbnQ9J3siY2FwaXRhbCI6IEluZmluaXR5fScsCiAgICAgICAgICAgICAgICAgICBoZWFkZXJzPXsiQ29udGVudC1UeXBlIjogImFwcGxpY2F0aW9uL2pzb24ifSkKICAgICAgICBhc3NlcnQgci5zdGF0dXNfY29kZSA9PSAyMDAKICAgICAgICBhc3NlcnQgci5qc29uKCkgPT0geyJzdWNjZXNzIjogRmFsc2UsICJtZXNzYWdlIjogIui1hOmHkeW/hemhu+S4uuaciemZkOato+aVsCJ9CgogICAgZGVmIHRlc3RfMWU0MDBfcmVqZWN0ZWQoc2VsZik6CiAgICAgICAgYyA9IFRlc3RDbGllbnQoYXBwKQogICAgICAgIHIgPSBjLnBvc3QoIi9hcGkvcG9ydGZvbGlvL2FkanVzdC1jYXBpdGFsIiwKICAgICAgICAgICAgICAgICAgIGNvbnRlbnQ9J3siY2FwaXRhbCI6IDFlNDAwfScsCiAgICAgICAgICAgICAgICAgICBoZWFkZXJzPXsiQ29udGVudC1UeXBlIjogImFwcGxpY2F0aW9uL2pzb24ifSkKICAgICAgICBhc3NlcnQgci5qc29uKClbInN1Y2Nlc3MiXSBpcyBGYWxzZQoKCmNsYXNzIFRlc3RFYXN0bW9uZXlUdXJub3ZlcjoKICAgIGRlZiB0ZXN0X3BlcmNlbnRfbm9ybWFsaXplZF90b19mcmFjdGlvbihzZWxmLCBtb25rZXlwYXRjaCk6CiAgICAgICAgIiIi5Lic6LSi5o2i5omL546H5piv55m+5YiG5pWwKDEuMzk9MS4zOSUpLOW/hemhu+W9kuS4gOWIsOWwj+aVsOWPo+W+hCgwLjAxMzkpLAogICAgICAgIOWQpuWImeS4juaWsOa1qua6kOa3t+eUqOWQjuetueeggeaOqOa8lOiiq+aUvuWkpyAxMDAg5YCN44CCIiIiCiAgICAgICAgZnJvbSBtaW5pX2FsYWRkaW4uZGF0YSBpbXBvcnQgbWFya2V0IGFzIG0KICAgICAgICBkZiA9IHBkLkRhdGFGcmFtZSh7CiAgICAgICAgICAgICLml6XmnJ8iOiBbIjIwMjYtMDktMTciXSwgIuW8gOebmCI6IFsxMC4wXSwgIuacgOmrmCI6IFsxMS4wXSwgIuacgOS9jiI6IFs5LjVdLAogICAgICAgICAgICAi5pS255uYIjogWzEwLjVdLCAi5oiQ5Lqk6YePIjogWzEwMDBdLCAi5oiQ5Lqk6aKdIjogWzFlNl0sICLmjaLmiYvnjociOiBbMS4zOV0sCiAgICAgICAgfSkKICAgICAgICBtb25rZXlwYXRjaC5zZXRhdHRyKG0uYWssICJzdG9ja196aF9hX2hpc3QiLCBsYW1iZGEgKiprdzogZGYpCiAgICAgICAgb3V0ID0gbS5fZmV0Y2hfZWFzdG1vbmV5KCI2ODgyNTYiLCAiMjAyNjA5MDEiLCAiMjAyNjA5MTciKQogICAgICAgIGFzc2VydCBhYnMob3V0Lmlsb2NbMF1bInR1cm5vdmVyIl0gLSAwLjAxMzkpIDwgMWUtOQoKCmNsYXNzIFRlc3RTdG9ja1BhZ2VOdWxsR3VhcmRzOgogICAgZGVmIHRlc3RfbnVsbF9jaGlwc19yZW5kZXJfZGFzaF9ub3RfNTAwKHNlbGYsIG1vbmtleXBhdGNoKToKICAgICAgICAiIiJjaGlwcyDku7vkuIDliJfkuLogTlVMTChzY2hlbWEg5Y+v56m6KeaXtuaooeadv+W/hemhu+a4suafkyAi4oCUIiDogIzpnZ7mlbTpobUgNTAw44CCIiIiCiAgICAgICAgbW9ua2V5cGF0Y2guc2V0YXR0cigKICAgICAgICAgICAgIm1pbmlfYWxhZGRpbi5kYXRhLmFzdG9jay5sb2FkX2NoaXBzIiwKICAgICAgICAgICAgbGFtYmRhIGNvZGU6IHsidHJhZGVfZGF0ZSI6ICIyMDI2LTA5LTE3IiwgInByb2ZpdF9yYXRpbyI6IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgImF2Z19jb3N0IjogTm9uZSwgInAxMCI6IE5vbmUsICJwOTAiOiBOb25lLCAicGVha19wcmljZSI6IE5vbmV9KQogICAgICAgIGMgPSBUZXN0Q2xpZW50KGFwcCkKICAgICAgICByID0gYy5nZXQoIi9zdG9jay82ODgyNTYiKQogICAgICAgIGFzc2VydCByLnN0YXR1c19jb2RlID09IDIwMAogICAgICAgIGFzc2VydCAi4oCUIiBpbiByLnRleHQK
+"""2026-09-18 全量审查第一批修复的回归测试(纯 bug 修复,不涉及评分口径)。
+
+覆盖:DeepSeek 缓存键一致、流水线情绪评分降级、看门狗换锁后的状态隔离、
+CSRF/跨站防护、adjust-capital 有限性校验、东财换手率归一、盘后卡片 NULL 守卫。
+"""
+
+import threading
+
+import pandas as pd
+from fastapi.testclient import TestClient
+
+from mini_aladdin.web.main import app
+
+
+class TestDeepSeekCacheKey:
+    def test_writes_bare_model_id(self, monkeypatch):
+        """落库键必须与 CachedScorer 的查询键(inner.model_id)一致。
+
+        旧代码写 "deepseek:deepseek-chat" 而查询用 "deepseek-chat",
+        1762 条缓存全部失配、每轮全量重跑 API。
+        """
+        from mini_aladdin.llm.deepseek_scorer import DeepSeekScorer
+
+        class Resp:
+            def raise_for_status(self):
+                pass
+
+            def json(self):
+                return {"choices": [{"message": {"content":
+                    '{"score": 85, "label": "positive", "confidence": 0.9, "reason": "ok"}'}}]}
+
+        monkeypatch.setattr(
+            "mini_aladdin.llm.deepseek_scorer.requests.post", lambda *a, **k: Resp())
+        scorer = DeepSeekScorer({"llm": {"deepseek": {"model": "deepseek-chat", "api_key": "t"}}})
+        out = scorer._call_one("测试新闻", "sentiment")
+        assert out.model == "deepseek-chat"
+
+
+class TestPipelineSentimentDegrade:
+    def test_sentiment_failure_only_drops_sentiment(self):
+        """score_batch 失败时 sent_avail=False,其余维度照常;整轮不中止。"""
+        from mini_aladdin import pipeline as pl
+        # 只验证降级分支的构造逻辑:available 里 sentiment = sent_avail and sen_available
+        # 的代码路径由 pipeline 源码保证;这里锁住 score_sentiment 的可用性语义
+        from mini_aladdin.scoring.sentiment import score_sentiment
+        import datetime as dt
+        sen = score_sentiment([], dt.date.today(),
+                              lookback_days=14, heat_short=7, heat_long=30)
+        assert sen["available"] is False  # 无新闻 -> 维度不可用,走重归一化
+
+
+class TestJobsStateGuard:
+    def test_stale_run_does_not_clobber_state(self, monkeypatch):
+        """看门狗换锁后,旧线程苏醒完成时不得覆盖新一轮的 running/ok/error。"""
+        import mini_aladdin.jobs as jobs
+
+        # 新一轮(run_id=2)正在运行
+        jobs._state.update(running=True, ok=None, error=None, run_id=2,
+                           started_at="2026-09-18T00:00:00")
+        monkeypatch.setattr("mini_aladdin.pipeline.run_pipeline",
+                            lambda skip_fetch=False: [])
+        lock = threading.Lock()
+        lock.acquire()
+        jobs._run("旧线程", False, lock, run_id=1)
+        assert jobs._state["running"] is True     # 不被旧线程置 False
+        assert jobs._state["run_id"] == 2
+        assert jobs._state["ok"] is None          # 旧线程的 ok=True 被忽略
+        assert jobs._state["finished_at"] is None
+        # 旧线程仍释放了自己捕获的锁对象
+        assert lock.locked() is False
+
+
+class TestLocalAccessGuard:
+    def test_cross_origin_post_rejected(self):
+        c = TestClient(app)
+        r = c.post("/api/portfolio/reset", headers={"Origin": "https://evil.example"})
+        assert r.status_code == 403
+
+    def test_bad_host_rejected(self):
+        c = TestClient(app)
+        r = c.get("/api/scores", headers={"Host": "evil.com"})
+        assert r.status_code == 403
+
+    def test_same_origin_post_passes_guard(self):
+        c = TestClient(app)
+        r = c.post("/api/portfolio/buy", json={"code": "", "shares": 1},
+                   headers={"Origin": "http://127.0.0.1:8080"})
+        assert r.status_code == 200
+        assert r.json()["success"] is False  # 过了防护层,由参数校验拒绝
+
+
+class TestAdjustCapitalFinite:
+    def test_infinity_rejected(self):
+        c = TestClient(app)
+        r = c.post("/api/portfolio/adjust-capital",
+                   content='{"capital": Infinity}',
+                   headers={"Content-Type": "application/json"})
+        assert r.status_code == 200
+        assert r.json() == {"success": False, "message": "资金必须为有限正数"}
+
+    def test_1e400_rejected(self):
+        c = TestClient(app)
+        r = c.post("/api/portfolio/adjust-capital",
+                   content='{"capital": 1e400}',
+                   headers={"Content-Type": "application/json"})
+        assert r.json()["success"] is False
+
+
+class TestEastmoneyTurnover:
+    def test_percent_normalized_to_fraction(self, monkeypatch):
+        """东财换手率是百分数(1.39=1.39%),必须归一到小数口径(0.0139),
+        否则与新浪源混用后筹码推演被放大 100 倍。"""
+        from mini_aladdin.data import market as m
+        df = pd.DataFrame({
+            "日期": ["2026-09-17"], "开盘": [10.0], "最高": [11.0], "最低": [9.5],
+            "收盘": [10.5], "成交量": [1000], "成交额": [1e6], "换手率": [1.39],
+        })
+        monkeypatch.setattr(m.ak, "stock_zh_a_hist", lambda **kw: df)
+        out = m._fetch_eastmoney("688256", "20260901", "20260917")
+        assert abs(out.iloc[0]["turnover"] - 0.0139) < 1e-9
+
+
+class TestStockPageNullGuards:
+    def test_null_chips_render_dash_not_500(self, monkeypatch):
+        """chips 任一列为 NULL(schema 可空)时模板必须渲染 "—" 而非整页 500。"""
+        monkeypatch.setattr(
+            "mini_aladdin.data.astock.load_chips",
+            lambda code: {"trade_date": "2026-09-17", "profit_ratio": None,
+                          "avg_cost": None, "p10": None, "p90": None, "peak_price": None})
+        c = TestClient(app)
+        r = c.get("/stock/688256")
+        assert r.status_code == 200
+        assert "—" in r.text

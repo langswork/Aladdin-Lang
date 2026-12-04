@@ -1,1 +1,167 @@
-IiIi5ZCI6KeE5qOA5p+lKOmcgOaxguaWh+aho+esrCA5IOiKgik655Sf5oiQ5Lqk5piT5bu66K6u5YmN6L+Q6KGM5qOA5p+l5riF5Y2V44CCCgrlha3pobnmo4Dmn6Us5YiG5Lik57qnOgotIGJsb2NrKOaLpuaIqik65YGc54mML+mAgOW4guaVtOeQhi/po47pmanorabnpLrjgIHnlKjmiLfpu5HlkI3ljZXjgIHku7fmoLzljLrpl7TotoXlh7rmtqjot4zlgZzjgIEKICDlu7rorq7ph5Hpop3kuI3otrPmnIDlsI/nlLPmiqXljZXkvY0oMTAw6IKhKQotIHdhcm4o5o+Q56S6LOS4jeaLpuaIqik65a6a5pyf5oql5ZGK5oqr6Zyy56qX5Y+j5rOi5Yqo6aOO6Zmp44CB56eR5YibL+WIm+S4muadv+adg+mZkOS4juS7t+agvOesvOWtkOOAgQogIOacqua7oee6puWumuaMgeacieacn+eahOefree6v+WPjeWQkeaTjeS9nAoK5Lu75LiAIGJsb2NrIOmhueS4jemAmui/hyAtPiBwYXNzZWQ9RmFsc2Us5bu66K6u5Y2V5LulIGJsb2NrZWQg54q25oCB5YWl5bqT5bm26K+05piO5Y6f5Zug44CCCuaJgOaciei+k+WHuuWbuuWumumZhOWFjei0o+WjsOaYjuOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBkYXRldGltZSBhcyBkdAppbXBvcnQgcmUKCmZyb20gLi4gaW1wb3J0IERJU0NMQUlNRVIKCiMg5a6a5pyf5oql5ZGK5oqr6Zyy5oiq5q2i5pelKOaciCwg5pelKTrlubTmiqUr5LiA5a2j5oqlIDQtMzAs5Y2K5bm05oqlIDgtMzEs5LiJ5a2j5oqlIDEwLTMxCkRJU0NMT1NVUkVfREVBRExJTkVTID0gKCg0LCAzMCksICg4LCAzMSksICgxMCwgMzEpKQpNSU5fTE9UID0gMTAwICAgICAgICAgICAgICAgICAjIOacgOWwj+eUs+aKpeWNleS9jSjogqEpClBSSUNFX0NBR0VfUENUID0gMC4wMiAgICAgICAgICMg5Li75p2/6L+e57ut56ue5Lu35Lmw5YWl55Sz5oql5Lu35qC856y85a2QOuWfuuWHhuS7tyArMiUKCgpkZWYgX2lzX3N0X25hbWUobmFtZTogc3RyKSAtPiBib29sOgogICAgIiIi6aOO6Zmp6K2m56S65ZCN56ew5Yy56YWNOumUmuWumuWQjeensOW8gOWktCzopobnm5YgU1QvKlNUL1MqU1QvU1NU44CCCgogICAg5LiN55SoIHJlLnNlYXJjaCDlrZDkuLLljLnphY3igJTigJQi6LSd5pav54m5IiJTVOWNjumAmijph43nu4Tmm7TlkI0pIuetieato+W4uOWQjeensAogICAg5ZCrIFNUIOWtkOS4suS8muiiq+ivr+WIpOS4uumjjumZqeitpuekuixibG9jayDnuqfmi6bmiKrmlbTlj6rogqHnpajjgIIKICAgICIiIgogICAgcmV0dXJuIGJvb2wocmUubWF0Y2gociJeKD86XCo/Uyk/XCo/U1QiLCAobmFtZSBvciAiIikuc3RyaXAoKSkpCgoKZGVmIF9pc19kZWxpc3RfbmFtZShuYW1lOiBzdHIpIC0+IGJvb2w6CiAgICAiIiLpgIDluILmlbTnkIYv5bey6YCA5biC5ZCN56ewOiLpgIDluIJYWCIg5oiWICJYWOmAgCIo5ZCN56ew5bC+57yAKeOAgiIiIgogICAgbiA9IChuYW1lIG9yICIiKS5zdHJpcCgpCiAgICByZXR1cm4gbi5zdGFydHN3aXRoKCLpgIDluIIiKSBvciBuLmVuZHN3aXRoKCLpgIAiKQoKCmRlZiBfbGltaXRfcGN0KGNvZGU6IHN0ciwgbmFtZTogc3RyKSAtPiBmbG9hdDoKICAgIGlmIF9pc19zdF9uYW1lKG5hbWUpIG9yIF9pc19kZWxpc3RfbmFtZShuYW1lKToKICAgICAgICByZXR1cm4gMC4wNQogICAgcmV0dXJuIDAuMjAgaWYgY29kZS5zdGFydHN3aXRoKCgiNjg4IiwgIjMwMCIpKSBlbHNlIDAuMTAKCgpkZWYgX2NoZWNrX3RyYWRpbmdfc3RhdHVzKGNvZGU6IHN0ciwgbmFtZTogc3RyLCBzdG9ja19zdGF0dXM6IHN0ciB8IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgbGFzdF90cmFkZV9kYXRlOiBzdHIgfCBOb25lLCBtYXJrZXRfZGF0ZTogc3RyIHwgTm9uZSkgLT4gZGljdDoKICAgICIiIuWBnOeJjC/pgIDluILmlbTnkIbmnJ8v6aOO6Zmp6K2m56S644CC6KGM5oOF6JC95ZCO5LqO5YWo5biC5Zy65pyA5paw5Lqk5piT5pelIC0+IOeWkeS8vOWBnOeJjOOAgiIiIgogICAgcmVhc29ucyA9IFtdCiAgICBpZiBzdG9ja19zdGF0dXMgYW5kIHN0b2NrX3N0YXR1cyBub3QgaW4gKCJhY3RpdmUiLCAi5LiK5biCIiwgIkwiKToKICAgICAgICByZWFzb25zLmFwcGVuZChmIueKtuaAgeW8guW4uCh7c3RvY2tfc3RhdHVzfSkiKQogICAgaWYgX2lzX3N0X25hbWUobmFtZSk6CiAgICAgICAgcmVhc29ucy5hcHBlbmQoIumjjumZqeitpuekuihTVCkiKQogICAgaWYgX2lzX2RlbGlzdF9uYW1lKG5hbWUpOgogICAgICAgIHJlYXNvbnMuYXBwZW5kKCLpgIDluILmlbTnkIbmnJ8iKQogICAgaWYgbGFzdF90cmFkZV9kYXRlIGFuZCBtYXJrZXRfZGF0ZSBhbmQgbGFzdF90cmFkZV9kYXRlIDwgbWFya2V0X2RhdGU6CiAgICAgICAgcmVhc29ucy5hcHBlbmQoZiLnlpHkvLzlgZzniYwo5pyA5paw6KGM5oOFIHtsYXN0X3RyYWRlX2RhdGV9IDwg5biC5Zy6IHttYXJrZXRfZGF0ZX0pIikKICAgIHJldHVybiB7Iml0ZW0iOiAi5YGc54mML+mAgOW4gi/po47pmanorabnpLoiLCAibGV2ZWwiOiAiYmxvY2siLAogICAgICAgICAgICAicGFzc2VkIjogbm90IHJlYXNvbnMsICJub3RlIjogIjsiLmpvaW4ocmVhc29ucykgb3IgIuato+W4uOS6pOaYkyJ9CgoKZGVmIF9jaGVja19kaXNjbG9zdXJlX3dpbmRvdyh0b2RheTogZHQuZGF0ZSwgd2luZG93X2RheXM6IGludCkgLT4gZGljdDoKICAgICIiIuS4tOi/keWumuacn+aKpeWRiuaKq+mcsuaIquatouaXpeeahOazouWKqOmjjumZqeaPkOekuijmj5DnpLrnuqcs5LiN5oum5oiqKeOAgiIiIgogICAgZm9yIG1vbiwgZGF5IGluIERJU0NMT1NVUkVfREVBRExJTkVTOgogICAgICAgIGRlYWRsaW5lID0gZHQuZGF0ZSh0b2RheS55ZWFyLCBtb24sIGRheSkKICAgICAgICBkZWx0YSA9IChkZWFkbGluZSAtIHRvZGF5KS5kYXlzCiAgICAgICAgaWYgMCA8PSBkZWx0YSA8PSB3aW5kb3dfZGF5czoKICAgICAgICAgICAgcmV0dXJuIHsiaXRlbSI6ICLlrprmnJ/miqXlkYrmiqvpnLLnqpflj6MiLCAibGV2ZWwiOiAid2FybiIsICJwYXNzZWQiOiBUcnVlLAogICAgICAgICAgICAgICAgICAgICJub3RlIjogZiLot50ge2RlYWRsaW5lLmlzb2Zvcm1hdCgpfSDmiqvpnLLmiKrmraLku4Uge2RlbHRhfSDlpKks5Lia57up5oqr6Zyy5pyf5rOi5Yqo6aOO6Zmp6auYIn0KICAgIHJldHVybiB7Iml0ZW0iOiAi5a6a5pyf5oql5ZGK5oqr6Zyy56qX5Y+jIiwgImxldmVsIjogIndhcm4iLCAicGFzc2VkIjogVHJ1ZSwgIm5vdGUiOiAi5LiN5Zyo5oqr6Zyy56qX5Y+jIn0KCgpkZWYgX2NoZWNrX2JsYWNrbGlzdChjb2RlOiBzdHIsIG5hbWU6IHN0ciwgYmxhY2tsaXN0OiBsaXN0KSAtPiBkaWN0OgogICAgYmwgPSB7c3RyKGIpIGZvciBiIGluIChibGFja2xpc3Qgb3IgW10pfQogICAgaGl0ID0gY29kZSBpbiBibCBvciAobmFtZSBvciAiIikgaW4gYmwKICAgIHJldHVybiB7Iml0ZW0iOiAi55So5oi36buR5ZCN5Y2VIiwgImxldmVsIjogImJsb2NrIiwgInBhc3NlZCI6IG5vdCBoaXQsCiAgICAgICAgICAgICJub3RlIjogIuWRveS4rem7keWQjeWNlSjpmLLojIPlhoXluZXkuqTmmJPlq4znlpEpIiBpZiBoaXQgZWxzZSAi5pyq5ZG95LitIn0KCgpkZWYgX2NoZWNrX2V4Y2hhbmdlX3J1bGVzKGNvZGU6IHN0ciwgbmFtZTogc3RyLCBzdWdnZXN0aW9uOiBkaWN0LAogICAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldF9jYXBpdGFsOiBmbG9hdCkgLT4gbGlzdFtkaWN0XToKICAgICIiIuS7t+agvOesvOWtkOOAgeacgOWwj+eUs+aKpeWNleS9jeOAgea2qOi3jOW5heS4juadv+Wdl+adg+mZkOOAgiIiIgogICAgb3V0ID0gW10KICAgIGNsb3NlID0gc3VnZ2VzdGlvbi5nZXQoImxhc3RfY2xvc2UiKSBvciAwCiAgICBsaW0gPSBfbGltaXRfcGN0KGNvZGUsIG5hbWUpCiAgICBsbywgaGkgPSBzdWdnZXN0aW9uLmdldCgicHJpY2VfbG93IiksIHN1Z2dlc3Rpb24uZ2V0KCJwcmljZV9oaWdoIikKICAgIGJhbmRfb2sgPSAoY2xvc2UgPiAwIGFuZCBsbyBpcyBub3QgTm9uZSBhbmQgaGkgaXMgbm90IE5vbmUKICAgICAgICAgICAgICAgYW5kIGxvID49IGNsb3NlICogKDEgLSBsaW0pIC0gMWUtNiBhbmQgaGkgPD0gY2xvc2UgKiAoMSArIGxpbSkgKyAxZS02KQogICAgb3V0LmFwcGVuZCh7Iml0ZW0iOiAi5Lu35qC85Yy66Ze05LiO5rao6LeM5bmFIiwgImxldmVsIjogImJsb2NrIiwgInBhc3NlZCI6IGJhbmRfb2ssCiAgICAgICAgICAgICAgICAibm90ZSI6IChmIuWMuumXtCBbe2xvfSwge2hpfV0g5ZyoIMKxe2xpbSAqIDEwMDouMGZ9JSDmtqjot4zluYXlhoUiIGlmIGJhbmRfb2sKICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgZiLlu7rorq7ku7fmoLzljLrpl7QgW3tsb30sIHtoaX1dIOi2heWHuuaYqOaUtiB7Y2xvc2V9IOeahCDCsXtsaW0gKiAxMDA6LjBmfSUg5rao6LeM5bmFIil9KQoKICAgIGFtb3VudCA9IHRhcmdldF9jYXBpdGFsICogKHN1Z2dlc3Rpb24uZ2V0KCJwb3NpdGlvbl9wY3QiKSBvciAwKQogICAgbWluX2JhdGNoID0gYW1vdW50ICogbWluKGIgLyBzdWdnZXN0aW9uWyJwb3NpdGlvbl9wY3QiXSBmb3IgYiBpbiBzdWdnZXN0aW9uWyJiYXRjaGVzIl0pIFwKICAgICAgICBpZiBzdWdnZXN0aW9uLmdldCgiYmF0Y2hlcyIpIGFuZCBzdWdnZXN0aW9uLmdldCgicG9zaXRpb25fcGN0IikgZWxzZSBhbW91bnQKICAgIGxvdF9vayA9IGNsb3NlID4gMCBhbmQgbWluX2JhdGNoID49IE1JTl9MT1QgKiBjbG9zZQogICAgb3V0LmFwcGVuZCh7Iml0ZW0iOiAi5pyA5bCP55Sz5oql5Y2V5L2NIiwgImxldmVsIjogImJsb2NrIiwgInBhc3NlZCI6IGxvdF9vaywKICAgICAgICAgICAgICAgICJub3RlIjogKGYi5pyA5bCP5YiG5om557qmIHttaW5fYmF0Y2g6LC4wZn0g5YWDIOKJpSAxMDDogqEoe01JTl9MT1QgKiBjbG9zZTosLjBmfSDlhYMpIiBpZiBsb3Rfb2sKICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgZiLmnIDlsI/liIbmibkge21pbl9iYXRjaDosLjBmfSDlhYPkuI3otrMgMTAwIOiCoSh7TUlOX0xPVCAqIGNsb3NlOiwuMGZ9IOWFgyks5peg5rOV55Sz5oqlIil9KQoKICAgIG5vdGVzID0gW10KICAgIGlmIGNvZGUuc3RhcnRzd2l0aCgiNjg4Iik6CiAgICAgICAgbm90ZXMuYXBwZW5kKCLnp5HliJvmnb866ZyA5byA6YCa5p2D6ZmQKDUw5LiH6LWE5LqnKzLlubTnu4/pqowpLOa2qOi3jOW5hTIwJSIpCiAgICBlbGlmIGNvZGUuc3RhcnRzd2l0aCgiMzAwIik6CiAgICAgICAgbm90ZXMuYXBwZW5kKCLliJvkuJrmnb866ZyA5byA6YCa5p2D6ZmQKDEw5LiH6LWE5LqnKzLlubTnu4/pqowpLOa2qOi3jOW5hTIwJSIpCiAgICBlbHNlOgogICAgICAgIGNhZ2UgPSByb3VuZChjbG9zZSAqICgxICsgUFJJQ0VfQ0FHRV9QQ1QpLCAyKQogICAgICAgIG5vdGVzLmFwcGVuZChmIuS4u+adv+S7t+agvOesvOWtkDrov57nu63nq57ku7fkubDlhaXnlLPmiqXkuI3pq5jkuo7ln7rlh4bku7crMiUo57qmIHtjYWdlfSks6auY5LqO5Yy66Ze05LiK6ZmQ5pe26ZyA5YiG56yU6Lef5Lu3IikKICAgIG91dC5hcHBlbmQoeyJpdGVtIjogIuadv+Wdl+adg+mZkC/ku7fmoLznrLzlrZAiLCAibGV2ZWwiOiAid2FybiIsICJwYXNzZWQiOiBUcnVlLCAibm90ZSI6ICI7Ii5qb2luKG5vdGVzKX0pCiAgICByZXR1cm4gb3V0CgoKZGVmIF9jaGVja19zaG9ydF9zd2luZyhkaXJlY3Rpb246IHN0ciwgcG9zaXRpb246IGRpY3QgfCBOb25lLCBsYXN0X2ZpbGw6IGRpY3QgfCBOb25lLAogICAgICAgICAgICAgICAgICAgICAgIHRvZGF5OiBkdC5kYXRlLCBtaW5faG9sZGluZ19kYXlzOiBpbnQpIC0+IGRpY3Q6CiAgICAiIiLmnKrmu6HnuqblrprmjIHmnInmnJ/nmoTlj43lkJHmk43kvZzmj5DnpLoo5o+Q56S657qnKeOAgiIiIgogICAgbm90ZSA9ICLml6Dnn63nur/lj43lkJHpo47pmakiCiAgICBpZiBkaXJlY3Rpb24gPT0gInNlbGwiIGFuZCBwb3NpdGlvbiBhbmQgcG9zaXRpb24uZ2V0KCJvcGVuZWRfYXQiKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIG9wZW5lZCA9IGR0LmRhdGUuZnJvbWlzb2Zvcm1hdChzdHIocG9zaXRpb25bIm9wZW5lZF9hdCJdKVs6MTBdKQogICAgICAgICAgICBoZWxkID0gKHRvZGF5IC0gb3BlbmVkKS5kYXlzCiAgICAgICAgICAgIGlmIGhlbGQgPCBtaW5faG9sZGluZ19kYXlzOgogICAgICAgICAgICAgICAgbm90ZSA9IGYi5oyB5pyJ5LuFIHtoZWxkfSDlpKkoPOe6puWumiB7bWluX2hvbGRpbmdfZGF5c30g5aSpKSzlsZ7nn63nur/lj43lkJHmk43kvZwiCiAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgICAgIHBhc3MKICAgIGVsaWYgZGlyZWN0aW9uID09ICJidXkiIGFuZCBsYXN0X2ZpbGwgYW5kIGxhc3RfZmlsbC5nZXQoImRpcmVjdGlvbiIpID09ICJzZWxsIjoKICAgICAgICB0cnk6CiAgICAgICAgICAgIGZpbGxlZCA9IGR0LmRhdGUuZnJvbWlzb2Zvcm1hdChzdHIobGFzdF9maWxsWyJmaWxsZWRfYXQiXSlbOjEwXSkKICAgICAgICAgICAgZ2FwID0gKHRvZGF5IC0gZmlsbGVkKS5kYXlzCiAgICAgICAgICAgIGlmIGdhcCA8IG1pbl9ob2xkaW5nX2RheXM6CiAgICAgICAgICAgICAgICBub3RlID0gZiLot53kuIrmrKHljZblh7rku4Uge2dhcH0g5aSpKDznuqblrpoge21pbl9ob2xkaW5nX2RheXN9IOWkqSks5bGe55+t57q/5Y+N5ZCR5pON5L2cIgogICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICBwYXNzCiAgICByZXR1cm4geyJpdGVtIjogIuefree6v+WPjeWQkeaTjeS9nCIsICJsZXZlbCI6ICJ3YXJuIiwgInBhc3NlZCI6IFRydWUsICJub3RlIjogbm90ZX0KCgpkZWYgcnVuX2NoZWNrcyhjb2RlOiBzdHIsIG5hbWU6IHN0ciwgc3VnZ2VzdGlvbjogZGljdCwgY2ZnOiBkaWN0LAogICAgICAgICAgICAgICBzdG9ja19zdGF0dXM6IHN0ciB8IE5vbmUgPSBOb25lLAogICAgICAgICAgICAgICBsYXN0X3RyYWRlX2RhdGU6IHN0ciB8IE5vbmUgPSBOb25lLCBtYXJrZXRfZGF0ZTogc3RyIHwgTm9uZSA9IE5vbmUsCiAgICAgICAgICAgICAgIHBvc2l0aW9uOiBkaWN0IHwgTm9uZSA9IE5vbmUsIGxhc3RfZmlsbDogZGljdCB8IE5vbmUgPSBOb25lLAogICAgICAgICAgICAgICB0b2RheTogZHQuZGF0ZSB8IE5vbmUgPSBOb25lLCBtYXJrZXQ6IHN0ciB8IE5vbmUgPSBOb25lKSAtPiBkaWN0OgogICAgIiIi5omn6KGM5YWo6YOo5qOA5p+l44CC6L+U5ZueIHtwYXNzZWQsIGJsb2NrZWRfcmVhc29ucywgd2FybmluZ3MsIGNoZWNrcywgZGlzY2xhaW1lcn3jgIIKCiAgICBtYXJrZXQgaW4gKCJ1cyIsICJoayIpIOaXtui3s+i/hyBBIOiCoeeJueacieajgOafpSjlgZzniYwvU1TjgIHmtqjot4zlgZzjgIHmiqvpnLLnqpflj6PjgIHnn63nur/lj43lkJEpLAogICAg5L+d55WZ6buR5ZCN5Y2VKOWQjeensC/ku6PnoIHnuqcs5LiO5biC5Zy65peg5YWzKeOAgiIiIgogICAgdG9kYXkgPSB0b2RheSBvciBkdC5kYXRlLnRvZGF5KCkKICAgIGNjZmcgPSBjZmcuZ2V0KCJjb21wbGlhbmNlIiwge30pCiAgICBpZiBtYXJrZXQgaW4gKCJ1cyIsICJoayIpOgogICAgICAgIGNoZWNrcyA9IFsKICAgICAgICAgICAgX2NoZWNrX2JsYWNrbGlzdChjb2RlLCBuYW1lLCBjY2ZnLmdldCgiYmxhY2tsaXN0IiwgW10pKSwKICAgICAgICBdCiAgICBlbHNlOgogICAgICAgIGNoZWNrcyA9IFsKICAgICAgICAgICAgX2NoZWNrX3RyYWRpbmdfc3RhdHVzKGNvZGUsIG5hbWUsIHN0b2NrX3N0YXR1cywgbGFzdF90cmFkZV9kYXRlLCBtYXJrZXRfZGF0ZSksCiAgICAgICAgICAgIF9jaGVja19kaXNjbG9zdXJlX3dpbmRvdyh0b2RheSwgY2NmZy5nZXQoImRpc2Nsb3N1cmVfd2luZG93X2RheXMiLCAxMCkpLAogICAgICAgICAgICBfY2hlY2tfYmxhY2tsaXN0KGNvZGUsIG5hbWUsIGNjZmcuZ2V0KCJibGFja2xpc3QiLCBbXSkpLAogICAgICAgICAgICAqX2NoZWNrX2V4Y2hhbmdlX3J1bGVzKGNvZGUsIG5hbWUsIHN1Z2dlc3Rpb24sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2ZnWyJwb3J0Zm9saW8iXVsidGFyZ2V0X2NhcGl0YWwiXSksCiAgICAgICAgICAgIF9jaGVja19zaG9ydF9zd2luZyhzdWdnZXN0aW9uLmdldCgiZGlyZWN0aW9uIiwgImJ1eSIpLCBwb3NpdGlvbiwgbGFzdF9maWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdG9kYXksIGNjZmcuZ2V0KCJtaW5faG9sZGluZ19kYXlzIiwgNSkpLAogICAgICAgIF0KICAgIGJsb2NrZWQgPSBbY1sibm90ZSJdIGZvciBjIGluIGNoZWNrcyBpZiBjWyJsZXZlbCJdID09ICJibG9jayIgYW5kIG5vdCBjWyJwYXNzZWQiXV0KICAgIHdhcm5pbmdzID0gW2NbIm5vdGUiXSBmb3IgYyBpbiBjaGVja3MKICAgICAgICAgICAgICAgIGlmIGNbImxldmVsIl0gPT0gIndhcm4iIGFuZCAoIumjjumZqSIgaW4gY1sibm90ZSJdIG9yICLnn63nur8iIGluIGNbIm5vdGUiXSkKICAgICAgICAgICAgICAgIGFuZCBjWyJub3RlIl0gbm90IGluICgi5LiN5Zyo5oqr6Zyy56qX5Y+jIiwgIuaXoOefree6v+WPjeWQkemjjumZqSIpXQogICAgcmV0dXJuIHsicGFzc2VkIjogbm90IGJsb2NrZWQsICJibG9ja2VkX3JlYXNvbnMiOiBibG9ja2VkLCAid2FybmluZ3MiOiB3YXJuaW5ncywKICAgICAgICAgICAgImNoZWNrcyI6IGNoZWNrcywgImRpc2NsYWltZXIiOiBESVNDTEFJTUVSfQo=
+"""合规检查(需求文档第 9 节):生成交易建议前运行检查清单。
+
+六项检查,分两级:
+- block(拦截):停牌/退市整理/风险警示、用户黑名单、价格区间超出涨跌停、
+  建议金额不足最小申报单位(100股)
+- warn(提示,不拦截):定期报告披露窗口波动风险、科创/创业板权限与价格笼子、
+  未满约定持有期的短线反向操作
+
+任一 block 项不通过 -> passed=False,建议单以 blocked 状态入库并说明原因。
+所有输出固定附免责声明。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import re
+
+from .. import DISCLAIMER
+
+# 定期报告披露截止日(月, 日):年报+一季报 4-30,半年报 8-31,三季报 10-31
+DISCLOSURE_DEADLINES = ((4, 30), (8, 31), (10, 31))
+MIN_LOT = 100                 # 最小申报单位(股)
+PRICE_CAGE_PCT = 0.02         # 主板连续竞价买入申报价格笼子:基准价 +2%
+
+
+def _is_st_name(name: str) -> bool:
+    """风险警示名称匹配:锚定名称开头,覆盖 ST/*ST/S*ST/SST。
+
+    不用 re.search 子串匹配——"贝斯特""ST华通(重组更名)"等正常名称
+    含 ST 子串会被误判为风险警示,block 级拦截整只股票。
+    """
+    return bool(re.match(r"^(?:\*?S)?\*?ST", (name or "").strip()))
+
+
+def _is_delist_name(name: str) -> bool:
+    """退市整理/已退市名称:"退市XX" 或 "XX退"(名称尾缀)。"""
+    n = (name or "").strip()
+    return n.startswith("退市") or n.endswith("退")
+
+
+def _limit_pct(code: str, name: str) -> float:
+    if _is_st_name(name) or _is_delist_name(name):
+        return 0.05
+    return 0.20 if code.startswith(("688", "300")) else 0.10
+
+
+def _check_trading_status(code: str, name: str, stock_status: str | None,
+                          last_trade_date: str | None, market_date: str | None) -> dict:
+    """停牌/退市整理期/风险警示。行情落后于全市场最新交易日 -> 疑似停牌。"""
+    reasons = []
+    if stock_status and stock_status not in ("active", "上市", "L"):
+        reasons.append(f"状态异常({stock_status})")
+    if _is_st_name(name):
+        reasons.append("风险警示(ST)")
+    if _is_delist_name(name):
+        reasons.append("退市整理期")
+    if last_trade_date and market_date and last_trade_date < market_date:
+        reasons.append(f"疑似停牌(最新行情 {last_trade_date} < 市场 {market_date})")
+    return {"item": "停牌/退市/风险警示", "level": "block",
+            "passed": not reasons, "note": ";".join(reasons) or "正常交易"}
+
+
+def _check_disclosure_window(today: dt.date, window_days: int) -> dict:
+    """临近定期报告披露截止日的波动风险提示(提示级,不拦截)。"""
+    for mon, day in DISCLOSURE_DEADLINES:
+        deadline = dt.date(today.year, mon, day)
+        delta = (deadline - today).days
+        if 0 <= delta <= window_days:
+            return {"item": "定期报告披露窗口", "level": "warn", "passed": True,
+                    "note": f"距 {deadline.isoformat()} 披露截止仅 {delta} 天,业绩披露期波动风险高"}
+    return {"item": "定期报告披露窗口", "level": "warn", "passed": True, "note": "不在披露窗口"}
+
+
+def _check_blacklist(code: str, name: str, blacklist: list) -> dict:
+    bl = {str(b) for b in (blacklist or [])}
+    hit = code in bl or (name or "") in bl
+    return {"item": "用户黑名单", "level": "block", "passed": not hit,
+            "note": "命中黑名单(防范内幕交易嫌疑)" if hit else "未命中"}
+
+
+def _check_exchange_rules(code: str, name: str, suggestion: dict,
+                          target_capital: float) -> list[dict]:
+    """价格笼子、最小申报单位、涨跌幅与板块权限。"""
+    out = []
+    close = suggestion.get("last_close") or 0
+    lim = _limit_pct(code, name)
+    lo, hi = suggestion.get("price_low"), suggestion.get("price_high")
+    band_ok = (close > 0 and lo is not None and hi is not None
+               and lo >= close * (1 - lim) - 1e-6 and hi <= close * (1 + lim) + 1e-6)
+    out.append({"item": "价格区间与涨跌幅", "level": "block", "passed": band_ok,
+                "note": (f"区间 [{lo}, {hi}] 在 ±{lim * 100:.0f}% 涨跌幅内" if band_ok
+                         else f"建议价格区间 [{lo}, {hi}] 超出昨收 {close} 的 ±{lim * 100:.0f}% 涨跌幅")})
+
+    amount = target_capital * (suggestion.get("position_pct") or 0)
+    min_batch = amount * min(b / suggestion["position_pct"] for b in suggestion["batches"]) \
+        if suggestion.get("batches") and suggestion.get("position_pct") else amount
+    lot_ok = close > 0 and min_batch >= MIN_LOT * close
+    out.append({"item": "最小申报单位", "level": "block", "passed": lot_ok,
+                "note": (f"最小分批约 {min_batch:,.0f} 元 ≥ 100股({MIN_LOT * close:,.0f} 元)" if lot_ok
+                         else f"最小分批 {min_batch:,.0f} 元不足 100 股({MIN_LOT * close:,.0f} 元),无法申报")})
+
+    notes = []
+    if code.startswith("688"):
+        notes.append("科创板:需开通权限(50万资产+2年经验),涨跌幅20%")
+    elif code.startswith("300"):
+        notes.append("创业板:需开通权限(10万资产+2年经验),涨跌幅20%")
+    else:
+        cage = round(close * (1 + PRICE_CAGE_PCT), 2)
+        notes.append(f"主板价格笼子:连续竞价买入申报不高于基准价+2%(约 {cage}),高于区间上限时需分笔跟价")
+    out.append({"item": "板块权限/价格笼子", "level": "warn", "passed": True, "note": ";".join(notes)})
+    return out
+
+
+def _check_short_swing(direction: str, position: dict | None, last_fill: dict | None,
+                       today: dt.date, min_holding_days: int) -> dict:
+    """未满约定持有期的反向操作提示(提示级)。"""
+    note = "无短线反向风险"
+    if direction == "sell" and position and position.get("opened_at"):
+        try:
+            opened = dt.date.fromisoformat(str(position["opened_at"])[:10])
+            held = (today - opened).days
+            if held < min_holding_days:
+                note = f"持有仅 {held} 天(<约定 {min_holding_days} 天),属短线反向操作"
+        except ValueError:
+            pass
+    elif direction == "buy" and last_fill and last_fill.get("direction") == "sell":
+        try:
+            filled = dt.date.fromisoformat(str(last_fill["filled_at"])[:10])
+            gap = (today - filled).days
+            if gap < min_holding_days:
+                note = f"距上次卖出仅 {gap} 天(<约定 {min_holding_days} 天),属短线反向操作"
+        except ValueError:
+            pass
+    return {"item": "短线反向操作", "level": "warn", "passed": True, "note": note}
+
+
+def run_checks(code: str, name: str, suggestion: dict, cfg: dict,
+               stock_status: str | None = None,
+               last_trade_date: str | None = None, market_date: str | None = None,
+               position: dict | None = None, last_fill: dict | None = None,
+               today: dt.date | None = None, market: str | None = None) -> dict:
+    """执行全部检查。返回 {passed, blocked_reasons, warnings, checks, disclaimer}。
+
+    market in ("us", "hk") 时跳过 A 股特有检查(停牌/ST、涨跌停、披露窗口、短线反向),
+    保留黑名单(名称/代码级,与市场无关)。"""
+    today = today or dt.date.today()
+    ccfg = cfg.get("compliance", {})
+    if market in ("us", "hk"):
+        checks = [
+            _check_blacklist(code, name, ccfg.get("blacklist", [])),
+        ]
+    else:
+        checks = [
+            _check_trading_status(code, name, stock_status, last_trade_date, market_date),
+            _check_disclosure_window(today, ccfg.get("disclosure_window_days", 10)),
+            _check_blacklist(code, name, ccfg.get("blacklist", [])),
+            *_check_exchange_rules(code, name, suggestion,
+                                   cfg["portfolio"]["target_capital"]),
+            _check_short_swing(suggestion.get("direction", "buy"), position, last_fill,
+                               today, ccfg.get("min_holding_days", 5)),
+        ]
+    blocked = [c["note"] for c in checks if c["level"] == "block" and not c["passed"]]
+    warnings = [c["note"] for c in checks
+                if c["level"] == "warn" and ("风险" in c["note"] or "短线" in c["note"])
+                and c["note"] not in ("不在披露窗口", "无短线反向风险")]
+    return {"passed": not blocked, "blocked_reasons": blocked, "warnings": warnings,
+            "checks": checks, "disclaimer": DISCLAIMER}

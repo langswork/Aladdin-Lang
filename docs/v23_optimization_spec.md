@@ -1,1 +1,68 @@
-IyBWMi4zIOeos+WBpeWMluS8mOWMluinhOagvCjlubTljJYxMCXkuLvnur8pCgrnm67moIc65oqK6K+E5YiG5byV5pOO5LuOIuaIkOmVv+enkeaKgOiCoeinhuinkiLmlLnkuLoi56iz5YGl57ud5a+55pS255uK6KeG6KeSIizkuLvnur895bm05YyWfjEwJSA9IOiCoeaBrzMtNSUgKyDmuKnlkoznm4jliKnlop7plb8gKyDkvY7lm57mkqQgKyDkuI3ov73pq5jjgILkv67lpI3msLTnlLXmoLjnlLXnrYnkvY7ms6LliqjlhaznlKjkuovkuJrogqHooqvns7vnu5/mgKfmiZPljovnmoTpl67popjjgIIKCiMjIOS4gOOAgeaOpeWPo+Wlkee6pijmiYDmnInlrZDku6PnkIblv4XpobvpgbXlrogpCgojIyMgdjIyLnB5KHNjb3JpbmcgZW5naW5lKQoxLiBgZnVuZGFtZW50YWxfYWJzb2x1dGUobWV0cmljcywgbWFya2V0LCBzZWN0b3I9ImdlbmVyYWwiKWAg4oCUIOaWsOWiniBzZWN0b3Ig5Y+C5pWwLOm7mOiupCAiZ2VuZXJhbCIg5L+d5oyB5pen6KGM5Li644CCCjIuIGBmdW5kYW1lbnRhbF9tb2R1bGUocG9vbF9wY3QsIG1ldHJpY3MsIHByZXZfbWV0cmljcywgbWFya2V0LCBzZWN0b3I9ImdlbmVyYWwiKWAg4oCUIOaWsOWiniBzZWN0b3Ig5Y+C5pWwO2JsZW5kIOadg+mHjeaUueS4uiAqKjAuM8OX5rGg5YaF55m+5YiG5L2NICsgMC41w5fnu53lr7nlgLwgKyAwLjLDl+i2i+WKvyoqKOe8uumhuemHjeW9kuS4gCnjgILnu53lr7notKjph4/kvJjlhYgs5YeP5bCR57uE5YaF5re35q+U6K+v5Lyk44CCCjMuIGBNT0RFTF9WRVJTSU9OID0gIjIuMy4wImDjgIIKNC4gbWV0cmljcyDmlrDlop7plK4gYGRpdmlkZW5kX3lpZWxkYCglKSxgRlVORF9BTkNIT1JTYCDliqDlhaXjgIIKNS4g5qG257uT5p6EOgogICAtIGFfc2hhcmUgYHBlcmZvcm1hbmNlX2Nhc2hmbG93YCA9IHtyb2U6LjIwLCBncm9zc19tYXJnaW46LjIwLCBvY2Y6LjQwLCBkaXZpZGVuZF95aWVsZDouMjB9CiAgIC0gdXMgYHByb2ZpdF9xdWFsaXR5YCA9IHtncm9zc19tYXJnaW46LjMwLCByb2U6LjMwLCBvY2Y6LjMwLCBkaXZpZGVuZF95aWVsZDouMTB9KOenkeaKgOiCoeS4jeiiq+iCoeaBr+aDqee9mikKICAgLSDlhbbkvZnmobbkuI3lj5jjgIIKNi4gc2VjdG9yPSJ1dGlsaXR5IiDml7Yo5YWs55So5LqL5LiaKToKICAgLSDnlKjkuJPnlKjplJrngrkgYF9HUk9XVEhfVVRJTGAgLyBgX1JPRV9VVElMYCAvIGBfREVCVF9VVElMYCjop4HkuIspCiAgIC0gYGluZHVzdHJ5X3Bvc2l0aW9uYCDmobbmnYPph43lubblhaUgYHBlcmZvcm1hbmNlX2Nhc2hmbG93YChyZF9pbnRlbnNpdHkg5a+55YWs55So5LqL5Lia5peg5oSP5LmJKQogICAtIOWNsyB1dGlsaXR5IOeahCBhX3NoYXJlIOahtuadg+mHjSA9IHtwZXJmb3JtYW5jZV9jYXNoZmxvdzouODUsIGdyb3d0aF9vcmRlcnM6LjE1fQo3LiDmlrDlop4v5pu/5o2i6ZSa54K56KGoKOe6r+WHveaVsOaVsOaNrizmoLzlvI/lkIznjrDmnIkpOgoKYGBgCl9ESVZfWUlFTEQgPSBbKDEyLDQ1KSwoMTAsNTUpLCg4LDcwKSwoNiw5MCksKDUsOTIpLCg0LDg4KSwoMyw4MiksKDIsNjgpLCgxLDUwKSwoMCwzMiksKC0xZTksMjUpXQojIDMtNiUg5pyA5LyYOz44JSDlm57okL0o6IKh5oGv6Zm36Zix6K2m5oOVKTvml6DogqHmga/kuI3ph43nvZoKX0dST1dUSF9VVElMID0gWygxNSw4NSksKDEwLDkwKSwoOCw4OCksKDYsODApLCg0LDcwKSwoMiw2MCksKDAsNTApLCgtNSwzNSksKC0xZTksMjApXQpfUk9FX1VUSUwgPSBbKDI1LDk1KSwoMjAsOTApLCgxNSw4NSksKDEyLDgwKSwoMTAsNzIpLCg4LDYyKSwoNSw1MCksKDAsMzgpLCgtMWU5LDIwKV0KX0RFQlRfVVRJTCA9IFsoMWU5LDM1KSwoODAsNDUpLCg3MCw1NSksKDYwLDY4KSwoNTAsNzgpLCg0MCw4NSksKDI1LDkyKSwoLTFlOSw5NSldCiMg5YWs55So5LqL5Lia6auY6LSf5YC65piv5ZWG5Lia5qih5byP5bi45oCBO+i0qOmHj+eUsSBvY2Yg5qG2KOadg+mHjeacgOmrmCnkv53or4EKX1JFVF8xMk0g5pu/5o2iKOWHuOW9oizkuI3ov73pq5gpOgpfUkVUXzEyTSA9IFsoNjAsNTUpLCg0MCw2NSksKDMwLDc4KSwoMjAsODUpLCgxMCw4OCksKDUsODUpLCgwLDc1KSwoLTEwLDYwKSwoLTIwLDQ1KSwoLTFlOSwzNSldCiMg5rip5ZKM5LiK5raoMTAtMjAl5pyA5LyYO+Wkp+a2qOWbnuiQvTsxMCXlubTljJbot6/lvoTiiYgxMC0xNSXmtqjluYUKYGBgCgo4LiBgdGltaW5nX21vZHVsZWAg57un57ut5L2/55SoIGBfUkVUXzEyTWAo5puy57q/5pu/5o2i5Y2z5Y+vLOS4jeaUueetvuWQjSnjgIIKCiMjIyBwaXBlbGluZS5weQoxLiDmlrDlop4gc2VjdG9yIOWIpOWumjpgc2VjdG9yID0gInV0aWxpdHkiIGlmIGNhdGVnb3J5IGluICgi6IO95rqQIiwi5Z+65bu6IikgZWxzZSAiZ2VuZXJhbCJgO+aKiiBzZWN0b3Ig5Lyg5YWlIGBmdW5kYW1lbnRhbF9tb2R1bGVgIC8gYGZ1bmRhbWVudGFsX2Fic29sdXRlYOOAggoyLiBtZXRyaWNzIGRpY3Qg5aKe5YqgIGBkaXZpZGVuZF95aWVsZGA65LuOIHZhbHVhdGlvbnMg6KGo5pyA5paw5LiA5p2h6K+75Y+W44CCCjMuIOaWsOWiniB2ZXRvOmBkaXZpZGVuZF95aWVsZCA+IDEyYCDihpIgWUVMTE9XIHZldG8gYERJVl9UUkFQYCjogqHmga/pmbfpmLHorabmg5Up44CCCjQuIGRldGFpbF9qc29uOnZhbHVhdGlvbl9kZXRhaWwg5LiOIGZ1bmRhbWVudGFsX2RldGFpbCDlop7liqAgZGl2aWRlbmRfeWllbGQ7c2NvcmVzLnNjb3JpbmdfdmVyc2lvbiDmlLnkuLogODtkZXRhaWxfanNvbi5tb2RlbF92ZXJzaW9uIOeUqCB2MjIuTU9ERUxfVkVSU0lPTuOAggoKIyMjIGRhdGEvdmFsdWF0aW9uLnB5CjEuIGB2YWx1YXRpb25zYCDooajmlrDlop7liJcgYGRpdmlkZW5kX3lpZWxkIFJFQUxgKEFMVEVSIFRBQkxFIOW5guetiTpQUkFHTUEgdGFibGVfaW5mbyDmo4Dmn6XlkI4gQUREIENPTFVNTjtDUkVBVEUgVEFCTEUg6K+t5Y+l5ZCM5q2l5YqgKeOAggoyLiBB6IKh6YeH6ZuGOmFrc2hhcmUgYHN0b2NrX2ZocHNfZW0oZGF0ZT1ZWVlZTU1ERClgIOaMieaKpeWRiuacn+WFqOmHj+aIqumdoizlj5Yi5pyA6L+R5LiA5Liq5bey5oqr6Zyy5bm05oql5bm05bqmIijlvZPlubQgNSDmnIjlkI7kuLrkuIrkuIDlubQs5ZCm5YiZ5YaN5b6A5YmN5LiA5bm0LOmAkOacn+WbnumAgOacgOWkmiAzIOW5tCnnmoQi546w6YeR5YiG57qiLeiCoeaBr+eOhyLliJco5bCP5pWww5cxMDAg6L2s55m+5YiG5q+UKTvlpLHotKXliJkgTm9uZSDkuI3pmLvloZ7jgIIo5rOoOmBzdG9ja19hX2luZGljYXRvcl9sZ2Ag5ZyoIGFrc2hhcmUgMS4xOC42NCDkuI3lrZjlnKgs5bey5byD55SoKQozLiDnvo7ogqHph4fpm4Y6eWZpbmFuY2UgYGluZm8uZ2V0KCJkaXZpZGVuZFlpZWxkIilgLOWwj+aVsMOXMTAwIOi9rOeZvuWIhuavlDvlpLHotKUgTm9uZeOAggo0LiDkuI4gcGVfdHRtIOWQjOS4gOihjOWFpeW6k+OAggoKIyMjIGNvbmZpZy55YW1sCjEuIGBzaWduYWwuc2NvcmluZ192ZXJzaW9uOiA4YOOAggoyLiB2MjIg5q615paw5aKeIGB1dGlsaXR5X3NlY3RvcnM6IFsi55S15YqbIiwgIueFpOeCrSIsICLnn7PmsrnmsrnmsJQiLCAi55S1572R6K6+5aSHIl1gKOazqOaEjzpzdG9ja19wb29sIOmHjOayoeaciSLln7rlu7oiIGNhdGVnb3J5OyLln7rnoYDlu7rorr4ibGF5ZXIg5a6e5Li6566X5YqbL+WFieaooeWdl+etiSBBSSDln7rlu7os5LiN5bGe5LqO5YWs55So5LqL5Lia44CC5YWs55So5LqL5Lia5oyJIGBzZWN0b3JgIOWtl+auteWMuemFjSzmlrDog73mupAv55S1572R6K6+5aSH5Lit5LuF55S1572R6K6+5aSH5YWl6YCJLOWugeW+t+aXtuS7oy/pmobln7rnu7/og73otbAgZ2VuZXJhbCDmiJDplb/lj6PlvoQp44CCCgojIyMgd2ViKHRlbXBsYXRlcy9zdG9jay5odG1sICsgbWFpbi5weSkKMS4g6K+m5oOF6aG15Lyw5YC85Yy65bGV56S66IKh5oGv546HKGRldGFpbF9qc29uLnZhbHVhdGlvbl9kZXRhaWwuZGl2aWRlbmRfeWllbGQp44CCCjIuIOiLpeaciSBESVZfVFJBUCB2ZXRvLOWxleekuuitpuekuuOAggoKIyMjIHRlc3RzL3Rlc3RfdjIyLnB5CjEuIOabtOaWsOWboOadg+mHjS/mm7Lnur/lj5jljJbogIzlpLHmlYjnmoTmlq3oqIAoZnVuZGFtZW50YWxfbW9kdWxlIGJsZW5k44CBdGltaW5nIOWKqOmHj+acn+acm+WAvCnjgIIKMi4g5paw5aKeOmRpdmlkZW5kX3lpZWxkIOmUmueCueWQhOaho+OAgXV0aWxpdHkgc2VjdG9yIOmUmueCuSg0JeWinumAn+eahOawtOeUteW6lOW+lyA2MC03NSDliIYp44CBX1JFVF8xMk0g5Ye45b2iKOa2qDQwJeWIhuS9juS6jua2qDE1JSnjgIFESVZfVFJBUCDpgLvovpHjgIIKMy4g5YWo6YOo5b+F6aG7IHB5dGVzdCDpgJrov4fjgIIKCiMjIOS6jOOAgeWGmeiMg+WbtChkaXNqb2ludCznpoHmraLotornlYwpCi0gKipBZ2VudCBBKOivhOWIhuW8leaTjikqKjrku4UgYG1pbmlfYWxhZGRpbi9zY29yaW5nL3YyMi5weWAgKyBgdGVzdHMvdGVzdF92MjIucHlgCi0gKipBZ2VudCBCKOaVsOaNruS4jua1geawtOe6vykqKjrku4UgYG1pbmlfYWxhZGRpbi9kYXRhL3ZhbHVhdGlvbi5weWAgKyBgbWluaV9hbGFkZGluL3BpcGVsaW5lLnB5YAotICoqQWdlbnQgQyjphY3nva7kuI7lsZXnpLopKio65LuFIGBjb25maWcueWFtbGAgKyBgd2ViL21haW4ucHlgICsgYHdlYi90ZW1wbGF0ZXMvc3RvY2suaHRtbGAKCiMjIOS4ieOAgemqjOaUtgotIHZlbnYg5L+u5aSN5ZCOIGBweXRlc3QgdGVzdHMvdGVzdF92MjIucHlgIOWFqOe7v+OAggotIOWkjei3kSBwaXBlbGluZSgtLXNraXAtZmV0Y2gg55So57yT5a2YKeWQjjrplb/msZ/nlLXlipsv5Lit5Zu95qC455S1L+WNjuiDveawtOeUtemVv+acn+S/oeWPt+W6lOS4jeWGjeiiq+WOi+aIkOWbnumBvy/ljZblh7os6IKh5oGv546H5Ye6546w5ZyoIGRldGFpbF9qc29u44CCCg==
+# V2.3 稳健化优化规格(年化10%主线)
+
+目标:把评分引擎从"成长科技股视角"改为"稳健绝对收益视角",主线=年化~10% = 股息3-5% + 温和盈利增长 + 低回撤 + 不追高。修复水电核电等低波动公用事业股被系统性打压的问题。
+
+## 一、接口契约(所有子代理必须遵守)
+
+### v22.py(scoring engine)
+1. `fundamental_absolute(metrics, market, sector="general")` — 新增 sector 参数,默认 "general" 保持旧行为。
+2. `fundamental_module(pool_pct, metrics, prev_metrics, market, sector="general")` — 新增 sector 参数;blend 权重改为 **0.3×池内百分位 + 0.5×绝对值 + 0.2×趋势**(缺项重归一)。绝对质量优先,减少组内混比误伤。
+3. `MODEL_VERSION = "2.3.0"`。
+4. metrics 新增键 `dividend_yield`(%),`FUND_ANCHORS` 加入。
+5. 桶结构:
+   - a_share `performance_cashflow` = {roe:.20, gross_margin:.20, ocf:.40, dividend_yield:.20}
+   - us `profit_quality` = {gross_margin:.30, roe:.30, ocf:.30, dividend_yield:.10}(科技股不被股息惩罚)
+   - 其余桶不变。
+6. sector="utility" 时(公用事业):
+   - 用专用锚点 `_GROWTH_UTIL` / `_ROE_UTIL` / `_DEBT_UTIL`(见下)
+   - `industry_position` 桶权重并入 `performance_cashflow`(rd_intensity 对公用事业无意义)
+   - 即 utility 的 a_share 桶权重 = {performance_cashflow:.85, growth_orders:.15}
+7. 新增/替换锚点表(纯函数数据,格式同现有):
+
+```
+_DIV_YIELD = [(12,45),(10,55),(8,70),(6,90),(5,92),(4,88),(3,82),(2,68),(1,50),(0,32),(-1e9,25)]
+# 3-6% 最优;>8% 回落(股息陷阱警惕);无股息不重罚
+_GROWTH_UTIL = [(15,85),(10,90),(8,88),(6,80),(4,70),(2,60),(0,50),(-5,35),(-1e9,20)]
+_ROE_UTIL = [(25,95),(20,90),(15,85),(12,80),(10,72),(8,62),(5,50),(0,38),(-1e9,20)]
+_DEBT_UTIL = [(1e9,35),(80,45),(70,55),(60,68),(50,78),(40,85),(25,92),(-1e9,95)]
+# 公用事业高负债是商业模式常态;质量由 ocf 桶(权重最高)保证
+_RET_12M 替换(凸形,不追高):
+_RET_12M = [(60,55),(40,65),(30,78),(20,85),(10,88),(5,85),(0,75),(-10,60),(-20,45),(-1e9,35)]
+# 温和上涨10-20%最优;大涨回落;10%年化路径≈10-15%涨幅
+```
+
+8. `timing_module` 继续使用 `_RET_12M`(曲线替换即可,不改签名)。
+
+### pipeline.py
+1. 新增 sector 判定:`sector = "utility" if category in ("能源","基建") else "general"`;把 sector 传入 `fundamental_module` / `fundamental_absolute`。
+2. metrics dict 增加 `dividend_yield`:从 valuations 表最新一条读取。
+3. 新增 veto:`dividend_yield > 12` → YELLOW veto `DIV_TRAP`(股息陷阱警惕)。
+4. detail_json:valuation_detail 与 fundamental_detail 增加 dividend_yield;scores.scoring_version 改为 8;detail_json.model_version 用 v22.MODEL_VERSION。
+
+### data/valuation.py
+1. `valuations` 表新增列 `dividend_yield REAL`(ALTER TABLE 幂等:PRAGMA table_info 检查后 ADD COLUMN;CREATE TABLE 语句同步加)。
+2. A股采集:akshare `stock_fhps_em(date=YYYYMMDD)` 按报告期全量截面,取"最近一个已披露年报年度"(当年 5 月后为上一年,否则再往前一年,逐期回退最多 3 年)的"现金分红-股息率"列(小数×100 转百分比);失败则 None 不阻塞。(注:`stock_a_indicator_lg` 在 akshare 1.18.64 不存在,已弃用)
+3. 美股采集:yfinance `info.get("dividendYield")`,小数×100 转百分比;失败 None。
+4. 与 pe_ttm 同一行入库。
+
+### config.yaml
+1. `signal.scoring_version: 8`。
+2. v22 段新增 `utility_sectors: ["电力", "煤炭", "石油油气", "电网设备"]`(注意:stock_pool 里没有"基建" category;"基础建设"layer 实为算力/光模块等 AI 基建,不属于公用事业。公用事业按 `sector` 字段匹配,新能源/电网设备中仅电网设备入选,宁德时代/隆基绿能走 general 成长口径)。
+
+### web(templates/stock.html + main.py)
+1. 详情页估值区展示股息率(detail_json.valuation_detail.dividend_yield)。
+2. 若有 DIV_TRAP veto,展示警示。
+
+### tests/test_v22.py
+1. 更新因权重/曲线变化而失效的断言(fundamental_module blend、timing 动量期望值)。
+2. 新增:dividend_yield 锚点各档、utility sector 锚点(4%增速的水电应得 60-75 分)、_RET_12M 凸形(涨40%分低于涨15%)、DIV_TRAP 逻辑。
+3. 全部必须 pytest 通过。
+
+## 二、写范围(disjoint,禁止越界)
+- **Agent A(评分引擎)**:仅 `mini_aladdin/scoring/v22.py` + `tests/test_v22.py`
+- **Agent B(数据与流水线)**:仅 `mini_aladdin/data/valuation.py` + `mini_aladdin/pipeline.py`
+- **Agent C(配置与展示)**:仅 `config.yaml` + `web/main.py` + `web/templates/stock.html`
+
+## 三、验收
+- venv 修复后 `pytest tests/test_v22.py` 全绿。
+- 复跑 pipeline(--skip-fetch 用缓存)后:长江电力/中国核电/华能水电长期信号应不再被压成回避/卖出,股息率出现在 detail_json。

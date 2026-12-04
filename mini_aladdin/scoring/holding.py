@@ -1,1 +1,132 @@
-IiIi5bu66K6u5oyB5pyJ5pe26Ze05qih5Z2XKOeUqOaIt+aguOW/g+mcgOaxgizpnIDmsYLmlofmoaMgdjIg5LmL5aSW55qE5paw5aKe6K6+6K6hKeOAggoK5Y6f55CGOuaMiSLpqbHliqjlm6DlrZDnu5PmnoQi5o6o5pat5L+h5Y+355qE6KGw5YeP6YCf5bqm4oCU4oCUCiAgLSDmioDmnK/pnaIv6IiG5oOF6Z2i5Li75a+855qE6auY5YiGOuS/oeWPt+ihsOWHj+W/qyAtPiDnn63nur8oMX405ZGoKQogIC0g5Z+65pys6Z2iL+aUv+etlumdouS4u+WvvOeahOmrmOWIhjrpgLvovpHlhZHnjrDmhaIgLT4g6ZW/57q/KDN+NuS4quaciCkKICAtIOmpseWKqOWdh+ihoTrkuK3nur8oMX4z5Liq5pyIKQoK5oyB5pyJ5pyf5pivIuWkjeivhOiKguWljyIs5LiN5pivIuWIhuaVsOS4jeWPmOeahOaJv+ivuiI66K+E5YiG5q+P5pel5pu05pawLOS/oeWPt+aciem7j+aAp+inhOWImQoo6KeBIHNjb3JpbmcuY29tcG9zaXRlLnN0aWNreV9zaWduYWws6L+e57utNeS4quS6pOaYk+aXpeaIluaFouWPmOmHj+Wunui0qOi9rOWQkeaJjee/u+i9rCnjgIIKMjAyNi0wOS0xOSDnlKjmiLflj43ppojlkI7mjqrovp7ku44i5Lit6ZW/57q/OjN+NuS4quaciCLmlLnkuLoi6ZW/57q/5L+h5Y+3OjN+NuS4quaciOWkjeivhCIsCumBv+WFjeaKiuWkjeivhOWRqOacn+ivr+ino+S4uuaMgeacieS/neivgeOAggoK5oyB5pyJ5pyf5bu66K6u5aeL57uI6ZmE5bim6YCA5Ye65p2h5Lu2KOatouaNn+S7t+OAgeS/oeWPt+mZjee6p+WNs+emu+WcuuOAgeWIsOacn+WkjeivhCksCuWQjue7reWbnua1i+aooeWdl+WPr+eUqOWOhuWPsuS/oeWPt+WcqCA1LzIwLzYwLzEyMCDkuqTmmJPml6XnmoTmlLbnm4rliIbluIPmoKHlh4bov5nkupvljLrpl7TjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgcGFuZGFzIGFzIHBkCgpmcm9tIC51dGlscyBpbXBvcnQgYXRyCgpTTE9XX0RJTVMgPSAoImZ1bmRhbWVudGFsIiwgInBvbGljeSIpICAgICAjIOaFouWPmOmHjzrpgLvovpHlhZHnjrDku6XlraPluqborqEKRkFTVF9ESU1TID0gKCJ0ZWNobmljYWwiLCAic2VudGltZW50IikgICAgIyDlv6vlj5jph4865L+h5Y+35Lul5ZGo6K6h6KGw5YePCgpIT1JJWk9OUyA9IHsKICAgICJzaG9ydCI6IHsibGFiZWwiOiAi55+t57q/5L+h5Y+3OjF+NCDlkajlpI3or4QiLCAicmV2aWV3X2RheXMiOiAxMH0sCiAgICAibWVkaXVtIjogeyJsYWJlbCI6ICLkuK3nur/kv6Hlj7c6MX4zIOS4quaciOWkjeivhCIsICJyZXZpZXdfZGF5cyI6IDIwfSwKICAgICJsb25nIjogeyJsYWJlbCI6ICLplb/nur/kv6Hlj7c6M342IOS4quaciOWkjeivhCIsICJyZXZpZXdfZGF5cyI6IDQwfSwKfQoKCmRlZiBkcml2ZXJfc3RydWN0dXJlKGRpbXM6IGRpY3Rbc3RyLCBmbG9hdF0sIHdlaWdodHM6IGRpY3Rbc3RyLCBmbG9hdF0pIC0+IGRpY3Q6CiAgICAiIiLorqHnrpfmhaIv5b+r5Y+Y6YeP55qE5Yqg5p2D5bmz5Z2H5b6X5YiG5LiO6LSh54yu5Y2g5q+UKOmjjumZqemdouaYr+e6puadn+mhuSzkuI3lj4LkuI7pqbHliqjlvZLlm6Ap44CCCgogICAg5b2S5Zug55SoIue7hOWGheWKoOadg+W5s+Wdh+WIhiLogIzpnZ7otKHnjK7ljaDmr5Q65oWi5Y+Y6YeP5p2D6YeN5ZKMKDAuNTAp5aSp54S25aSn5LqOCiAgICDlv6vlj5jph48oMC4zMCks55u05o6l5q+U5Y2g5q+U5Lya57O757uf5oCn5YGP5ZCR5oWi5Y+Y6YeP44CCCiAgICAiIiIKICAgIGNvbnRyaWIgPSB7azogZGltc1trXSAqIHdlaWdodHNba10gZm9yIGsgaW4gZGltcyBpZiBrICE9ICJyaXNrIiBhbmQgayBpbiB3ZWlnaHRzfQogICAgdG90YWwgPSBzdW0oY29udHJpYi52YWx1ZXMoKSkKICAgIHNsb3dfa2V5cyA9IFtrIGZvciBrIGluIFNMT1dfRElNUyBpZiBrIGluIGNvbnRyaWJdCiAgICBmYXN0X2tleXMgPSBbayBmb3IgayBpbiBGQVNUX0RJTVMgaWYgayBpbiBjb250cmliXQogICAgc2xvd193ID0gc3VtKHdlaWdodHNba10gZm9yIGsgaW4gc2xvd19rZXlzKQogICAgZmFzdF93ID0gc3VtKHdlaWdodHNba10gZm9yIGsgaW4gZmFzdF9rZXlzKQogICAgc2xvd19hdmcgPSBzdW0oZGltc1trXSAqIHdlaWdodHNba10gZm9yIGsgaW4gc2xvd19rZXlzKSAvIHNsb3dfdyBpZiBzbG93X3cgZWxzZSAwLjAKICAgIGZhc3RfYXZnID0gc3VtKGRpbXNba10gKiB3ZWlnaHRzW2tdIGZvciBrIGluIGZhc3Rfa2V5cykgLyBmYXN0X3cgaWYgZmFzdF93IGVsc2UgMC4wCiAgICBzbG93X3NoYXJlID0gc3VtKGNvbnRyaWJba10gZm9yIGsgaW4gc2xvd19rZXlzKSAvIHRvdGFsIGlmIHRvdGFsID4gMCBlbHNlIDAuNQogICAgcmV0dXJuIHsic2xvd19hdmciOiByb3VuZChzbG93X2F2ZywgMiksICJmYXN0X2F2ZyI6IHJvdW5kKGZhc3RfYXZnLCAyKSwKICAgICAgICAgICAgInNsb3dfc2hhcmUiOiByb3VuZChzbG93X3NoYXJlLCAzKSwgImZhc3Rfc2hhcmUiOiByb3VuZCgxIC0gc2xvd19zaGFyZSwgMyksCiAgICAgICAgICAgICJjb250cmliIjoge2s6IHJvdW5kKHYsIDIpIGZvciBrLCB2IGluIGNvbnRyaWIuaXRlbXMoKX19CgoKZGVmIHN1Z2dlc3RfaG9sZGluZyhkaW1zOiBkaWN0W3N0ciwgZmxvYXRdLCB3ZWlnaHRzOiBkaWN0W3N0ciwgZmxvYXRdLCBzaWduYWw6IHN0ciwKICAgICAgICAgICAgICAgICAgICBxdW90ZXM6IHBkLkRhdGFGcmFtZSB8IE5vbmUgPSBOb25lLAogICAgICAgICAgICAgICAgICAgIHN0b3BfbG9zc19wY3Q6IGZsb2F0ID0gMC4xMikgLT4gZGljdDoKICAgICIiIui/lOWbnuaMgeacieacn+W7uuiurihkaWN0LOWtmOW6k+S4uiBKU09OKeOAggoKICAgIGRpbXM6IOS6lOe7tOW+l+WIhjtxdW90ZXM6IOaXpee6vyjnlKjkuo4gQVRSIOatouaNn+S7tyk7c2lnbmFsOiDmlofmoaPnrKzlhavoioLmoIfnrb7jgIIKICAgICIiIgogICAgaWYgc2lnbmFsID09ICLlm57pgb8iOgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJob3Jpem9uIjogIm5vbmUiLAogICAgICAgICAgICAibGFiZWwiOiAi5Zue6YG/OuWtmOWcqOS4gOe6p+WQpuWGs+aIluivhOWIhui/h+S9jizkuI3nurPlhaXmipXotYTmsaAiLAogICAgICAgICAgICAiZHJpdmVycyI6IGRyaXZlcl9zdHJ1Y3R1cmUoZGltcywgd2VpZ2h0cyksCiAgICAgICAgICAgICJleGl0X3J1bGVzIjogWyLkuIDnuqflkKblhrPmnaHku7bkuI3lhYHorrjooqvlhbbku5bnu7Tluqbpq5jliIbmirXmtogiLCAi6Iul5bey6K+v5oyBLOW7uuiuruaMiee6quW+i+emu+WcuiJdLAogICAgICAgICAgICAicmV2aWV3X2RheXMiOiA1LAogICAgICAgIH0KCiAgICBpZiBzaWduYWwgPT0gIuWNluWHuiI6CiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgImhvcml6b24iOiAibm9uZSIsCiAgICAgICAgICAgICJsYWJlbCI6ICLljZblh7o65Y6f5oqV6LWE6YC76L6R6KKr56C05Z2P5oiW6YeN5aSn6aOO6Zmp5pq06ZyyIiwKICAgICAgICAgICAgImRyaXZlcnMiOiBkcml2ZXJfc3RydWN0dXJlKGRpbXMsIHdlaWdodHMpLAogICAgICAgICAgICAiZXhpdF9ydWxlcyI6IFsi5Y6f5pyJ5oqV6LWE6YC76L6R6KKr56C05Z2POuWfuuacrOmdouaYvuiRl+aBtuWMluOAgemHjeWkp+mjjumZqeaatOmcsuaIluivhOWIhui3jOegtOinguWvn+S4i+eVjCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICLlt7LmjIHku5PnmoTpgIDlh7ov6ZmN5LuT5Yik5patLOaMiee6quW+i+aJp+ihjCzkuI3lm6DmsonmsqHmiJDmnKzmi5blu7YiXSwKICAgICAgICAgICAgInJldmlld19kYXlzIjogNSwKICAgICAgICB9CgogICAgaWYgc2lnbmFsID09ICLnrYnlvoUiOgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJob3Jpem9uIjogIndhaXQiLAogICAgICAgICAgICAibGFiZWwiOiAi562J5b6FOui0qOmHj+i+vuagh+S9huS8sOWAvC/kubDngrnpgI/mlK8iLAogICAgICAgICAgICAiZHJpdmVycyI6IGRyaXZlcl9zdHJ1Y3R1cmUoZGltcywgd2VpZ2h0cyksCiAgICAgICAgICAgICJyZWFzb24iOiAi5Z+65pys6Z2i6L6+5Yiw6LSo6YeP57q/LOS9hui/keS4gOW5tOa2qOW5hei/h+WkpyzkvLDlgLzmiJbkubDngrnkuI3nkIbmg7M75LiN5piv5ZCm5a6a5YWs5Y+4LCIKICAgICAgICAgICAgICAgICAgICAgICLogIzmmK/nrYnlvoXmm7TlkIjnkIbku7fmoLzmiJbmm7TmmI7noa7nmoTkuJrnu6npqozor4EiLAogICAgICAgICAgICAiZXhpdF9ydWxlcyI6IFsi562J5b6F5Lu35qC85Zue6LCD5oiW5Lia57up5YWR546w5ZCO5YaN6K+E5LywLOS4jei/vemrmCJdLAogICAgICAgICAgICAicmV2aWV3X2RheXMiOiAxMCwKICAgICAgICB9CgogICAgZHMgPSBkcml2ZXJfc3RydWN0dXJlKGRpbXMsIHdlaWdodHMpCiAgICAjIOW9kuWboOaXtuWPqueci+W+l+WIhj49NjDnmoQi5pyJ5pWI6amx5YqoIue7tOW6pjvlhajpg73lubPlurjml7blvZLkuK3nur8KICAgIHN0cm9uZ19zbG93ID0gW2sgZm9yIGsgaW4gU0xPV19ESU1TIGlmIGRpbXMuZ2V0KGssIDApID49IDYwXQogICAgc3Ryb25nX2Zhc3QgPSBbayBmb3IgayBpbiBGQVNUX0RJTVMgaWYgZGltcy5nZXQoaywgMCkgPj0gNjBdCgogICAgaWYgZHNbInNsb3dfYXZnIl0gPj0gZHNbImZhc3RfYXZnIl0gKyAxMCBhbmQgc3Ryb25nX3Nsb3c6CiAgICAgICAgaG9yaXpvbiA9ICJsb25nIgogICAgICAgIHJlYXNvbiA9ICgi5Z+65pys6Z2iL+aUv+etlumdouS4u+WvvCjmhaLlj5jph4/lnYfliIYgezouMGZ9IHZzIOW/q+WPmOmHjyB7Oi4wZn0pLCIKICAgICAgICAgICAgICAgICAgIumAu+i+keWFkeeOsOmcgOS7peWto+W6puiuoTvmjIHmnInmnJ/mjIflpI3or4ToioLlpY8s6K+E5YiG5q+P5pel5pu05pawIi5mb3JtYXQoCiAgICAgICAgICAgICAgICAgICAgICBkc1sic2xvd19hdmciXSwgZHNbImZhc3RfYXZnIl0pKQogICAgZWxpZiBkc1siZmFzdF9hdmciXSA+PSBkc1sic2xvd19hdmciXSArIDEwIGFuZCBzdHJvbmdfZmFzdDoKICAgICAgICBob3Jpem9uID0gInNob3J0IgogICAgICAgIHJlYXNvbiA9ICLmioDmnK/pnaIv6IiG5oOF6Z2i5Li75a+8KOW/q+WPmOmHj+Wdh+WIhiB7Oi4wZn0gdnMg5oWi5Y+Y6YePIHs6LjBmfSks5L+h5Y+36KGw5YeP5b+rLOWunOefreaMgeWLpOWkjeivhCIuZm9ybWF0KAogICAgICAgICAgICBkc1siZmFzdF9hdmciXSwgZHNbInNsb3dfYXZnIl0pCiAgICBlbHNlOgogICAgICAgIGhvcml6b24gPSAibWVkaXVtIgogICAgICAgIHJlYXNvbiA9ICLlv6vmhaLlj5jph4/pqbHliqjlnYfooaEs5oyJ5Lit57q/5oyB5pyJ5bm26Lef6Liq6amx5Yqo57uT5p6E5Y+Y5YyWIgoKICAgIGV4aXRfcnVsZXMgPSBbCiAgICAgICAgIuS/oeWPt+mZjee6pyjmhaLlj5jph4/lrp7otKjmgbbljJbnq4vljbPpmY3nuqc75ZCm5YiZ6L+e57utNeS4quS6pOaYk+aXpeehruiupDvmiJbot4znoLTmraLmjZ/ku7cp5Y2z56a75Zy6L+WHj+S7kyIsCiAgICAgICAgZiLlm7rlrprmraLmjZ866Ieq5oiQ5pys5Lu35Zue5pKkIC17c3RvcF9sb3NzX3BjdDouMCV9IOinpuWPkeWHj+S7k+aPkOekuiIsCiAgICAgICAgIuWIsOacn+WkjeivhDrmjIHmnInmnJ/lsYrmu6Hph43mlrDot5Hor4TliIYs6amx5Yqo57uT5p6E5Y+Y5YyW5YiZ6LCD5pW0IiwKICAgICAgICAi6K+E5YiG5Li65q+P5pel5b+r54WnOuaMgeacieacn+aYr+WkjeivhOiKguWljyzkuI3ku6PooajliIbmlbDlnKjmraTmnJ/pl7Tkv53mjIHkuI3lj5giLAogICAgXQogICAgc3RvcF9wcmljZSA9IE5vbmUKICAgIGlmIHF1b3RlcyBpcyBub3QgTm9uZSBhbmQgbGVuKHF1b3RlcykgPj0gMTU6CiAgICAgICAgbGFzdF9jbG9zZSA9IGZsb2F0KHF1b3Rlc1siY2xvc2UiXS5pbG9jWy0xXSkKICAgICAgICBhID0gYXRyKHF1b3RlcywgMTQpLmlsb2NbLTFdCiAgICAgICAgaWYgcGQubm90bmEoYSk6CiAgICAgICAgICAgICMgMuWAjUFUUiDkuI7lm7rlrprmraLmjZ/mr5Tkvovlj5bmm7TkuKXnmoTkuIDkuKrjgILmraLmjZ/ku7fotorpq5ggPSDlrrnlv43lm57mkqTotorlsI8gPSDotorkuKUs5omA5Lul55SoIG1heOOAggogICAgICAgICAgICAjICjpq5jms6LliqjmoIfnmoQgMsOXQVRSIOWPr+iDvei/nOi2heWbuuWumuavlOS+iyznlKggbWluIOS8muaKiuatouaNn+aUvuWuveaIkOS4gOWAjeS7peS4iizkuI4i5Y+W5LilIuebuOWPjeOAgikKICAgICAgICAgICAgc3RvcF9wcmljZSA9IHJvdW5kKG1heChsYXN0X2Nsb3NlIC0gMiAqIGZsb2F0KGEpLCBsYXN0X2Nsb3NlICogKDEgLSBzdG9wX2xvc3NfcGN0KSksIDIpCiAgICAgICAgICAgIGV4aXRfcnVsZXMuaW5zZXJ0KDAsIGYi5oqA5pyv5q2i5o2f5Y+C6ICD5Lu3OntzdG9wX3ByaWNlfSjnjrDku7ctMsOXQVRSMTQg5LiOIC17c3RvcF9sb3NzX3BjdDouMCV9IOWPluS4pSkiKQoKICAgIHJldHVybiB7CiAgICAgICAgImhvcml6b24iOiBob3Jpem9uLAogICAgICAgICJsYWJlbCI6IEhPUklaT05TW2hvcml6b25dWyJsYWJlbCJdLAogICAgICAgICJyZWFzb24iOiByZWFzb24sCiAgICAgICAgImRyaXZlcnMiOiBkcywKICAgICAgICAic3RvcF9wcmljZSI6IHN0b3BfcHJpY2UsCiAgICAgICAgImV4aXRfcnVsZXMiOiBleGl0X3J1bGVzLAogICAgICAgICJyZXZpZXdfZGF5cyI6IEhPUklaT05TW2hvcml6b25dWyJyZXZpZXdfZGF5cyJdLAogICAgfQo=
+"""建议持有时间模块(用户核心需求,需求文档 v2 之外的新增设计)。
+
+原理:按"驱动因子结构"推断信号的衰减速度——
+  - 技术面/舆情面主导的高分:信号衰减快 -> 短线(1~4周)
+  - 基本面/政策面主导的高分:逻辑兑现慢 -> 长线(3~6个月)
+  - 驱动均衡:中线(1~3个月)
+
+持有期是"复评节奏",不是"分数不变的承诺":评分每日更新,信号有黏性规则
+(见 scoring.composite.sticky_signal,连续5个交易日或慢变量实质转向才翻转)。
+2026-09-19 用户反馈后措辞从"中长线:3~6个月"改为"长线信号:3~6个月复评",
+避免把复评周期误解为持有保证。
+
+持有期建议始终附带退出条件(止损价、信号降级即离场、到期复评),
+后续回测模块可用历史信号在 5/20/60/120 交易日的收益分布校准这些区间。
+"""
+
+from __future__ import annotations
+
+import pandas as pd
+
+from .utils import atr
+
+SLOW_DIMS = ("fundamental", "policy")     # 慢变量:逻辑兑现以季度计
+FAST_DIMS = ("technical", "sentiment")    # 快变量:信号以周计衰减
+
+HORIZONS = {
+    "short": {"label": "短线信号:1~4 周复评", "review_days": 10},
+    "medium": {"label": "中线信号:1~3 个月复评", "review_days": 20},
+    "long": {"label": "长线信号:3~6 个月复评", "review_days": 40},
+}
+
+
+def driver_structure(dims: dict[str, float], weights: dict[str, float]) -> dict:
+    """计算慢/快变量的加权平均得分与贡献占比(风险面是约束项,不参与驱动归因)。
+
+    归因用"组内加权平均分"而非贡献占比:慢变量权重和(0.50)天然大于
+    快变量(0.30),直接比占比会系统性偏向慢变量。
+    """
+    contrib = {k: dims[k] * weights[k] for k in dims if k != "risk" and k in weights}
+    total = sum(contrib.values())
+    slow_keys = [k for k in SLOW_DIMS if k in contrib]
+    fast_keys = [k for k in FAST_DIMS if k in contrib]
+    slow_w = sum(weights[k] for k in slow_keys)
+    fast_w = sum(weights[k] for k in fast_keys)
+    slow_avg = sum(dims[k] * weights[k] for k in slow_keys) / slow_w if slow_w else 0.0
+    fast_avg = sum(dims[k] * weights[k] for k in fast_keys) / fast_w if fast_w else 0.0
+    slow_share = sum(contrib[k] for k in slow_keys) / total if total > 0 else 0.5
+    return {"slow_avg": round(slow_avg, 2), "fast_avg": round(fast_avg, 2),
+            "slow_share": round(slow_share, 3), "fast_share": round(1 - slow_share, 3),
+            "contrib": {k: round(v, 2) for k, v in contrib.items()}}
+
+
+def suggest_holding(dims: dict[str, float], weights: dict[str, float], signal: str,
+                    quotes: pd.DataFrame | None = None,
+                    stop_loss_pct: float = 0.12) -> dict:
+    """返回持有期建议(dict,存库为 JSON)。
+
+    dims: 五维得分;quotes: 日线(用于 ATR 止损价);signal: 文档第八节标签。
+    """
+    if signal == "回避":
+        return {
+            "horizon": "none",
+            "label": "回避:存在一级否决或评分过低,不纳入投资池",
+            "drivers": driver_structure(dims, weights),
+            "exit_rules": ["一级否决条件不允许被其他维度高分抵消", "若已误持,建议按纪律离场"],
+            "review_days": 5,
+        }
+
+    if signal == "卖出":
+        return {
+            "horizon": "none",
+            "label": "卖出:原投资逻辑被破坏或重大风险暴露",
+            "drivers": driver_structure(dims, weights),
+            "exit_rules": ["原有投资逻辑被破坏:基本面显著恶化、重大风险暴露或评分跌破观察下界",
+                           "已持仓的退出/降仓判断,按纪律执行,不因沉没成本拖延"],
+            "review_days": 5,
+        }
+
+    if signal == "等待":
+        return {
+            "horizon": "wait",
+            "label": "等待:质量达标但估值/买点透支",
+            "drivers": driver_structure(dims, weights),
+            "reason": "基本面达到质量线,但近一年涨幅过大,估值或买点不理想;不是否定公司,"
+                      "而是等待更合理价格或更明确的业绩验证",
+            "exit_rules": ["等待价格回调或业绩兑现后再评估,不追高"],
+            "review_days": 10,
+        }
+
+    ds = driver_structure(dims, weights)
+    # 归因时只看得分>=60的"有效驱动"维度;全都平庸时归中线
+    strong_slow = [k for k in SLOW_DIMS if dims.get(k, 0) >= 60]
+    strong_fast = [k for k in FAST_DIMS if dims.get(k, 0) >= 60]
+
+    if ds["slow_avg"] >= ds["fast_avg"] + 10 and strong_slow:
+        horizon = "long"
+        reason = ("基本面/政策面主导(慢变量均分 {:.0f} vs 快变量 {:.0f}),"
+                  "逻辑兑现需以季度计;持有期指复评节奏,评分每日更新".format(
+                      ds["slow_avg"], ds["fast_avg"]))
+    elif ds["fast_avg"] >= ds["slow_avg"] + 10 and strong_fast:
+        horizon = "short"
+        reason = "技术面/舆情面主导(快变量均分 {:.0f} vs 慢变量 {:.0f}),信号衰减快,宜短持勤复评".format(
+            ds["fast_avg"], ds["slow_avg"])
+    else:
+        horizon = "medium"
+        reason = "快慢变量驱动均衡,按中线持有并跟踪驱动结构变化"
+
+    exit_rules = [
+        "信号降级(慢变量实质恶化立即降级;否则连续5个交易日确认;或跌破止损价)即离场/减仓",
+        f"固定止损:自成本价回撤 -{stop_loss_pct:.0%} 触发减仓提示",
+        "到期复评:持有期届满重新跑评分,驱动结构变化则调整",
+        "评分为每日快照:持有期是复评节奏,不代表分数在此期间保持不变",
+    ]
+    stop_price = None
+    if quotes is not None and len(quotes) >= 15:
+        last_close = float(quotes["close"].iloc[-1])
+        a = atr(quotes, 14).iloc[-1]
+        if pd.notna(a):
+            # 2倍ATR 与固定止损比例取更严的一个。止损价越高 = 容忍回撤越小 = 越严,所以用 max。
+            # (高波动标的 2×ATR 可能远超固定比例,用 min 会把止损放宽成一倍以上,与"取严"相反。)
+            stop_price = round(max(last_close - 2 * float(a), last_close * (1 - stop_loss_pct)), 2)
+            exit_rules.insert(0, f"技术止损参考价:{stop_price}(现价-2×ATR14 与 -{stop_loss_pct:.0%} 取严)")
+
+    return {
+        "horizon": horizon,
+        "label": HORIZONS[horizon]["label"],
+        "reason": reason,
+        "drivers": ds,
+        "stop_price": stop_price,
+        "exit_rules": exit_rules,
+        "review_days": HORIZONS[horizon]["review_days"],
+    }

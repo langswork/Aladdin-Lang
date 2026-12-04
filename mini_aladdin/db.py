@@ -1,1 +1,312 @@
-IiIiU1FMaXRlIOihqOe7k+aehOS4jui/nuaOpeeuoeeQhijpnIDmsYLmlofmoaPnrKwgMTAg6IqCKeOAgiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHNxbGl0ZTMKZnJvbSBjb250ZXh0bGliIGltcG9ydCBjb250ZXh0bWFuYWdlcgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IEdlbmVyYXRvcgoKZnJvbSAuY29uZmlnIGltcG9ydCBkYl9wYXRoCgpTQ0hFTUEgPSAiIiIKQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgc3RvY2tzICgKICAgIGNvZGUgVEVYVCBQUklNQVJZIEtFWSwKICAgIG5hbWUgVEVYVCBOT1QgTlVMTCwKICAgIHNlY3RvciBURVhULAogICAgbGlzdGVkX2RhdGUgVEVYVCwKICAgIHN0YXR1cyBURVhUIERFRkFVTFQgJ2FjdGl2ZScKKTsKCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGRhaWx5X3F1b3RlcyAoCiAgICBjb2RlIFRFWFQgTk9UIE5VTEwsCiAgICB0cmFkZV9kYXRlIFRFWFQgTk9UIE5VTEwsCiAgICBvcGVuIFJFQUwsIGhpZ2ggUkVBTCwgbG93IFJFQUwsIGNsb3NlIFJFQUwsCiAgICB2b2x1bWUgUkVBTCwgYW1vdW50IFJFQUwsIHR1cm5vdmVyIFJFQUwsCiAgICBzb3VyY2UgVEVYVCwKICAgIFBSSU1BUlkgS0VZIChjb2RlLCB0cmFkZV9kYXRlKQopOwoKLS0gVjIuMiDkvLDlgLzlrZflhbgoQeiCoTrnmb7luqZQReWOhuWPsjvnvo7ogqE6eWZpbmFuY2Xlv6vnhac7ZmNmX3lpZWxkIOS4uueZvuWIhuaVsCkKQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgdmFsdWF0aW9ucyAoCiAgICBjb2RlIFRFWFQgTk9UIE5VTEwsCiAgICB0cmFkZV9kYXRlIFRFWFQgTk9UIE5VTEwsCiAgICBwZV90dG0gUkVBTCwgcGVfZm9yd2FyZCBSRUFMLCBwYiBSRUFMLCBmY2ZfeWllbGQgUkVBTCwKICAgIHNvdXJjZSBURVhULAogICAgUFJJTUFSWSBLRVkgKGNvZGUsIHRyYWRlX2RhdGUpCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBmaW5hbmNpYWxzICgKICAgIGNvZGUgVEVYVCBOT1QgTlVMTCwKICAgIHJlcG9ydF9kYXRlIFRFWFQgTk9UIE5VTEwsCiAgICByZXZlbnVlX3lveSBSRUFMLCAgICAgICAgICAtLSDokKXmlLblkIzmr5Tlop7pgJ8gJQogICAgcHJvZml0X3lveSBSRUFMLCAgICAgICAgICAgLS0g5b2S5q+N5YeA5Yip5ram5ZCM5q+U5aKe6YCfICUKICAgIGdyb3NzX21hcmdpbiBSRUFMLCAgICAgICAgIC0tIOavm+WIqeeOhyAlCiAgICByZF9pbnRlbnNpdHkgUkVBTCwgICAgICAgICAtLSDnoJTlj5HmipXlhaUv6JCl5pS2ICUKICAgIG9jZl90b19wcm9maXQgUkVBTCwgICAgICAgIC0tIOe7j+iQpeeOsOmHkea1gS/lh4DliKnmtqYKICAgIGRlYnRfcmF0aW8gUkVBTCwgICAgICAgICAgIC0tIOi1hOS6p+i0n+WAuueOhyAlCiAgICByb2UgUkVBTCwKICAgIHJhd19qc29uIFRFWFQsCiAgICBzb3VyY2UgVEVYVCwKICAgIFBSSU1BUlkgS0VZIChjb2RlLCByZXBvcnRfZGF0ZSkKKTsKCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHBvbGljeV9ldmVudHMgKAogICAgaWQgSU5URUdFUiBQUklNQVJZIEtFWSBBVVRPSU5DUkVNRU5ULAogICAgdGl0bGUgVEVYVCwgc291cmNlIFRFWFQsIHB1Yl9kYXRlIFRFWFQsIHVybCBURVhULAogICAgcmF3X3RleHQgVEVYVAopOwoKQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgbmV3c19zZW50aW1lbnQgKAogICAgaWQgSU5URUdFUiBQUklNQVJZIEtFWSBBVVRPSU5DUkVNRU5ULAogICAgY29kZSBURVhULCB0aXRsZSBURVhULCBzb3VyY2UgVEVYVCwgcHViX2RhdGUgVEVYVCwgdXJsIFRFWFQsCiAgICByYXdfdGV4dCBURVhUCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBsbG1fc2NvcmVzICgKICAgIGlucHV0X2hhc2ggVEVYVCBOT1QgTlVMTCwKICAgIHRhc2sgVEVYVCBOT1QgTlVMTCwKICAgIG1vZGVsIFRFWFQgTk9UIE5VTEwsCiAgICBwcm9tcHRfdmVyc2lvbiBURVhUIE5PVCBOVUxMLAogICAgc2NvcmUgUkVBTCwgbGFiZWwgVEVYVCwgY29uZmlkZW5jZSBSRUFMLCByZWFzb24gVEVYVCwKICAgIGNyZWF0ZWRfYXQgVEVYVCBERUZBVUxUIChkYXRldGltZSgnbm93JykpLAogICAgUFJJTUFSWSBLRVkgKGlucHV0X2hhc2gsIHRhc2ssIG1vZGVsLCBwcm9tcHRfdmVyc2lvbikKKTsKCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHJlcG9ydF9leHRyYWN0cyAoCiAgICBjb2RlIFRFWFQgTk9UIE5VTEwsCiAgICByZXBvcnRfZGF0ZSBURVhUIE5PVCBOVUxMLAogICAgZXh0cmFjdF9qc29uIFRFWFQsCiAgICBtb2RlbCBURVhULCBwcm9tcHRfdmVyc2lvbiBURVhULAogICAgY3JlYXRlZF9hdCBURVhUIERFRkFVTFQgKGRhdGV0aW1lKCdub3cnKSksCiAgICBQUklNQVJZIEtFWSAoY29kZSwgcmVwb3J0X2RhdGUpCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBzY29yZXMgKAogICAgY29kZSBURVhUIE5PVCBOVUxMLAogICAgdHJhZGVfZGF0ZSBURVhUIE5PVCBOVUxMLAogICAgZnVuZGFtZW50YWwgUkVBTCwgcG9saWN5IFJFQUwsIHNlbnRpbWVudCBSRUFMLCB0ZWNobmljYWwgUkVBTCwgcmlzayBSRUFMLAogICAgY29tcG9zaXRlIFJFQUwsCiAgICBzaWduYWwgVEVYVCwKICAgIGhvbGRpbmdfYWR2aWNlIFRFWFQsICAgICAgIC0tIOW7uuiuruaMgeacieaXtumXtChKU09OOuacn+mZkC/pqbHliqgv6YCA5Ye65p2h5Lu2KQogICAgZGV0YWlsX2pzb24gVEVYVCwgICAgICAgICAgLS0g5omT5YiG5piO57uGKOWPr+WuoeiuoSkKICAgIGNyZWF0ZWRfYXQgVEVYVCBERUZBVUxUIChkYXRldGltZSgnbm93JykpLAogICAgUFJJTUFSWSBLRVkgKGNvZGUsIHRyYWRlX2RhdGUpCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBwb3NpdGlvbnMgKAogICAgY29kZSBURVhUIFBSSU1BUlkgS0VZLAogICAgc2hhcmVzIFJFQUwsIGF2Z19jb3N0IFJFQUwsIG9wZW5lZF9hdCBURVhUCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyB0cmFkZV9zdWdnZXN0aW9ucyAoCiAgICBpZCBJTlRFR0VSIFBSSU1BUlkgS0VZIEFVVE9JTkNSRU1FTlQsCiAgICBjb2RlIFRFWFQsIGRpcmVjdGlvbiBURVhULCBwcmljZV9sb3cgUkVBTCwgcHJpY2VfaGlnaCBSRUFMLAogICAgcG9zaXRpb25fcGN0IFJFQUwsIGJhdGNoZXMgVEVYVCwgc3RvcF9sb3NzIFJFQUwsCiAgICB2YWxpZF91bnRpbCBURVhULCBzdGF0dXMgVEVYVCBERUZBVUxUICdwZW5kaW5nJywKICAgIGNyZWF0ZWRfYXQgVEVYVCBERUZBVUxUIChkYXRldGltZSgnbm93JykpCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyB0cmFkZV9maWxscyAoCiAgICBpZCBJTlRFR0VSIFBSSU1BUlkgS0VZIEFVVE9JTkNSRU1FTlQsCiAgICBzdWdnZXN0aW9uX2lkIElOVEVHRVIsIGNvZGUgVEVYVCwgZGlyZWN0aW9uIFRFWFQsCiAgICBwcmljZSBSRUFMLCBzaGFyZXMgUkVBTCwgZmlsbGVkX2F0IFRFWFQKKTsKCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHJpc2tfc25hcHNob3RzICgKICAgIHNuYXBfZGF0ZSBURVhUIFBSSU1BUlkgS0VZLAogICAgdmFyXzk1IFJFQUwsIG1heF9wb3NpdGlvbl9wY3QgUkVBTCwgbm90ZXMgVEVYVCwKICAgIGRldGFpbF9qc29uIFRFWFQKKTsKCi0tIOaKlei1hOiuuueCuShQaGFzZTE6IEFudGhyb3BpYyBGaW5hbmNpYWwgU2VydmljZXMgdGhlc2lzLXRyYWNrZXIgc2tpbGwg6ZuG5oiQKQpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBpbnZlc3RtZW50X3RoZXNpcyAoCiAgICBpZCBJTlRFR0VSIFBSSU1BUlkgS0VZIEFVVE9JTkNSRU1FTlQsCiAgICBjb2RlIFRFWFQgTk9UIE5VTEwsCiAgICBkaXJlY3Rpb24gVEVYVCBOT1QgTlVMTCBERUZBVUxUICdsb25nJywKICAgIHRoZXNpc19zdGF0ZW1lbnQgVEVYVCBOT1QgTlVMTCwKICAgIGNvbnZpY3Rpb24gVEVYVCBERUZBVUxUICdtZWRpdW0nLAogICAgdGFyZ2V0X3ByaWNlIFJFQUwsCiAgICBzdG9wX2xvc3NfdHJpZ2dlciBURVhULAogICAgc3RhdHVzIFRFWFQgREVGQVVMVCAnYWN0aXZlJywKICAgIGNyZWF0ZWRfYXQgVEVYVCBERUZBVUxUIChkYXRldGltZSgnbm93JykpLAogICAgdXBkYXRlZF9hdCBURVhUIERFRkFVTFQgKGRhdGV0aW1lKCdub3cnKSkKKTsKCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHRoZXNpc19waWxsYXJzICgKICAgIGlkIElOVEVHRVIgUFJJTUFSWSBLRVkgQVVUT0lOQ1JFTUVOVCwKICAgIHRoZXNpc19pZCBJTlRFR0VSIE5PVCBOVUxMIFJFRkVSRU5DRVMgaW52ZXN0bWVudF90aGVzaXMoaWQpLAogICAgcGlsbGFyX3RleHQgVEVYVCBOT1QgTlVMTCwKICAgIG9yaWdpbmFsX2V4cGVjdGF0aW9uIFRFWFQsCiAgICBjdXJyZW50X3N0YXR1cyBURVhULAogICAgdHJlbmQgVEVYVCBERUZBVUxUICdzdGFibGUnCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyB0aGVzaXNfdXBkYXRlcyAoCiAgICBpZCBJTlRFR0VSIFBSSU1BUlkgS0VZIEFVVE9JTkNSRU1FTlQsCiAgICB0aGVzaXNfaWQgSU5URUdFUiBOT1QgTlVMTCBSRUZFUkVOQ0VTIGludmVzdG1lbnRfdGhlc2lzKGlkKSwKICAgIHVwZGF0ZV9kYXRlIFRFWFQgTk9UIE5VTEwsCiAgICBkYXRhX3BvaW50IFRFWFQgTk9UIE5VTEwsCiAgICBpbXBhY3QgVEVYVCBOT1QgTlVMTCwKICAgIGFjdGlvbiBURVhUIERFRkFVTFQgJ25vX2NoYW5nZScsCiAgICB1cGRhdGVkX2NvbnZpY3Rpb24gVEVYVCwKICAgIG5vdGVzIFRFWFQgREVGQVVMVCAnJwopOwoKLS0g5YKs5YyW5YmC5pel5Y6GKFBoYXNlMTogQW50aHJvcGljIEZpbmFuY2lhbCBTZXJ2aWNlcyBjYXRhbHlzdC1jYWxlbmRhciBza2lsbCDpm4bmiJApCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGNhdGFseXN0cyAoCiAgICBpZCBJTlRFR0VSIFBSSU1BUlkgS0VZIEFVVE9JTkNSRU1FTlQsCiAgICBjb2RlIFRFWFQsCiAgICBldmVudF9kYXRlIFRFWFQgTk9UIE5VTEwsCiAgICBldmVudF90eXBlIFRFWFQgTk9UIE5VTEwsCiAgICB0aXRsZSBURVhUIE5PVCBOVUxMLAogICAgZXhwZWN0ZWRfaW1wYWN0IFRFWFQgREVGQVVMVCAnbWVkaXVtJywKICAgIGFjdHVhbF9vdXRjb21lIFRFWFQsCiAgICBjcmVhdGVkX2F0IFRFWFQgREVGQVVMVCAoZGF0ZXRpbWUoJ25vdycpKQopOwoKLS0g6Jma5ouf6LSm5oi3KFBoYXNlNCk65qih5ouf5oyB5LuT5Lmw5YWl5Y2W5Ye6LOmqjOivgeezu+e7n+aOqOiNkOWQiOeQhuaApwpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyB2aXJ0dWFsX2FjY291bnQgKAogICAgaWQgSU5URUdFUiBQUklNQVJZIEtFWSBDSEVDSyAoaWQgPSAxKSwgIC0tIOWNleihjOi0puaItwogICAgaW5pdGlhbF9jYXBpdGFsIFJFQUwgTk9UIE5VTEwgREVGQVVMVCAxMDAwMDAwLAogICAgY2FzaCBSRUFMIE5PVCBOVUxMIERFRkFVTFQgMTAwMDAwMCwKICAgIGNyZWF0ZWRfYXQgVEVYVCBERUZBVUxUIChkYXRldGltZSgnbm93JykpLAogICAgdXBkYXRlZF9hdCBURVhUIERFRkFVTFQgKGRhdGV0aW1lKCdub3cnKSkKKTsKCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHZpcnR1YWxfdHJhZGVzICgKICAgIGlkIElOVEVHRVIgUFJJTUFSWSBLRVkgQVVUT0lOQ1JFTUVOVCwKICAgIGNvZGUgVEVYVCBOT1QgTlVMTCwKICAgIG5hbWUgVEVYVCBOT1QgTlVMTCwKICAgIGRpcmVjdGlvbiBURVhUIE5PVCBOVUxMIENIRUNLIChkaXJlY3Rpb24gSU4gKCdidXknLCAnc2VsbCcpKSwKICAgIHByaWNlIFJFQUwgTk9UIE5VTEwsCiAgICBzaGFyZXMgSU5URUdFUiBOT1QgTlVMTCwKICAgIGFtb3VudCBSRUFMIE5PVCBOVUxMLAogICAgY29tbWlzc2lvbiBSRUFMIERFRkFVTFQgMCwKICAgIHRyYWRlX2RhdGUgVEVYVCBOT1QgTlVMTCwKICAgIG5vdGUgVEVYVCBERUZBVUxUICcnLAogICAgY3JlYXRlZF9hdCBURVhUIERFRkFVTFQgKGRhdGV0aW1lKCdub3cnKSkKKTsKCkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGJhY2t0ZXN0X3Jlc3VsdHMgKAogICAgaWQgSU5URUdFUiBQUklNQVJZIEtFWSBBVVRPSU5DUkVNRU5ULCBydW5fZGF0ZSBURVhULCByZXN1bHRfanNvbiBURVhUCik7CgotLSDnoJTmiqXlrZjlgqgoUGhhc2UzKQpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyByZXNlYXJjaF9yZXBvcnRzICgKICAgIGlkIElOVEVHRVIgUFJJTUFSWSBLRVkgQVVUT0lOQ1JFTUVOVCwKICAgIHJlcG9ydF90eXBlIFRFWFQgTk9UIE5VTEwsCiAgICBjb2RlIFRFWFQsCiAgICB0aXRsZSBURVhUIE5PVCBOVUxMLAogICAgcmVwb3J0X2RhdGUgVEVYVCBOT1QgTlVMTCwKICAgIGNvbnRlbnRfbWQgVEVYVCBOT1QgTlVMTCwKICAgIGNvbnRlbnRfaHRtbCBURVhULAogICAgbW9kZWwgVEVYVCwKICAgIGNyZWF0ZWRfYXQgVEVYVCBERUZBVUxUIChkYXRldGltZSgnbm93JykpCik7CgotLSDnm5jlkI7luILlnLrmlbDmja4o5Lic6LSi5YWs5byA5o6l5Y+jLGRhdGEvYXN0b2NrLnB5O+m+meiZjuamnOebmOWQjue6pjE4OjAw5Y+R5biDLOa1geawtOe6vzE1OjQ15Y+W5YiwVC0xKQpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBsaGJfZXZlbnRzICgKICAgIGNvZGUgVEVYVCBOT1QgTlVMTCwKICAgIHRyYWRlX2RhdGUgVEVYVCBOT1QgTlVMTCwKICAgIHJlYXNvbiBURVhULAogICAgbmV0X2J1eSBSRUFMLCAgICAgICAgICAgLS0g6b6Z6JmO5qac5YeA5Lmw5YWlKOS4h+WFgykKICAgIHR1cm5vdmVyX3JhdGUgUkVBTCwgICAgIC0tIOW9k+aXpeaNouaJi+eOhyglKQogICAgYnV5X3NlYXRzIFRFWFQsICAgICAgICAgLS0g5Lmw5YWl5bit5L2NIFRPUDUoSlNPTikKICAgIHNlbGxfc2VhdHMgVEVYVCwgICAgICAgIC0tIOWNluWHuuW4reS9jSBUT1A1KEpTT04pCiAgICBpbnN0X2J1eSBSRUFMLCAgICAgICAgICAtLSDmnLrmnoTkuJPnlKjluK3kvY3kubDlhaUo5LiH5YWDKQogICAgaW5zdF9zZWxsIFJFQUwsICAgICAgICAgLS0g5py65p6E5LiT55So5bit5L2N5Y2W5Ye6KOS4h+WFgykKICAgIFBSSU1BUlkgS0VZIChjb2RlLCB0cmFkZV9kYXRlKQopOwoKQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgbW9uZXlmbG93ICgKICAgIGNvZGUgVEVYVCBOT1QgTlVMTCwKICAgIHRyYWRlX2RhdGUgVEVYVCBOT1QgTlVMTCwKICAgIG1haW5fbmV0IFJFQUwsICAgICAgICAgIC0tIOS4u+WKm+WHgOa1geWFpSjlhYMpCiAgICBzdXBlcl9uZXQgUkVBTCwgICAgICAgICAtLSDotoXlpKfljZXlh4DmtYHlhaUo5YWDKQogICAgbGFyZ2VfbmV0IFJFQUwsICAgICAgICAgLS0g5aSn5Y2V5YeA5rWB5YWlKOWFgykKICAgIG1pZF9uZXQgUkVBTCwgICAgICAgICAgIC0tIOS4reWNleWHgOa1geWFpSjlhYMpCiAgICBzbWFsbF9uZXQgUkVBTCwgICAgICAgICAtLSDlsI/ljZXlh4DmtYHlhaUo5YWDKQogICAgUFJJTUFSWSBLRVkgKGNvZGUsIHRyYWRlX2RhdGUpCik7CgpDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBicm9rZXJfcmVwb3J0cyAoCiAgICBjb2RlIFRFWFQgTk9UIE5VTEwsCiAgICBwdWJfZGF0ZSBURVhUIE5PVCBOVUxMLAogICAgb3JnIFRFWFQsCiAgICB0aXRsZSBURVhULAogICAgcmF0aW5nIFRFWFQsICAgICAgICAgICAgLS0g5Lmw5YWlL+WinuaMgS/kuK3mgKcv5YeP5oyBL+WNluWHugogICAgZXBzX3RoaXMgUkVBTCwgICAgICAgICAgLS0g5LuK5bm0IEVQUyDpooTmtYsKICAgIGVwc19uZXh0IFJFQUwsICAgICAgICAgIC0tIOaYjuW5tCBFUFMg6aKE5rWLCiAgICBlcHNfbmV4dDIgUkVBTCwgICAgICAgICAtLSDlkI7lubQgRVBTIOmihOa1iwogICAgUFJJTUFSWSBLRVkgKGNvZGUsIHB1Yl9kYXRlLCBvcmcsIHRpdGxlKQopOwoKQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgY2hpcHMgKAogICAgY29kZSBURVhUIE5PVCBOVUxMLAogICAgdHJhZGVfZGF0ZSBURVhUIE5PVCBOVUxMLAogICAgcHJvZml0X3JhdGlvIFJFQUwsICAgICAgLS0g6I635Yip5q+U5L6LKCUpCiAgICBhdmdfY29zdCBSRUFMLCAgICAgICAgICAtLSDlubPlnYfmiJDmnKwKICAgIHAxMCBSRUFMLCAgICAgICAgICAgICAgIC0tIDEwJSDnrbnnoIHku7fkvY0KICAgIHA5MCBSRUFMLCAgICAgICAgICAgICAgIC0tIDkwJSDnrbnnoIHku7fkvY0KICAgIHBlYWtfcHJpY2UgUkVBTCwgICAgICAgIC0tIOetueeggeWzsOS7t+S9jQogICAgUFJJTUFSWSBLRVkgKGNvZGUsIHRyYWRlX2RhdGUpCik7CgotLSDmn6Xor6LntKLlvJUo5a6h6K6h6KGlOuatpOWJjSBuZXdzX3NlbnRpbWVudC9wb2xpY3lfZXZlbnRzL3Njb3JlcyDlhajpnaDlhajooajmiassCi0tIG5ld3Mg5q+P6L2u6KKr5oyJIGNvZGUg5p+lIDcwKyDmrKEsc2NvcmVzIOiiq+aMiSB0cmFkZV9kYXRlIOaJq+aPjykKQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgaWR4X25ld3NfY29kZV9wdWIgT04gbmV3c19zZW50aW1lbnQoY29kZSwgcHViX2RhdGUpOwpDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBpZHhfcG9saWN5X3B1YiBPTiBwb2xpY3lfZXZlbnRzKHB1Yl9kYXRlKTsKQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgaWR4X3Njb3Jlc190ZCBPTiBzY29yZXModHJhZGVfZGF0ZSk7CiIiIgoKCmRlZiBnZXRfY29ubihwYXRoOiBzdHIgfCBQYXRoIHwgTm9uZSA9IE5vbmUpIC0+IHNxbGl0ZTMuQ29ubmVjdGlvbjoKICAgIGNvbm4gPSBzcWxpdGUzLmNvbm5lY3QocGF0aCBvciBkYl9wYXRoKCkpCiAgICBjb25uLnJvd19mYWN0b3J5ID0gc3FsaXRlMy5Sb3cKICAgIGNvbm4uZXhlY3V0ZSgiUFJBR01BIGpvdXJuYWxfbW9kZT1XQUwiKQogICAgY29ubi5leGVjdXRlKCJQUkFHTUEgYnVzeV90aW1lb3V0PTEwMDAwIikKICAgICMg5aSW6ZSu57qm5p2f5q2k5YmN5aOw5piO5LqG5Y205LuO5pyq5ZCv55SoKHRoZXNpc19waWxsYXJzL3RoZXNpc191cGRhdGVzIOeahAogICAgIyBSRUZFUkVOQ0VTIOaYr+aRhuiuvizliKDorrrngrnkvJrnlZnlraTlhL/orrDlvZU75a6h6K6h5Y+R546wKQogICAgY29ubi5leGVjdXRlKCJQUkFHTUEgZm9yZWlnbl9rZXlzPU9OIikKICAgIHJldHVybiBjb25uCgoKQGNvbnRleHRtYW5hZ2VyCmRlZiBnZXRfZGIocGF0aDogc3RyIHwgUGF0aCB8IE5vbmUgPSBOb25lKSAtPiBHZW5lcmF0b3Jbc3FsaXRlMy5Db25uZWN0aW9uLCBOb25lLCBOb25lXToKICAgICIiIuS4iuS4i+aWh+euoeeQhuWZqCzoh6rliqjlhbPpl63ov57mjqXjgILmm7/ku6PmiYvliqggdHJ5L2ZpbmFsbHkg5qih5byP44CCIiIiCiAgICBjb25uID0gZ2V0X2Nvbm4ocGF0aCkKICAgIHRyeToKICAgICAgICB5aWVsZCBjb25uCiAgICBmaW5hbGx5OgogICAgICAgIGNvbm4uY2xvc2UoKQoKCiMg5aKe6YeP6L+B56e7OuiAgeW6k+ihpeWIlyhTUUxpdGUg5pegIElGIE5PVCBFWElTVFMg5YiX6K+t5rOVLOmdoOW8guW4uOW/veeVpSkKTUlHUkFUSU9OUyA9ICgKICAgICJBTFRFUiBUQUJMRSB0cmFkZV9zdWdnZXN0aW9ucyBBREQgQ09MVU1OIGNvbXBsaWFuY2VfanNvbiBURVhUIiwKICAgICMg57yT5a2Y6ZSu5b2S5LiAOkRlZXBTZWVrIOabvuS7pSAiZGVlcHNlZWs6ZGVlcHNlZWstY2hhdCIg6JC95bqTLOiAjOafpeivoumUruaYr+ijuCBtb2RlbF9pZCwKICAgICMgMTc2MiDmnaHnvJPlrZjlhajpg6jlpLHphY0o5a6h6K6h5a6e5rWLKeOAglVQREFURSDluYLnrYk66ICB5bqT5LiA5qyh6L2s5q2jLOaWsOW6k+aXoOihjOWPr+aUueOAggogICAgIlVQREFURSBsbG1fc2NvcmVzIFNFVCBtb2RlbD0nZGVlcHNlZWstY2hhdCcgV0hFUkUgbW9kZWw9J2RlZXBzZWVrOmRlZXBzZWVrLWNoYXQnIiwKICAgICMg5bu66K6u5Y2V5Y676YeNOuaXp+aPkuWFpemdnuW5guetiSzlkIzlu7rorq7mm77ph43lpI0gNSDmnaEo5a6h6K6h5a6e5rWL5bqT6YeMIDYwMDkwMMOXNSnjgIIKICAgICMg5q+P57uEIChjb2RlLGRpcmVjdGlvbix2YWxpZF91bnRpbCxzdGF0dXMpIOWPqueVmeacgOaWsOS4gOadoTtERUxFVEUg5bmC562J44CCCiAgICAiREVMRVRFIEZST00gdHJhZGVfc3VnZ2VzdGlvbnMgV0hFUkUgcm93aWQgTk9UIElOIChTRUxFQ1QgTUFYKHJvd2lkKSBGUk9NIHRyYWRlX3N1Z2dlc3Rpb25zIEdST1VQIEJZIGNvZGUsIGRpcmVjdGlvbiwgdmFsaWRfdW50aWwsIHN0YXR1cykiLAopCgoKZGVmIGluaXRfZGIocGF0aDogc3RyIHwgUGF0aCB8IE5vbmUgPSBOb25lKSAtPiBOb25lOgogICAgd2l0aCBnZXRfZGIocGF0aCkgYXMgY29ubjoKICAgICAgICBjb25uLmV4ZWN1dGVzY3JpcHQoU0NIRU1BKQogICAgICAgIGZvciBtaWcgaW4gTUlHUkFUSU9OUzoKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgY29ubi5leGVjdXRlKG1pZykKICAgICAgICAgICAgZXhjZXB0IHNxbGl0ZTMuT3BlcmF0aW9uYWxFcnJvciBhcyBlOgogICAgICAgICAgICAgICAgaWYgImR1cGxpY2F0ZSBjb2x1bW4iIG5vdCBpbiBzdHIoZSk6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgICMgREIgbG9ja2VkIOetieecn+WunumUmeivr+S4jeiDveW9kyLliJflt7LlrZjlnKgi5ZCe5o6JCiAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgY29ubi5jb21taXQoKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBpbml0X2RiKCkKICAgIHByaW50KGYi5pWw5o2u5bqT5Yid5aeL5YyW5a6M5oiQOiB7ZGJfcGF0aCgpfSIpCg==
+"""SQLite 表结构与连接管理(需求文档第 10 节)。"""
+
+from __future__ import annotations
+
+import sqlite3
+from contextlib import contextmanager
+from pathlib import Path
+from typing import Generator
+
+from .config import db_path
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS stocks (
+    code TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    sector TEXT,
+    listed_date TEXT,
+    status TEXT DEFAULT 'active'
+);
+
+CREATE TABLE IF NOT EXISTS daily_quotes (
+    code TEXT NOT NULL,
+    trade_date TEXT NOT NULL,
+    open REAL, high REAL, low REAL, close REAL,
+    volume REAL, amount REAL, turnover REAL,
+    source TEXT,
+    PRIMARY KEY (code, trade_date)
+);
+
+-- V2.2 估值字典(A股:百度PE历史;美股:yfinance快照;fcf_yield 为百分数)
+CREATE TABLE IF NOT EXISTS valuations (
+    code TEXT NOT NULL,
+    trade_date TEXT NOT NULL,
+    pe_ttm REAL, pe_forward REAL, pb REAL, fcf_yield REAL,
+    source TEXT,
+    PRIMARY KEY (code, trade_date)
+);
+
+CREATE TABLE IF NOT EXISTS financials (
+    code TEXT NOT NULL,
+    report_date TEXT NOT NULL,
+    revenue_yoy REAL,          -- 营收同比增速 %
+    profit_yoy REAL,           -- 归母净利润同比增速 %
+    gross_margin REAL,         -- 毛利率 %
+    rd_intensity REAL,         -- 研发投入/营收 %
+    ocf_to_profit REAL,        -- 经营现金流/净利润
+    debt_ratio REAL,           -- 资产负债率 %
+    roe REAL,
+    raw_json TEXT,
+    source TEXT,
+    PRIMARY KEY (code, report_date)
+);
+
+CREATE TABLE IF NOT EXISTS policy_events (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    title TEXT, source TEXT, pub_date TEXT, url TEXT,
+    raw_text TEXT
+);
+
+CREATE TABLE IF NOT EXISTS news_sentiment (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    code TEXT, title TEXT, source TEXT, pub_date TEXT, url TEXT,
+    raw_text TEXT
+);
+
+CREATE TABLE IF NOT EXISTS llm_scores (
+    input_hash TEXT NOT NULL,
+    task TEXT NOT NULL,
+    model TEXT NOT NULL,
+    prompt_version TEXT NOT NULL,
+    score REAL, label TEXT, confidence REAL, reason TEXT,
+    created_at TEXT DEFAULT (datetime('now')),
+    PRIMARY KEY (input_hash, task, model, prompt_version)
+);
+
+CREATE TABLE IF NOT EXISTS report_extracts (
+    code TEXT NOT NULL,
+    report_date TEXT NOT NULL,
+    extract_json TEXT,
+    model TEXT, prompt_version TEXT,
+    created_at TEXT DEFAULT (datetime('now')),
+    PRIMARY KEY (code, report_date)
+);
+
+CREATE TABLE IF NOT EXISTS scores (
+    code TEXT NOT NULL,
+    trade_date TEXT NOT NULL,
+    fundamental REAL, policy REAL, sentiment REAL, technical REAL, risk REAL,
+    composite REAL,
+    signal TEXT,
+    holding_advice TEXT,       -- 建议持有时间(JSON:期限/驱动/退出条件)
+    detail_json TEXT,          -- 打分明细(可审计)
+    created_at TEXT DEFAULT (datetime('now')),
+    PRIMARY KEY (code, trade_date)
+);
+
+CREATE TABLE IF NOT EXISTS positions (
+    code TEXT PRIMARY KEY,
+    shares REAL, avg_cost REAL, opened_at TEXT
+);
+
+CREATE TABLE IF NOT EXISTS trade_suggestions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    code TEXT, direction TEXT, price_low REAL, price_high REAL,
+    position_pct REAL, batches TEXT, stop_loss REAL,
+    valid_until TEXT, status TEXT DEFAULT 'pending',
+    created_at TEXT DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS trade_fills (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    suggestion_id INTEGER, code TEXT, direction TEXT,
+    price REAL, shares REAL, filled_at TEXT
+);
+
+CREATE TABLE IF NOT EXISTS risk_snapshots (
+    snap_date TEXT PRIMARY KEY,
+    var_95 REAL, max_position_pct REAL, notes TEXT,
+    detail_json TEXT
+);
+
+-- 投资论点(Phase1: Anthropic Financial Services thesis-tracker skill 集成)
+CREATE TABLE IF NOT EXISTS investment_thesis (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    code TEXT NOT NULL,
+    direction TEXT NOT NULL DEFAULT 'long',
+    thesis_statement TEXT NOT NULL,
+    conviction TEXT DEFAULT 'medium',
+    target_price REAL,
+    stop_loss_trigger TEXT,
+    status TEXT DEFAULT 'active',
+    created_at TEXT DEFAULT (datetime('now')),
+    updated_at TEXT DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS thesis_pillars (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    thesis_id INTEGER NOT NULL REFERENCES investment_thesis(id),
+    pillar_text TEXT NOT NULL,
+    original_expectation TEXT,
+    current_status TEXT,
+    trend TEXT DEFAULT 'stable'
+);
+
+CREATE TABLE IF NOT EXISTS thesis_updates (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    thesis_id INTEGER NOT NULL REFERENCES investment_thesis(id),
+    update_date TEXT NOT NULL,
+    data_point TEXT NOT NULL,
+    impact TEXT NOT NULL,
+    action TEXT DEFAULT 'no_change',
+    updated_conviction TEXT,
+    notes TEXT DEFAULT ''
+);
+
+-- 催化剂日历(Phase1: Anthropic Financial Services catalyst-calendar skill 集成)
+CREATE TABLE IF NOT EXISTS catalysts (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    code TEXT,
+    event_date TEXT NOT NULL,
+    event_type TEXT NOT NULL,
+    title TEXT NOT NULL,
+    expected_impact TEXT DEFAULT 'medium',
+    actual_outcome TEXT,
+    created_at TEXT DEFAULT (datetime('now'))
+);
+
+-- 虚拟账户(Phase4):模拟持仓买入卖出,验证系统推荐合理性
+CREATE TABLE IF NOT EXISTS virtual_account (
+    id INTEGER PRIMARY KEY CHECK (id = 1),  -- 单行账户
+    initial_capital REAL NOT NULL DEFAULT 1000000,
+    cash REAL NOT NULL DEFAULT 1000000,
+    created_at TEXT DEFAULT (datetime('now')),
+    updated_at TEXT DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS virtual_trades (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    code TEXT NOT NULL,
+    name TEXT NOT NULL,
+    direction TEXT NOT NULL CHECK (direction IN ('buy', 'sell')),
+    price REAL NOT NULL,
+    shares INTEGER NOT NULL,
+    amount REAL NOT NULL,
+    commission REAL DEFAULT 0,
+    trade_date TEXT NOT NULL,
+    note TEXT DEFAULT '',
+    created_at TEXT DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS backtest_results (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, run_date TEXT, result_json TEXT
+);
+
+-- 研报存储(Phase3)
+CREATE TABLE IF NOT EXISTS research_reports (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    report_type TEXT NOT NULL,
+    code TEXT,
+    title TEXT NOT NULL,
+    report_date TEXT NOT NULL,
+    content_md TEXT NOT NULL,
+    content_html TEXT,
+    model TEXT,
+    created_at TEXT DEFAULT (datetime('now'))
+);
+
+-- 盘后市场数据(东财公开接口,data/astock.py;龙虎榜盘后约18:00发布,流水线15:45取到T-1)
+CREATE TABLE IF NOT EXISTS lhb_events (
+    code TEXT NOT NULL,
+    trade_date TEXT NOT NULL,
+    reason TEXT,
+    net_buy REAL,           -- 龙虎榜净买入(万元)
+    turnover_rate REAL,     -- 当日换手率(%)
+    buy_seats TEXT,         -- 买入席位 TOP5(JSON)
+    sell_seats TEXT,        -- 卖出席位 TOP5(JSON)
+    inst_buy REAL,          -- 机构专用席位买入(万元)
+    inst_sell REAL,         -- 机构专用席位卖出(万元)
+    PRIMARY KEY (code, trade_date)
+);
+
+CREATE TABLE IF NOT EXISTS moneyflow (
+    code TEXT NOT NULL,
+    trade_date TEXT NOT NULL,
+    main_net REAL,          -- 主力净流入(元)
+    super_net REAL,         -- 超大单净流入(元)
+    large_net REAL,         -- 大单净流入(元)
+    mid_net REAL,           -- 中单净流入(元)
+    small_net REAL,         -- 小单净流入(元)
+    PRIMARY KEY (code, trade_date)
+);
+
+CREATE TABLE IF NOT EXISTS broker_reports (
+    code TEXT NOT NULL,
+    pub_date TEXT NOT NULL,
+    org TEXT,
+    title TEXT,
+    rating TEXT,            -- 买入/增持/中性/减持/卖出
+    eps_this REAL,          -- 今年 EPS 预测
+    eps_next REAL,          -- 明年 EPS 预测
+    eps_next2 REAL,         -- 后年 EPS 预测
+    PRIMARY KEY (code, pub_date, org, title)
+);
+
+CREATE TABLE IF NOT EXISTS chips (
+    code TEXT NOT NULL,
+    trade_date TEXT NOT NULL,
+    profit_ratio REAL,      -- 获利比例(%)
+    avg_cost REAL,          -- 平均成本
+    p10 REAL,               -- 10% 筹码价位
+    p90 REAL,               -- 90% 筹码价位
+    peak_price REAL,        -- 筹码峰价位
+    PRIMARY KEY (code, trade_date)
+);
+
+-- 查询索引(审计补:此前 news_sentiment/policy_events/scores 全靠全表扫,
+-- news 每轮被按 code 查 70+ 次,scores 被按 trade_date 扫描)
+CREATE INDEX IF NOT EXISTS idx_news_code_pub ON news_sentiment(code, pub_date);
+CREATE INDEX IF NOT EXISTS idx_policy_pub ON policy_events(pub_date);
+CREATE INDEX IF NOT EXISTS idx_scores_td ON scores(trade_date);
+"""
+
+
+def get_conn(path: str | Path | None = None) -> sqlite3.Connection:
+    conn = sqlite3.connect(path or db_path())
+    conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA journal_mode=WAL")
+    conn.execute("PRAGMA busy_timeout=10000")
+    # 外键约束此前声明了却从未启用(thesis_pillars/thesis_updates 的
+    # REFERENCES 是摆设,删论点会留孤儿记录;审计发现)
+    conn.execute("PRAGMA foreign_keys=ON")
+    return conn
+
+
+@contextmanager
+def get_db(path: str | Path | None = None) -> Generator[sqlite3.Connection, None, None]:
+    """上下文管理器,自动关闭连接。替代手动 try/finally 模式。"""
+    conn = get_conn(path)
+    try:
+        yield conn
+    finally:
+        conn.close()
+
+
+# 增量迁移:老库补列(SQLite 无 IF NOT EXISTS 列语法,靠异常忽略)
+MIGRATIONS = (
+    "ALTER TABLE trade_suggestions ADD COLUMN compliance_json TEXT",
+    # 缓存键归一:DeepSeek 曾以 "deepseek:deepseek-chat" 落库,而查询键是裸 model_id,
+    # 1762 条缓存全部失配(审计实测)。UPDATE 幂等:老库一次转正,新库无行可改。
+    "UPDATE llm_scores SET model='deepseek-chat' WHERE model='deepseek:deepseek-chat'",
+    # 建议单去重:旧插入非幂等,同建议曾重复 5 条(审计实测库里 600900×5)。
+    # 每组 (code,direction,valid_until,status) 只留最新一条;DELETE 幂等。
+    "DELETE FROM trade_suggestions WHERE rowid NOT IN (SELECT MAX(rowid) FROM trade_suggestions GROUP BY code, direction, valid_until, status)",
+)
+
+
+def init_db(path: str | Path | None = None) -> None:
+    with get_db(path) as conn:
+        conn.executescript(SCHEMA)
+        for mig in MIGRATIONS:
+            try:
+                conn.execute(mig)
+            except sqlite3.OperationalError as e:
+                if "duplicate column" not in str(e):
+                    raise  # DB locked 等真实错误不能当"列已存在"吞掉
+                pass
+        conn.commit()
+
+
+if __name__ == "__main__":
+    init_db()
+    print(f"数据库初始化完成: {db_path()}")

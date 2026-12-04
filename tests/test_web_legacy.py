@@ -1,1 +1,355 @@
-IiIiMjAyNi0wOS0xOCBXZWIg5bGC5a6h5p+l6YGX55WZ6aG5KEwxL0wyL0w1L0w2L0w3L0w4L0w5L0wxMC9MMTEp55qE5Zue5b2S5rWL6K+V44CCCgrnuqblrpoo5LiOIHRlc3RfaGFyZGVuaW5nIOS4gOiHtCk66K+75o6l5Y+j5Y+v5Lul5omT55yf5a6e5bqTLOWGmei3r+W+hOS4gOW+i+S4jeeisOecn+WunuW6kyDigJTigJQK5raJ5Y+K6JC95bqT55qE55So5L6L6KaB5LmI5oqKIHdlYiDlsYLnmoQgZ2V0X2RiIOaNouaIkOS4tOaXtuW6kyzopoHkuYjmnoTpgKDkvJrooqvlj4LmlbDmoKHpqozmjKHkvY/nmoQK6Z2e5rOV6K+35rGCKOagoemqjOWcqOWGmeW6k+S5i+WJjei/lOWbninjgIIKIiIiCgppbXBvcnQganNvbgppbXBvcnQgcmUKCmltcG9ydCBweXRlc3QKZnJvbSBmYXN0YXBpLnRlc3RjbGllbnQgaW1wb3J0IFRlc3RDbGllbnQKCmZyb20gbWluaV9hbGFkZGluIGltcG9ydCBkYiBhcyBkYl9tb2QKZnJvbSBtaW5pX2FsYWRkaW4uY29uZmlnIGltcG9ydCBsb2FkX2NvbmZpZwpmcm9tIG1pbmlfYWxhZGRpbi53ZWIubWFpbiBpbXBvcnQgYXBwCgpTRUxGID0gIjY4ODI1NiIgICAjIOiCoeelqOaxoOWGheagh+eahCjnrpflipvoiq/niYcpLOaooeadv+a4suafk+eUqOS+i+eahOS4u+inkgpQRUVSID0gIjY4ODA0MSIgICAjIOWQjOi1m+mBk+WPr+avlOWFrOWPuAoKIyDmqKHmnb/kvJrop6PlvJXnlKjliLDnmoTmmI7nu4bnu5PmnoQ657y65Lu75L2V5LiA5Liq6ZSuLEppbmphIOWcqOi/reS7oy/moLzlvI/ljJbml7blsLHmipsKIyBVbmRlZmluZWRFcnJvciDorqnmlbTpobXlj5ggNTAwLOiAjOeUqOS+i+imgeaWreiogOeahOaYr+i0ouWKoeWIl+S4juWPguiAg+S7tyzkuI3mmK/mqKHmnb/lrrnplJnjgIIKX0RFVEFJTF9LRVlTID0gKCJyZXZlbnVlX3lveSIsICJwcm9maXRfeW95IiwgImdyb3NzX21hcmdpbiIsCiAgICAgICAgICAgICAgICAicmRfaW50ZW5zaXR5IiwgIm9jZl90b19wcm9maXQiLCAiZGVidF9yYXRpbyIpCgoKZGVmIF9kZXRhaWwobGFzdF9jbG9zZTogZmxvYXQgfCBOb25lID0gTm9uZSkgLT4gZGljdDoKICAgIGQgPSB7CiAgICAgICAgImF2YWlsYWJsZSI6IHsiZnVuZGFtZW50YWwiOiBUcnVlLCAidGVjaG5pY2FsIjogVHJ1ZSwgInJpc2siOiBUcnVlLAogICAgICAgICAgICAgICAgICAgICAgInBvbGljeSI6IFRydWUsICJzZW50aW1lbnQiOiBUcnVlfSwKICAgICAgICAiZnVuZGFtZW50YWxfZGV0YWlsIjogeyJkZXRhaWwiOiB7azogeyJ2YWx1ZSI6IDEuMCwgInN1Yl9zY29yZSI6IDUwLjAsICJmaWxsZWQiOiBGYWxzZX0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb3IgayBpbiBfREVUQUlMX0tFWVN9fSwKICAgICAgICAidGVjaG5pY2FsX2RldGFpbCI6IHsiZGV0YWlsIjoge30sICJub3RlcyI6IFtdfSwKICAgICAgICAicmlza19kZXRhaWwiOiB7ImRldGFpbCI6IHt9LCAibm90ZXMiOiBbXX0sCiAgICAgICAgInBvbGljeV9kZXRhaWwiOiB7ImdhaW4iOiAwLCAibG9zcyI6IDAsICJoaXRzIjogW10sICJtZXRob2QiOiAiIn0sCiAgICAgICAgInNlbnRpbWVudF9kZXRhaWwiOiB7fSwKICAgICAgICAidXNlZF93ZWlnaHRzIjoge30sCiAgICB9CiAgICBpZiBsYXN0X2Nsb3NlIGlzIG5vdCBOb25lOgogICAgICAgIGRbImxhc3RfY2xvc2UiXSA9IGxhc3RfY2xvc2UKICAgIHJldHVybiBkCgoKX0hPTERJTkcgPSBqc29uLmR1bXBzKHsibGFiZWwiOiAi5Lit57q/IiwgInJlYXNvbiI6ICIiLCAiZHJpdmVycyI6IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgImV4aXRfcnVsZXMiOiBbXSwgInJldmlld19kYXlzIjogMjB9LCBlbnN1cmVfYXNjaWk9RmFsc2UpCgoKQHB5dGVzdC5maXh0dXJlCmRlZiB3ZWJfZGIodG1wX3BhdGgsIG1vbmtleXBhdGNoKToKICAgICIiIuW7uuS4gOS4quS4tOaXtuW6k+W5tuaKiiB3ZWIg5bGC55qEIGdldF9kYiDmjIfov4fljrso5riy5p+T57G755So5L6L5LiN5YaZ55yf5a6e5bqTKeOAgiIiIgogICAgcGF0aCA9IHRtcF9wYXRoIC8gIndlYi5kYiIKICAgIGRiX21vZC5pbml0X2RiKHBhdGgpCiAgICBtb25rZXlwYXRjaC5zZXRhdHRyKCJtaW5pX2FsYWRkaW4ud2ViLm1haW4uZ2V0X2RiIiwgbGFtYmRhOiBkYl9tb2QuZ2V0X2RiKHBhdGgpKQogICAgcmV0dXJuIHBhdGgKCgpkZWYgX2V4ZWMocGF0aCwgc3FsLCBwYXJhbXM9KCkpOgogICAgd2l0aCBkYl9tb2QuZ2V0X2RiKHBhdGgpIGFzIGNvbm46CiAgICAgICAgY29ubi5leGVjdXRlKHNxbCwgcGFyYW1zKQogICAgICAgIGNvbm4uY29tbWl0KCkKCgpkZWYgX3NlZWRfc3RvY2socGF0aCwgY29kZSwgbmFtZSwgc2VjdG9yKToKICAgIF9leGVjKHBhdGgsICJJTlNFUlQgT1IgUkVQTEFDRSBJTlRPIHN0b2Nrcyhjb2RlLG5hbWUsc2VjdG9yKSBWQUxVRVMoPyw/LD8pIiwKICAgICAgICAgIChjb2RlLCBuYW1lLCBzZWN0b3IpKQoKCmRlZiBfc2VlZF9zY29yZShwYXRoLCBjb2RlLCB0cmFkZV9kYXRlLCBkZXRhaWwsIGNvbXBvc2l0ZT03MC4wLCBzaWduYWw9IuinguWvnyIpOgogICAgX2V4ZWMocGF0aCwgIklOU0VSVCBPUiBSRVBMQUNFIElOVE8gc2NvcmVzKGNvZGUsdHJhZGVfZGF0ZSxmdW5kYW1lbnRhbCxwb2xpY3ksc2VudGltZW50LCIKICAgICAgICAgICAgICAgICJ0ZWNobmljYWwscmlzayxjb21wb3NpdGUsc2lnbmFsLGhvbGRpbmdfYWR2aWNlLGRldGFpbF9qc29uKSAiCiAgICAgICAgICAgICAgICAiVkFMVUVTKD8sPyw/LD8sPyw/LD8sPyw/LD8sPykiLAogICAgICAgICAgKGNvZGUsIHRyYWRlX2RhdGUsIDcwLCA2MCwgNTAsIDY1LCA4MCwgY29tcG9zaXRlLCBzaWduYWwsIF9IT0xESU5HLAogICAgICAgICAgIGpzb24uZHVtcHMoZGV0YWlsLCBlbnN1cmVfYXNjaWk9RmFsc2UpKSkKCgpkZWYgX3NlZWRfcXVvdGUocGF0aCwgY29kZSwgdHJhZGVfZGF0ZSwgY2xvc2UsIGFtb3VudD0xZTgpOgogICAgX2V4ZWMocGF0aCwgIklOU0VSVCBPUiBSRVBMQUNFIElOVE8gZGFpbHlfcXVvdGVzKGNvZGUsdHJhZGVfZGF0ZSxvcGVuLGhpZ2gsbG93LGNsb3NlLCIKICAgICAgICAgICAgICAgICJ2b2x1bWUsYW1vdW50KSBWQUxVRVMoPyw/LD8sPyw/LD8sPyw/KSIsCiAgICAgICAgICAoY29kZSwgdHJhZGVfZGF0ZSwgY2xvc2UsIGNsb3NlLCBjbG9zZSwgY2xvc2UsIDEwMDAsIGFtb3VudCkpCgoKZGVmIF9zZWVkX2ZpbmFuY2lhbHMocGF0aCwgY29kZSwgKiprdyk6CiAgICBjb2xzID0gWyJjb2RlIiwgInJlcG9ydF9kYXRlIiwgKl9ERVRBSUxfS0VZU1s6LTFdLCAiZGVidF9yYXRpbyIsICJyb2UiXQogICAgdmFscyA9IFtjb2RlLCBrdy5wb3AoInJlcG9ydF9kYXRlIiwgIjIwMjYtMDYtMzAiKSwKICAgICAgICAgICAgKihrd1trXSBmb3IgayBpbiBfREVUQUlMX0tFWVNbOi0xXSksIGt3WyJkZWJ0X3JhdGlvIl0sIGt3WyJyb2UiXV0KICAgIF9leGVjKHBhdGgsIGYiSU5TRVJUIE9SIFJFUExBQ0UgSU5UTyBmaW5hbmNpYWxzKHsnLCcuam9pbihjb2xzKX0pICIKICAgICAgICAgICAgICAgIGYiVkFMVUVTKHsnLCcuam9pbignPycgKiBsZW4oY29scykpfSkiLCB2YWxzKQoKCmRlZiBfcm93X2ZvcihodG1sOiBzdHIsIGNvZGU6IHN0cikgLT4gc3RyOgogICAgIiIi5LuO5riy5p+T57uT5p6c6YeM5Y+W5Ye65ZCr6K+l6IKh56Wo6ZO+5o6l55qE6YKj5LiA6KGMKDx0cj4p44CCIiIiCiAgICBmb3Igcm93IGluIGh0bWwuc3BsaXQoIjx0ciIpOgogICAgICAgIGlmIGYnaHJlZj0iL3N0b2NrL3tjb2RlfSInIGluIHJvdzoKICAgICAgICAgICAgcmV0dXJuIHJvdwogICAgcmV0dXJuICIiCgoKIyDigJTigJTigJQgTDEvTTM65Y+v5q+U5YWs5Y+46KGo6YeMIuW9k+WJjeiCoeelqCLooYznmoTotKLliqHliJcg4oCU4oCU4oCUCgpjbGFzcyBUZXN0Q29tcHNDdXJyZW50U3RvY2tSb3c6CiAgICBkZWYgdGVzdF9zZWxmX3Jvd19zaG93c19maW5hbmNpYWxzKHNlbGYsIHdlYl9kYik6CiAgICAgICAgIiIicGVlcl9jb2RlcyDlt7LmjpLpmaToh6rlt7Es6LSi5Yqh5p+l6K+i5LiN5oqK6Ieq5bex5bm26L+b5Y675pe25pW06KGM5oGS5Li6ICLigJQi44CCIiIiCiAgICAgICAgX3NlZWRfc3RvY2sod2ViX2RiLCBTRUxGLCAi5a+S5q2m57qqIiwgIueul+WKm+iKr+eJhyIpCiAgICAgICAgX3NlZWRfc3RvY2sod2ViX2RiLCBQRUVSLCAi5rW35YWJ5L+h5oGvIiwgIueul+WKm+iKr+eJhyIpCiAgICAgICAgX3NlZWRfc2NvcmUod2ViX2RiLCBTRUxGLCAiMjAyNi0wOS0xNyIsIF9kZXRhaWwoMTEwMC4wKSwgY29tcG9zaXRlPTY4LjApCiAgICAgICAgX3NlZWRfc2NvcmUod2ViX2RiLCBQRUVSLCAiMjAyNi0wOS0xNyIsIHt9LCBjb21wb3NpdGU9NjEuMCkKICAgICAgICBfc2VlZF9maW5hbmNpYWxzKHdlYl9kYiwgU0VMRiwgcmV2ZW51ZV95b3k9MTIuMzQsIHByb2ZpdF95b3k9NS42NywKICAgICAgICAgICAgICAgICAgICAgICAgIGdyb3NzX21hcmdpbj00MC41LCByZF9pbnRlbnNpdHk9OC43NSwgb2NmX3RvX3Byb2ZpdD0wLjksCiAgICAgICAgICAgICAgICAgICAgICAgICBkZWJ0X3JhdGlvPTI1LjUsIHJvZT0xNy4zMSkKICAgICAgICBfc2VlZF9xdW90ZSh3ZWJfZGIsIFNFTEYsICIyMDI2LTA5LTE3IiwgMTEwMC4wKQoKICAgICAgICBodG1sID0gVGVzdENsaWVudChhcHApLmdldChmIi9zdG9jay97U0VMRn0iKS50ZXh0CiAgICAgICAgcm93ID0gX3Jvd19mb3IoaHRtbCwgU0VMRikKICAgICAgICBhc3NlcnQgcm93LCAi5Y+v5q+U5YWs5Y+46KGo5bqU5YyF5ZCr5b2T5YmN6IKh56Wo6YKj5LiA6KGMIgogICAgICAgIGFzc2VydCAiKzEyLjMlIiBpbiByb3cgICAgICAgICAgIyDokKXmlLblop7pgJ8KICAgICAgICBhc3NlcnQgIjQwLjUlIiBpbiByb3cgICAgICAgICAgICMg5q+b5Yip546HCiAgICAgICAgYXNzZXJ0ICIxNy4zJSIgaW4gcm93ICAgICAgICAgICAjIFJPRQoKCiMg4oCU4oCU4oCUIEw1OuS5sOWFpeihqOWNleWPguiAg+S7t+WPluacgOaWsOaUtuebmCDigJTigJTigJQKCmNsYXNzIFRlc3RSZWZlcmVuY2VQcmljZToKICAgIGRlZiB0ZXN0X3VzZXNfbGF0ZXN0X2Nsb3NlX25vdF9zY29yZV9jbG9zZShzZWxmLCB3ZWJfZGIpOgogICAgICAgIF9zZWVkX3N0b2NrKHdlYl9kYiwgU0VMRiwgIuWvkuatpue6qiIsICLnrpflipvoiq/niYciKQogICAgICAgIF9zZWVkX3Njb3JlKHdlYl9kYiwgU0VMRiwgIjIwMjYtMDktMTYiLCBfZGV0YWlsKDg4LjApKQogICAgICAgIF9zZWVkX3F1b3RlKHdlYl9kYiwgU0VMRiwgIjIwMjYtMDktMTYiLCA4OC4wKQogICAgICAgIF9zZWVkX3F1b3RlKHdlYl9kYiwgU0VMRiwgIjIwMjYtMDktMTciLCA5OS41KQoKICAgICAgICBodG1sID0gVGVzdENsaWVudChhcHApLmdldChmIi9zdG9jay97U0VMRn0iKS50ZXh0CiAgICAgICAgYXNzZXJ0IHJlLnNlYXJjaChyJ2lkPSJ0cmFkZS1wcmljZSJbXj5dKnZhbHVlPSI5OVwuNTAiJywgaHRtbCksIFwKICAgICAgICAgICAgIuWPguiAg+S7t+W/hemhu+aYr+acgOaWsOaUtuebmCg5OS41MCks5LiN5piv6K+E5YiG5pe254K55pS255uYKDg4LjAwKSIKICAgICAgICBhc3NlcnQgIuacgOaWsOaUtuebmCIgaW4gaHRtbAogICAgICAgICMg6K+E5YiG5pe254K55pS255uY5LuN5bGV56S65Ye65p2l5YGa5a+55q+ULOW5tuagh+azqOW3sui/h+acnwogICAgICAgIGFzc2VydCAi6K+E5YiG5pe254K5KDIwMjYtMDktMTYp5pS255uY5Li6IDg4LjAwIiBpbiBodG1sCgoKIyDigJTigJTigJQgTDI66K+E5YiG5Y2h5pi+56S65LuK5pel5rao6LeM5bmFIOKAlOKAlOKAlAoKY2xhc3MgVGVzdENoYW5nZVBjdDoKICAgIGRlZiB0ZXN0X2luZGV4X2FuZF9zY3JlZW5lcl9yZW5kZXJfY2hhbmdlX3BjdChzZWxmLCB3ZWJfZGIpOgogICAgICAgIF9zZWVkX3N0b2NrKHdlYl9kYiwgU0VMRiwgIuWvkuatpue6qiIsICLnrpflipvoiq/niYciKQogICAgICAgIF9zZWVkX3Njb3JlKHdlYl9kYiwgU0VMRiwgIjIwMjYtMDktMTciLCBfZGV0YWlsKDExMC4wKSkKICAgICAgICBfc2VlZF9xdW90ZSh3ZWJfZGIsIFNFTEYsICIyMDI2LTA5LTE2IiwgMTAwLjApCiAgICAgICAgX3NlZWRfcXVvdGUod2ViX2RiLCBTRUxGLCAiMjAyNi0wOS0xNyIsIDExMC4wKQoKICAgICAgICBmb3IgdXJsIGluICgiLyIsICIvc2NyZWVuZXIiKToKICAgICAgICAgICAgaHRtbCA9IFRlc3RDbGllbnQoYXBwKS5nZXQodXJsKS50ZXh0CiAgICAgICAgICAgIGFzc2VydCAiwqUxMTAuMDAiIGluIGh0bWwsIGYie3VybH0g6K+E5YiG5Y2h5bqU5pi+56S65Lu35qC8IgogICAgICAgICAgICBhc3NlcnQgIisxMC4wMCUiIGluIGh0bWwsIGYie3VybH0g6K+E5YiG5Y2h5bqU5pi+56S65LuK5pel5rao6LeM5bmFIgoKCiMg4oCU4oCU4oCUIEw3L0w4OuepuuaAgSDigJTigJTigJQKCmRlZiBfZW1wdHlfbm90ZShyaXNrOiBkaWN0KSAtPiBkaWN0OgogICAgcmV0dXJuIHsKICAgICAgICAiZ2VuZXJhdGVkX2F0IjogIjIwMjYtMDktMTggMDg6MzAiLAogICAgICAgICJtYXJrZXQiOiB7ImluZGV4X25hbWUiOiAi5rKq5rexMzAwIiwgImluZGV4X2Nsb3NlIjogTm9uZSwgImluZGV4X25vdGUiOiAi5pWw5o2u5pqC57y6IiwKICAgICAgICAgICAgICAgICAgICJkYXRlIjogIjIwMjYtMDktMTgiLCAiaW5kZXhfZGlyZWN0aW9uIjogInVwIiwgImluZGV4X2NoYW5nZV9wY3QiOiAwLjB9LAogICAgICAgICJ0b3Bfc2lnbmFscyI6IFtdLCAic2lnbmFsX2NoYW5nZXMiOiBbXSwKICAgICAgICAiY2F0YWx5c3RzIjogeyJ1cGNvbWluZyI6IFtdLCAicmVjZW50IjogW119LAogICAgICAgICJyaXNrIjogcmlzaywKICAgICAgICAiZGlzY2xhaW1lciI6ICLmtYvor5UiLAogICAgfQoKCmNsYXNzIFRlc3RFbXB0eVN0YXRlczoKICAgIGRlZiB0ZXN0X3NlY3Rvcl9wYWdlX3Nob3dzX2hpbnRfd2hlbl9ub190aGVtZXMoc2VsZiwgbW9ua2V5cGF0Y2gpOgogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIoIm1pbmlfYWxhZGRpbi5yZXNlYXJjaC5zZWN0b3Jfb3ZlcnZpZXcuYnVpbGRfc2VjdG9yX292ZXJ2aWV3IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhbWJkYSBjZmc9Tm9uZTogeyJnZW5lcmF0ZWRfYXQiOiAiMjAyNi0wOS0xOCAwODozMCIsICJ0aGVtZXMiOiB7fX0pCiAgICAgICAgciA9IFRlc3RDbGllbnQoYXBwKS5nZXQoIi9zZWN0b3IiKQogICAgICAgIGFzc2VydCByLnN0YXR1c19jb2RlID09IDIwMAogICAgICAgIGFzc2VydCAi5pqC5peg6KGM5Lia5pWw5o2uIiBpbiByLnRleHQKCiAgICBkZWYgdGVzdF9tb3JuaW5nX25vdGVfdG9wX3RhYmxlX3Nob3dzX2hpbnRfd2hlbl9lbXB0eShzZWxmLCBtb25rZXlwYXRjaCk6CiAgICAgICAgbW9ua2V5cGF0Y2guc2V0YXR0cigibWluaV9hbGFkZGluLnJlc2VhcmNoLm1vcm5pbmdfbm90ZS5idWlsZF9tb3JuaW5nX25vdGUiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFtYmRhIGNmZz1Ob25lOiBfZW1wdHlfbm90ZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7InZhcl85NSI6IE5vbmUsICJjb25jZW50cmF0aW9uX2FsZXJ0cyI6IFtdLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAic3RvcF9sb3NzX2FsZXJ0cyI6IFtdLCAic3RyZXNzX3dvcnN0IjogTm9uZX0pKQogICAgICAgIHIgPSBUZXN0Q2xpZW50KGFwcCkuZ2V0KCIvbW9ybmluZy1ub3RlIikKICAgICAgICBhc3NlcnQgci5zdGF0dXNfY29kZSA9PSAyMDAKICAgICAgICBhc3NlcnQgIuaaguaXoOS/oeWPtyIgaW4gci50ZXh0CgoKIyDigJTigJTigJQgTDk6R0VUIOmhtemdouS4jeWGmeW6kyDigJTigJTigJQKCmRlZiBfY291bnQocGF0aCwgdGFibGU6IHN0cikgLT4gaW50OgogICAgd2l0aCBkYl9tb2QuZ2V0X2RiKHBhdGgpIGFzIGNvbm46CiAgICAgICAgcmV0dXJuIGNvbm4uZXhlY3V0ZShmIlNFTEVDVCBDT1VOVCgqKSBGUk9NIHt0YWJsZX0iKS5mZXRjaG9uZSgpWzBdCgoKY2xhc3MgVGVzdFNuYXBzaG90UGVyc2lzdEZsYWc6CiAgICBkZWYgdGVzdF9wZXJzaXN0X2ZsYWdfY29udHJvbHNfd3JpdGUoc2VsZiwgdG1wX3BhdGgsIG1vbmtleXBhdGNoKToKICAgICAgICAiIiJwZXJzaXN0PUZhbHNlIOWPqueul+S4jeiQveW6kyjkuI3lu7rooajjgIHkuI0gSU5TRVJUKTtwZXJzaXN0PVRydWUg5LuN54Wn5bi455WZ55eV44CCIiIiCiAgICAgICAgZnJvbSBtaW5pX2FsYWRkaW4ucmlzayBpbXBvcnQgcG9ydGZvbGlvIGFzIHJwCgogICAgICAgIGRiZmlsZSA9IHRtcF9wYXRoIC8gInJpc2suZGIiCiAgICAgICAgZGJfbW9kLmluaXRfZGIoZGJmaWxlKQogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIocnAsICJnZXRfZGIiLCBsYW1iZGEgcGF0aD1Ob25lOiBkYl9tb2QuZ2V0X2RiKGRiZmlsZSkpCgogICAgICAgIGRlZiBfYm9vbSgpOgogICAgICAgICAgICByYWlzZSBBc3NlcnRpb25FcnJvcigicGVyc2lzdD1GYWxzZSDkuI3lupTosIPnlKggaW5pdF9kYigpIikKCiAgICAgICAgbW9ua2V5cGF0Y2guc2V0YXR0cihycCwgImluaXRfZGIiLCBfYm9vbSkKICAgICAgICBzbmFwID0gcnAuYnVpbGRfc25hcHNob3QobG9hZF9jb25maWcoKSwgcGVyc2lzdD1GYWxzZSkKICAgICAgICBhc3NlcnQgc25hcFsic25hcF9kYXRlIl0KICAgICAgICBhc3NlcnQgX2NvdW50KGRiZmlsZSwgInJpc2tfc25hcHNob3RzIikgPT0gMAoKICAgICAgICBtb25rZXlwYXRjaC5zZXRhdHRyKHJwLCAiaW5pdF9kYiIsIGxhbWJkYTogZGJfbW9kLmluaXRfZGIoZGJmaWxlKSkKICAgICAgICBycC5idWlsZF9zbmFwc2hvdChsb2FkX2NvbmZpZygpLCBwZXJzaXN0PVRydWUpICAgIyDmtYHmsLTnur/lj6PlvoQKICAgICAgICBhc3NlcnQgX2NvdW50KGRiZmlsZSwgInJpc2tfc25hcHNob3RzIikgPT0gMQoKICAgIGRlZiB0ZXN0X3Jpc2tfcGFnZV9hc2tzX2Zvcl9ub19wZXJzaXN0KHNlbGYsIG1vbmtleXBhdGNoKToKICAgICAgICBmcm9tIG1pbmlfYWxhZGRpbi5yaXNrIGltcG9ydCBwb3J0Zm9saW8gYXMgcnAKCiAgICAgICAgc2VlbiA9IHt9CgogICAgICAgIGRlZiBzcHkoY2ZnPU5vbmUsIHBlcnNpc3Q9VHJ1ZSk6CiAgICAgICAgICAgIHNlZW5bInBlcnNpc3QiXSA9IHBlcnNpc3QKICAgICAgICAgICAgcmV0dXJuIE5vbmUgICAjIOmhtemdouaKiiBOb25lIOW9kyLlv6vnhafmmoLkuI3lj6/nlKgi5riy5p+TLOS7jeaYryAyMDAKCiAgICAgICAgbW9ua2V5cGF0Y2guc2V0YXR0cihycCwgImJ1aWxkX3NuYXBzaG90Iiwgc3B5KQogICAgICAgIHIgPSBUZXN0Q2xpZW50KGFwcCkuZ2V0KCIvcmlzayIpCiAgICAgICAgYXNzZXJ0IHIuc3RhdHVzX2NvZGUgPT0gMjAwCiAgICAgICAgYXNzZXJ0IHNlZW5bInBlcnNpc3QiXSBpcyBGYWxzZQoKICAgIGRlZiB0ZXN0X21vcm5pbmdfbm90ZV9yb3V0ZV9zdXBwcmVzc2VzX3BlcnNpc3Qoc2VsZiwgbW9ua2V5cGF0Y2gpOgogICAgICAgICIiIuaZqOaKpeeahCAvbW9ybmluZy1ub3RlIOS5n+i1sOWPquivu+WPo+W+hDrlv6vnhaflnKggcmVzZWFyY2gg5bGC5YaF6YOo6LCD55SoLOaLv+S4jeWIsOWPguaVsOOAgiIiIgogICAgICAgIGZyb20gbWluaV9hbGFkZGluLnJlc2VhcmNoIGltcG9ydCBtb3JuaW5nX25vdGUgYXMgbW4KICAgICAgICBmcm9tIG1pbmlfYWxhZGRpbi5yaXNrIGltcG9ydCBwb3J0Zm9saW8gYXMgcnAKCiAgICAgICAgc2VlbiA9IHt9CgogICAgICAgIGRlZiBzcHkoY2ZnPU5vbmUsIHBlcnNpc3Q9VHJ1ZSk6CiAgICAgICAgICAgIHNlZW5bImVmZmVjdGl2ZSJdID0gcGVyc2lzdCBhbmQgbm90IHJwLl9zdXBwcmVzc19wZXJzaXN0LmdldCgpCiAgICAgICAgICAgIHJldHVybiBOb25lCgogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIocnAsICJidWlsZF9zbmFwc2hvdCIsIHNweSkKICAgICAgICAjIOWPquabv+i6q+aOieaZqOaKpeeahOaVsOaNrue7hOijhSzpo47pmanmkZjopoHnlKjnnJ/lrp7nmoQo5a6D5bCx5piv5YaF6YOo6LCDIGJ1aWxkX3NuYXBzaG90IOeahOmCo+WkhCkKICAgICAgICBtb25rZXlwYXRjaC5zZXRhdHRyKG1uLCAiYnVpbGRfbW9ybmluZ19ub3RlIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhbWJkYSBjZmc9Tm9uZTogX2VtcHR5X25vdGUobW4uX3Jpc2tfc3VtbWFyeShjZmcgb3IgbG9hZF9jb25maWcoKSkpKQogICAgICAgIHIgPSBUZXN0Q2xpZW50KGFwcCkuZ2V0KCIvbW9ybmluZy1ub3RlIikKICAgICAgICBhc3NlcnQgci5zdGF0dXNfY29kZSA9PSAyMDAKICAgICAgICBhc3NlcnQgc2VlblsiZWZmZWN0aXZlIl0gaXMgRmFsc2UKCiAgICBkZWYgdGVzdF9ub19wZXJzaXN0X3Njb3BlX2lzX3Njb3BlZChzZWxmLCBtb25rZXlwYXRjaCk6CiAgICAgICAgIiIibm9fcGVyc2lzdCgpIOWPquS9nOeUqOS6jiB3aXRoIOWdlzrmtYHmsLTnur/lj6PlvoQo6buY6K6kKeS7jeimgeiQveW6k+OAgiIiIgogICAgICAgIGZyb20gbWluaV9hbGFkZGluLnJpc2sgaW1wb3J0IHBvcnRmb2xpbyBhcyBycAoKICAgICAgICBzZWVuID0gW10KCiAgICAgICAgZGVmIHNweShjZmc9Tm9uZSwgcGVyc2lzdD1UcnVlKToKICAgICAgICAgICAgc2Vlbi5hcHBlbmQocGVyc2lzdCBhbmQgbm90IHJwLl9zdXBwcmVzc19wZXJzaXN0LmdldCgpKQogICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgICAgICBtb25rZXlwYXRjaC5zZXRhdHRyKHJwLCAiYnVpbGRfc25hcHNob3QiLCBzcHkpCiAgICAgICAgZnJvbSBtaW5pX2FsYWRkaW4ucmVzZWFyY2gubW9ybmluZ19ub3RlIGltcG9ydCBfcmlza19zdW1tYXJ5CiAgICAgICAgd2l0aCBycC5ub19wZXJzaXN0KCk6CiAgICAgICAgICAgIF9yaXNrX3N1bW1hcnkobG9hZF9jb25maWcoKSkKICAgICAgICBfcmlza19zdW1tYXJ5KGxvYWRfY29uZmlnKCkpCiAgICAgICAgYXNzZXJ0IHNlZW4gPT0gW0ZhbHNlLCBUcnVlXQoKCmNsYXNzIFRlc3RTbmFwc2hvdE5vdGVXb3JkaW5nOgogICAgZGVmIHRlc3Rfbm90ZV9zYXlzX3ZpcnR1YWxfcG9ydGZvbGlvKHNlbGYsIHRtcF9wYXRoLCBtb25rZXlwYXRjaCk6CiAgICAgICAgIiIicG9zaXRpb25zIOihqOaYr+iZmuaLn+e7hOWQiOeahOaMgeS7kyzlj6PlvoTmlofmoYjkuI3og73lhpki5a6e6ZmF5oyB5LuTIihMMSnjgIIiIiIKICAgICAgICBmcm9tIG1pbmlfYWxhZGRpbi5yaXNrIGltcG9ydCBwb3J0Zm9saW8gYXMgcnAKCiAgICAgICAgZGJmaWxlID0gdG1wX3BhdGggLyAicmlzazIuZGIiCiAgICAgICAgZGJfbW9kLmluaXRfZGIoZGJmaWxlKQogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIocnAsICJnZXRfZGIiLCBsYW1iZGEgcGF0aD1Ob25lOiBkYl9tb2QuZ2V0X2RiKGRiZmlsZSkpCiAgICAgICAgbW9ua2V5cGF0Y2guc2V0YXR0cihycCwgImluaXRfZGIiLCBsYW1iZGE6IGRiX21vZC5pbml0X2RiKGRiZmlsZSkpCiAgICAgICAgX2V4ZWMoZGJmaWxlLCAiSU5TRVJUIElOVE8gcG9zaXRpb25zKGNvZGUsc2hhcmVzLGF2Z19jb3N0LG9wZW5lZF9hdCkgVkFMVUVTKD8sPyw/LD8pIiwKICAgICAgICAgICAgICAoU0VMRiwgMTAwLCAxMDAwLjAsICIyMDI2LTA5LTAxIikpCiAgICAgICAgX3NlZWRfcXVvdGUoZGJmaWxlLCBTRUxGLCAiMjAyNi0wOS0xNyIsIDExMDAuMCkKCiAgICAgICAgc25hcCA9IHJwLmJ1aWxkX3NuYXBzaG90KGxvYWRfY29uZmlnKCksIHBlcnNpc3Q9RmFsc2UpCiAgICAgICAgYXNzZXJ0IHNuYXBbInNpbXVsYXRlZCJdIGlzIEZhbHNlCiAgICAgICAgYXNzZXJ0IHNuYXBbIm5vdGUiXSA9PSAi6Jma5ouf57uE5ZCI5oyB5LuTIDEg5Y+qIgoKCiMg4oCU4oCU4oCUIEwxMDovYXBpL3Njb3JlcyDpu5jorqTkuI3luKYgZGV0YWlsX2pzb24g5Y6f5aeL5LiyIOKAlOKAlOKAlAoKY2xhc3MgVGVzdEFwaVNjb3Jlc1BheWxvYWQ6CiAgICBkZWYgdGVzdF9yYXdfZmxhZyhzZWxmKToKICAgICAgICBjID0gVGVzdENsaWVudChhcHApCiAgICAgICAgcGxhaW4gPSBjLmdldCgiL2FwaS9zY29yZXMiKS5qc29uKCkKICAgICAgICByYXcgPSBjLmdldCgiL2FwaS9zY29yZXM/cmF3PTEiKS5qc29uKCkKICAgICAgICBpZiBub3QgcGxhaW46ICAgICAgIyDlupPph4zmsqHmnInor4TliIbml7bovb3ojbfkuLrnqbos5peg5LuO5pat6KiACiAgICAgICAgICAgIHB5dGVzdC5za2lwKCLnnJ/lrp7lupPmmoLml6Dor4TliIbmlbDmja4iKQogICAgICAgIGFzc2VydCBhbGwoImRldGFpbF9qc29uIiBub3QgaW4gcyBmb3IgcyBpbiBwbGFpbikKICAgICAgICBhc3NlcnQgYWxsKCJkZXRhaWwiIGluIHMgZm9yIHMgaW4gcGxhaW4pICAgICAgICAgICMg6Kej5p6Q5ZCO55qE5piO57uG5LuN5ZyoCiAgICAgICAgYXNzZXJ0IGFsbCgiZGV0YWlsX2pzb24iIGluIHMgZm9yIHMgaW4gcmF3KSAgICAgICAjID9yYXc9MSDmiY3luKbljp/lp4vkuLIKCgojIOKAlOKAlOKAlCBMMTE6dGhlc2lzIOaOpeWPo+eahCBIVFRQIOivreS5iSDigJTigJTigJQKCmNsYXNzIFRlc3RUaGVzaXNBcGlTZW1hbnRpY3M6CiAgICBkZWYgdGVzdF9taXNzaW5nX3RoZXNpc19pc180MDQoc2VsZik6CiAgICAgICAgciA9IFRlc3RDbGllbnQoYXBwKS5nZXQoIi9hcGkvdGhlc2lzLzk5OTk5OSIpCiAgICAgICAgYXNzZXJ0IHIuc3RhdHVzX2NvZGUgPT0gNDA0CgogICAgZGVmIHRlc3RfaW52YWxpZF9wYXJhbXNfaXNfNDAwKHNlbGYpOgogICAgICAgIHIgPSBUZXN0Q2xpZW50KGFwcCkucG9zdCgiL2FwaS90aGVzaXMvY3JlYXRlIiwganNvbj17fSkKICAgICAgICBhc3NlcnQgci5zdGF0dXNfY29kZSA9PSA0MDAKICAgICAgICBhc3NlcnQgIuWPguaVsOaXoOaViCIgaW4gc3RyKHIuanNvbigpLmdldCgiZGV0YWlsIiwgIiIpKQoKCiMg4oCU4oCU4oCUIEw2OuaMgeS7k+mhteadg+ebiuabsue6vyDigJTigJTigJQKCmNsYXNzIFRlc3RQb3J0Zm9saW9FcXVpdHlDdXJ2ZToKICAgIGRlZiB0ZXN0X2N1cnZlX3VzZXNfdG90YWxfZXF1aXR5X2FuZF9mdWxsX3RyYWRlcyhzZWxmLCBtb25rZXlwYXRjaCk6CiAgICAgICAgZnJvbSBtaW5pX2FsYWRkaW4uZXhlY3V0aW9uIGltcG9ydCB2aXJ0dWFsX3BvcnRmb2xpbyBhcyB2cAoKICAgICAgICBzZWVuID0ge30KCiAgICAgICAgZGVmIGZha2VfcG9zaXRpb25zKCk6CiAgICAgICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICAgICAicG9zaXRpb25zIjogW10sCiAgICAgICAgICAgICAgICAiYWNjb3VudCI6IHsiaW5pdGlhbF9jYXBpdGFsIjogMTAwMDAwMC4wLCAiY2FzaCI6IDQwMDAwMC4wfSwKICAgICAgICAgICAgICAgICJzdW1tYXJ5IjogeyJpbml0aWFsX2NhcGl0YWwiOiAxMDAwMDAwLjAsICJjYXNoIjogNDAwMDAwLjAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAidG90YWxfY29zdCI6IDAuMCwgInRvdGFsX21hcmtldF92YWx1ZSI6IDgzNDU2Ny4wLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgInRvdGFsX2Fzc2V0cyI6IDEyMzQ1NjcuMCwgInRvdGFsX3BubCI6IDAuMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ0b3RhbF9wbmxfcGN0IjogMC4wLCAicG9zaXRpb25fY291bnQiOiAwfSwKICAgICAgICAgICAgfQoKICAgICAgICBkZWYgZmFrZV90cmFkZXMoY29kZT1Ob25lLCBsaW1pdD01MCk6CiAgICAgICAgICAgIHNlZW5bImxpbWl0Il0gPSBsaW1pdAogICAgICAgICAgICByZXR1cm4gWwogICAgICAgICAgICAgICAgeyJjb2RlIjogU0VMRiwgIm5hbWUiOiAi5a+S5q2m57qqIiwgImRpcmVjdGlvbiI6ICJidXkiLCAicHJpY2UiOiAxMDAuMCwKICAgICAgICAgICAgICAgICAic2hhcmVzIjogMTAwLCAiYW1vdW50IjogMTAwMDAuMCwgImNvbW1pc3Npb24iOiA1LjAsCiAgICAgICAgICAgICAgICAgInRyYWRlX2RhdGUiOiAiMjAyNi0wOS0xNiIsICJub3RlIjogIiJ9LAogICAgICAgICAgICAgICAgeyJjb2RlIjogU0VMRiwgIm5hbWUiOiAi5a+S5q2m57qqIiwgImRpcmVjdGlvbiI6ICJzZWxsIiwgInByaWNlIjogMTEwLjAsCiAgICAgICAgICAgICAgICAgInNoYXJlcyI6IDEwMCwgImFtb3VudCI6IDExMDAwLjAsICJjb21taXNzaW9uIjogNS4wLAogICAgICAgICAgICAgICAgICJ0cmFkZV9kYXRlIjogIjIwMjYtMDktMTciLCAibm90ZSI6ICIifSwKICAgICAgICAgICAgXQoKICAgICAgICBtb25rZXlwYXRjaC5zZXRhdHRyKHZwLCAiZ2V0X3Bvc2l0aW9ucyIsIGZha2VfcG9zaXRpb25zKQogICAgICAgIG1vbmtleXBhdGNoLnNldGF0dHIodnAsICJ0cmFkZV9oaXN0b3J5IiwgZmFrZV90cmFkZXMpCgogICAgICAgIHIgPSBUZXN0Q2xpZW50KGFwcCkuZ2V0KCIvcG9ydGZvbGlvIikKICAgICAgICBhc3NlcnQgci5zdGF0dXNfY29kZSA9PSAyMDAKICAgICAgICBhc3NlcnQgc2VlblsibGltaXQiXSA9PSA1MDAsICLmm7Lnur/opoHlhajph4/kuqTmmJPlm57mjqgs5LiN6IO95Y+q5Y+WIDUwIOeslCIKICAgICAgICBhc3NlcnQgIjEyMzQ1NjcuMCIgaW4gci50ZXh0LCAi5puy57q/5pyr54K55bqU5piv5oC75p2D55uKKOeOsOmHkSArIOaMgeS7k+W4guWAvCkiCiAgICAgICAgYXNzZXJ0ICIwLjAwMDUiIGluIHIudGV4dCwgIuWNluWHuuWIsOi0pumHkemineimgeaJoyAwLjA1JSDljbDoirHnqI4iCgoKIyDigJTigJTigJQg6L2u6K+i6K6kIHN0YWxlIOKAlOKAlOKAlAoKY2xhc3MgVGVzdFJlZnJlc2hQb2xsU3RhbGU6CiAgICBkZWYgdGVzdF9wb2xsX3VubG9ja3NfYnV0dG9uX29uX3N0YWxlKHNlbGYpOgogICAgICAgICIiIuWDteatuyg+NDUg5YiG6ZKfKeaXtuaMiemSruW/hemhu+aBouWkjeWPr+eUqOW5tue7p+e7rSAxMHMg6L2u6K+iLOWQpuWImeeUqOaIt+awuOi/nOeCueS4jeWKqOOAgiIiIgogICAgICAgIGh0bWwgPSBUZXN0Q2xpZW50KGFwcCkuZ2V0KCIvIikudGV4dAogICAgICAgIGFzc2VydCAic3Quc3RhbGUgPT09IHRydWUiIGluIGh0bWwKICAgICAgICBhc3NlcnQgIuS4iuasoei/kOihjOeWkeS8vOWDteatuyjotoXov4c0NeWIhumSnyks5Y+v6YeN5paw6Kem5Y+RIiBpbiBodG1sCiAgICAgICAgYXNzZXJ0ICJzZXRUaW1lb3V0KHBvbGwsIDEwMDAwKSIgaW4gaHRtbAo=
+"""2026-09-18 Web 层审查遗留项(L1/L2/L5/L6/L7/L8/L9/L10/L11)的回归测试。
+
+约定(与 test_hardening 一致):读接口可以打真实库,写路径一律不碰真实库 ——
+涉及落库的用例要么把 web 层的 get_db 换成临时库,要么构造会被参数校验挡住的
+非法请求(校验在写库之前返回)。
+"""
+
+import json
+import re
+
+import pytest
+from fastapi.testclient import TestClient
+
+from mini_aladdin import db as db_mod
+from mini_aladdin.config import load_config
+from mini_aladdin.web.main import app
+
+SELF = "688256"   # 股票池内标的(算力芯片),模板渲染用例的主角
+PEER = "688041"   # 同赛道可比公司
+
+# 模板会解引用到的明细结构:缺任何一个键,Jinja 在迭代/格式化时就抛
+# UndefinedError 让整页变 500,而用例要断言的是财务列与参考价,不是模板容错。
+_DETAIL_KEYS = ("revenue_yoy", "profit_yoy", "gross_margin",
+                "rd_intensity", "ocf_to_profit", "debt_ratio")
+
+
+def _detail(last_close: float | None = None) -> dict:
+    d = {
+        "available": {"fundamental": True, "technical": True, "risk": True,
+                      "policy": True, "sentiment": True},
+        "fundamental_detail": {"detail": {k: {"value": 1.0, "sub_score": 50.0, "filled": False}
+                                         for k in _DETAIL_KEYS}},
+        "technical_detail": {"detail": {}, "notes": []},
+        "risk_detail": {"detail": {}, "notes": []},
+        "policy_detail": {"gain": 0, "loss": 0, "hits": [], "method": ""},
+        "sentiment_detail": {},
+        "used_weights": {},
+    }
+    if last_close is not None:
+        d["last_close"] = last_close
+    return d
+
+
+_HOLDING = json.dumps({"label": "中线", "reason": "", "drivers": None,
+                       "exit_rules": [], "review_days": 20}, ensure_ascii=False)
+
+
+@pytest.fixture
+def web_db(tmp_path, monkeypatch):
+    """建一个临时库并把 web 层的 get_db 指过去(渲染类用例不写真实库)。"""
+    path = tmp_path / "web.db"
+    db_mod.init_db(path)
+    monkeypatch.setattr("mini_aladdin.web.main.get_db", lambda: db_mod.get_db(path))
+    return path
+
+
+def _exec(path, sql, params=()):
+    with db_mod.get_db(path) as conn:
+        conn.execute(sql, params)
+        conn.commit()
+
+
+def _seed_stock(path, code, name, sector):
+    _exec(path, "INSERT OR REPLACE INTO stocks(code,name,sector) VALUES(?,?,?)",
+          (code, name, sector))
+
+
+def _seed_score(path, code, trade_date, detail, composite=70.0, signal="观察"):
+    _exec(path, "INSERT OR REPLACE INTO scores(code,trade_date,fundamental,policy,sentiment,"
+                "technical,risk,composite,signal,holding_advice,detail_json) "
+                "VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+          (code, trade_date, 70, 60, 50, 65, 80, composite, signal, _HOLDING,
+           json.dumps(detail, ensure_ascii=False)))
+
+
+def _seed_quote(path, code, trade_date, close, amount=1e8):
+    _exec(path, "INSERT OR REPLACE INTO daily_quotes(code,trade_date,open,high,low,close,"
+                "volume,amount) VALUES(?,?,?,?,?,?,?,?)",
+          (code, trade_date, close, close, close, close, 1000, amount))
+
+
+def _seed_financials(path, code, **kw):
+    cols = ["code", "report_date", *_DETAIL_KEYS[:-1], "debt_ratio", "roe"]
+    vals = [code, kw.pop("report_date", "2026-06-30"),
+            *(kw[k] for k in _DETAIL_KEYS[:-1]), kw["debt_ratio"], kw["roe"]]
+    _exec(path, f"INSERT OR REPLACE INTO financials({','.join(cols)}) "
+                f"VALUES({','.join('?' * len(cols))})", vals)
+
+
+def _row_for(html: str, code: str) -> str:
+    """从渲染结果里取出含该股票链接的那一行(<tr>)。"""
+    for row in html.split("<tr"):
+        if f'href="/stock/{code}"' in row:
+            return row
+    return ""
+
+
+# ——— L1/M3:可比公司表里"当前股票"行的财务列 ———
+
+class TestCompsCurrentStockRow:
+    def test_self_row_shows_financials(self, web_db):
+        """peer_codes 已排除自己,财务查询不把自己并进去时整行恒为 "—"。"""
+        _seed_stock(web_db, SELF, "寒武纪", "算力芯片")
+        _seed_stock(web_db, PEER, "海光信息", "算力芯片")
+        _seed_score(web_db, SELF, "2026-09-17", _detail(1100.0), composite=68.0)
+        _seed_score(web_db, PEER, "2026-09-17", {}, composite=61.0)
+        _seed_financials(web_db, SELF, revenue_yoy=12.34, profit_yoy=5.67,
+                         gross_margin=40.5, rd_intensity=8.75, ocf_to_profit=0.9,
+                         debt_ratio=25.5, roe=17.31)
+        _seed_quote(web_db, SELF, "2026-09-17", 1100.0)
+
+        html = TestClient(app).get(f"/stock/{SELF}").text
+        row = _row_for(html, SELF)
+        assert row, "可比公司表应包含当前股票那一行"
+        assert "+12.3%" in row          # 营收增速
+        assert "40.5%" in row           # 毛利率
+        assert "17.3%" in row           # ROE
+
+
+# ——— L5:买入表单参考价取最新收盘 ———
+
+class TestReferencePrice:
+    def test_uses_latest_close_not_score_close(self, web_db):
+        _seed_stock(web_db, SELF, "寒武纪", "算力芯片")
+        _seed_score(web_db, SELF, "2026-09-16", _detail(88.0))
+        _seed_quote(web_db, SELF, "2026-09-16", 88.0)
+        _seed_quote(web_db, SELF, "2026-09-17", 99.5)
+
+        html = TestClient(app).get(f"/stock/{SELF}").text
+        assert re.search(r'id="trade-price"[^>]*value="99\.50"', html), \
+            "参考价必须是最新收盘(99.50),不是评分时点收盘(88.00)"
+        assert "最新收盘" in html
+        # 评分时点收盘仍展示出来做对比,并标注已过期
+        assert "评分时点(2026-09-16)收盘为 88.00" in html
+
+
+# ——— L2:评分卡显示今日涨跌幅 ———
+
+class TestChangePct:
+    def test_index_and_screener_render_change_pct(self, web_db):
+        _seed_stock(web_db, SELF, "寒武纪", "算力芯片")
+        _seed_score(web_db, SELF, "2026-09-17", _detail(110.0))
+        _seed_quote(web_db, SELF, "2026-09-16", 100.0)
+        _seed_quote(web_db, SELF, "2026-09-17", 110.0)
+
+        for url in ("/", "/screener"):
+            html = TestClient(app).get(url).text
+            assert "¥110.00" in html, f"{url} 评分卡应显示价格"
+            assert "+10.00%" in html, f"{url} 评分卡应显示今日涨跌幅"
+
+
+# ——— L7/L8:空态 ———
+
+def _empty_note(risk: dict) -> dict:
+    return {
+        "generated_at": "2026-09-18 08:30",
+        "market": {"index_name": "沪深300", "index_close": None, "index_note": "数据暂缺",
+                   "date": "2026-09-18", "index_direction": "up", "index_change_pct": 0.0},
+        "top_signals": [], "signal_changes": [],
+        "catalysts": {"upcoming": [], "recent": []},
+        "risk": risk,
+        "disclaimer": "测试",
+    }
+
+
+class TestEmptyStates:
+    def test_sector_page_shows_hint_when_no_themes(self, monkeypatch):
+        monkeypatch.setattr("mini_aladdin.research.sector_overview.build_sector_overview",
+                            lambda cfg=None: {"generated_at": "2026-09-18 08:30", "themes": {}})
+        r = TestClient(app).get("/sector")
+        assert r.status_code == 200
+        assert "暂无行业数据" in r.text
+
+    def test_morning_note_top_table_shows_hint_when_empty(self, monkeypatch):
+        monkeypatch.setattr("mini_aladdin.research.morning_note.build_morning_note",
+                            lambda cfg=None: _empty_note(
+                                {"var_95": None, "concentration_alerts": [],
+                                 "stop_loss_alerts": [], "stress_worst": None}))
+        r = TestClient(app).get("/morning-note")
+        assert r.status_code == 200
+        assert "暂无信号" in r.text
+
+
+# ——— L9:GET 页面不写库 ———
+
+def _count(path, table: str) -> int:
+    with db_mod.get_db(path) as conn:
+        return conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+
+
+class TestSnapshotPersistFlag:
+    def test_persist_flag_controls_write(self, tmp_path, monkeypatch):
+        """persist=False 只算不落库(不建表、不 INSERT);persist=True 仍照常留痕。"""
+        from mini_aladdin.risk import portfolio as rp
+
+        dbfile = tmp_path / "risk.db"
+        db_mod.init_db(dbfile)
+        monkeypatch.setattr(rp, "get_db", lambda path=None: db_mod.get_db(dbfile))
+
+        def _boom():
+            raise AssertionError("persist=False 不应调用 init_db()")
+
+        monkeypatch.setattr(rp, "init_db", _boom)
+        snap = rp.build_snapshot(load_config(), persist=False)
+        assert snap["snap_date"]
+        assert _count(dbfile, "risk_snapshots") == 0
+
+        monkeypatch.setattr(rp, "init_db", lambda: db_mod.init_db(dbfile))
+        rp.build_snapshot(load_config(), persist=True)   # 流水线口径
+        assert _count(dbfile, "risk_snapshots") == 1
+
+    def test_risk_page_asks_for_no_persist(self, monkeypatch):
+        from mini_aladdin.risk import portfolio as rp
+
+        seen = {}
+
+        def spy(cfg=None, persist=True):
+            seen["persist"] = persist
+            return None   # 页面把 None 当"快照暂不可用"渲染,仍是 200
+
+        monkeypatch.setattr(rp, "build_snapshot", spy)
+        r = TestClient(app).get("/risk")
+        assert r.status_code == 200
+        assert seen["persist"] is False
+
+    def test_morning_note_route_suppresses_persist(self, monkeypatch):
+        """晨报的 /morning-note 也走只读口径:快照在 research 层内部调用,拿不到参数。"""
+        from mini_aladdin.research import morning_note as mn
+        from mini_aladdin.risk import portfolio as rp
+
+        seen = {}
+
+        def spy(cfg=None, persist=True):
+            seen["effective"] = persist and not rp._suppress_persist.get()
+            return None
+
+        monkeypatch.setattr(rp, "build_snapshot", spy)
+        # 只替身掉晨报的数据组装,风险摘要用真实的(它就是内部调 build_snapshot 的那处)
+        monkeypatch.setattr(mn, "build_morning_note",
+                            lambda cfg=None: _empty_note(mn._risk_summary(cfg or load_config())))
+        r = TestClient(app).get("/morning-note")
+        assert r.status_code == 200
+        assert seen["effective"] is False
+
+    def test_no_persist_scope_is_scoped(self, monkeypatch):
+        """no_persist() 只作用于 with 块:流水线口径(默认)仍要落库。"""
+        from mini_aladdin.risk import portfolio as rp
+
+        seen = []
+
+        def spy(cfg=None, persist=True):
+            seen.append(persist and not rp._suppress_persist.get())
+            return None
+
+        monkeypatch.setattr(rp, "build_snapshot", spy)
+        from mini_aladdin.research.morning_note import _risk_summary
+        with rp.no_persist():
+            _risk_summary(load_config())
+        _risk_summary(load_config())
+        assert seen == [False, True]
+
+
+class TestSnapshotNoteWording:
+    def test_note_says_virtual_portfolio(self, tmp_path, monkeypatch):
+        """positions 表是虚拟组合的持仓,口径文案不能写"实际持仓"(L1)。"""
+        from mini_aladdin.risk import portfolio as rp
+
+        dbfile = tmp_path / "risk2.db"
+        db_mod.init_db(dbfile)
+        monkeypatch.setattr(rp, "get_db", lambda path=None: db_mod.get_db(dbfile))
+        monkeypatch.setattr(rp, "init_db", lambda: db_mod.init_db(dbfile))
+        _exec(dbfile, "INSERT INTO positions(code,shares,avg_cost,opened_at) VALUES(?,?,?,?)",
+              (SELF, 100, 1000.0, "2026-09-01"))
+        _seed_quote(dbfile, SELF, "2026-09-17", 1100.0)
+
+        snap = rp.build_snapshot(load_config(), persist=False)
+        assert snap["simulated"] is False
+        assert snap["note"] == "虚拟组合持仓 1 只"
+
+
+# ——— L10:/api/scores 默认不带 detail_json 原始串 ———
+
+class TestApiScoresPayload:
+    def test_raw_flag(self):
+        c = TestClient(app)
+        plain = c.get("/api/scores").json()
+        raw = c.get("/api/scores?raw=1").json()
+        if not plain:      # 库里没有评分时载荷为空,无从断言
+            pytest.skip("真实库暂无评分数据")
+        assert all("detail_json" not in s for s in plain)
+        assert all("detail" in s for s in plain)          # 解析后的明细仍在
+        assert all("detail_json" in s for s in raw)       # ?raw=1 才带原始串
+
+
+# ——— L11:thesis 接口的 HTTP 语义 ———
+
+class TestThesisApiSemantics:
+    def test_missing_thesis_is_404(self):
+        r = TestClient(app).get("/api/thesis/999999")
+        assert r.status_code == 404
+
+    def test_invalid_params_is_400(self):
+        r = TestClient(app).post("/api/thesis/create", json={})
+        assert r.status_code == 400
+        assert "参数无效" in str(r.json().get("detail", ""))
+
+
+# ——— L6:持仓页权益曲线 ———
+
+class TestPortfolioEquityCurve:
+    def test_curve_uses_total_equity_and_full_trades(self, monkeypatch):
+        from mini_aladdin.execution import virtual_portfolio as vp
+
+        seen = {}
+
+        def fake_positions():
+            return {
+                "positions": [],
+                "account": {"initial_capital": 1000000.0, "cash": 400000.0},
+                "summary": {"initial_capital": 1000000.0, "cash": 400000.0,
+                            "total_cost": 0.0, "total_market_value": 834567.0,
+                            "total_assets": 1234567.0, "total_pnl": 0.0,
+                            "total_pnl_pct": 0.0, "position_count": 0},
+            }
+
+        def fake_trades(code=None, limit=50):
+            seen["limit"] = limit
+            return [
+                {"code": SELF, "name": "寒武纪", "direction": "buy", "price": 100.0,
+                 "shares": 100, "amount": 10000.0, "commission": 5.0,
+                 "trade_date": "2026-09-16", "note": ""},
+                {"code": SELF, "name": "寒武纪", "direction": "sell", "price": 110.0,
+                 "shares": 100, "amount": 11000.0, "commission": 5.0,
+                 "trade_date": "2026-09-17", "note": ""},
+            ]
+
+        monkeypatch.setattr(vp, "get_positions", fake_positions)
+        monkeypatch.setattr(vp, "trade_history", fake_trades)
+
+        r = TestClient(app).get("/portfolio")
+        assert r.status_code == 200
+        assert seen["limit"] == 500, "曲线要全量交易回推,不能只取 50 笔"
+        assert "1234567.0" in r.text, "曲线末点应是总权益(现金 + 持仓市值)"
+        assert "0.0005" in r.text, "卖出到账金额要扣 0.05% 印花税"
+
+
+# ——— 轮询认 stale ———
+
+class TestRefreshPollStale:
+    def test_poll_unlocks_button_on_stale(self):
+        """僵死(>45 分钟)时按钮必须恢复可用并继续 10s 轮询,否则用户永远点不动。"""
+        html = TestClient(app).get("/").text
+        assert "st.stale === true" in html
+        assert "上次运行疑似僵死(超过45分钟),可重新触发" in html
+        assert "setTimeout(poll, 10000)" in html

@@ -1,1 +1,151 @@
-IiIi5Liq6IKh5paw6Ze75oqT5Y+WOkEg6IKh6LWw5Lic6LSi5Liq6IKh5paw6Ze75o6l5Y+jO+e+juiCoS/muK/ogqHotbDkuJzotKLotYTorq/mkJzntKIgQVBJIOeahOWFs+mUruivjeaQnOe0ogoo5pCc57Si5o6l5Y+j5LiO5Liq6IKh5o6l5Y+j5piv5LiN5ZCM5Z+f5ZCNLOacrOe9kee7nOWdh+WPr+iuv+mXrjvmuK/ogqHmjIkgbmV3c19rZXl3b3JkIOS4reaWh+WQjeaQnOe0oinjgIIKCuavj+iCoeavj+asoeaLieacgOaWsOe6pjEwMOadoShB6IKhKS8yMOadoSjnvo7ogqEv5riv6IKhKSzmjIkgKGNvZGUsIHRpdGxlLCBwdWJfZGF0ZSkg5Y676YeN5YWl5bqT44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IGxvZ2dpbmcKaW1wb3J0IHJlCmltcG9ydCB0aW1lCgppbXBvcnQgYWtzaGFyZSBhcyBhawppbXBvcnQgcmVxdWVzdHMKCmZyb20gLi5jb25maWcgaW1wb3J0IGxvYWRfY29uZmlnCmZyb20gLi5kYiBpbXBvcnQgZ2V0X2RiCmZyb20gLl9uZXQgaW1wb3J0IE5FV1NfVElNRU9VVCwgY2FsbF93aXRoX3RpbWVvdXQKCmxvZyA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9fbmFtZV9fKQoKCmRlZiBfZmV0Y2hfdXNfbmV3cyhrZXl3b3JkOiBzdHIsIG51bTogaW50ID0gMjApIC0+IGxpc3RbZGljdF06CiAgICAiIiLkuJzotKLotYTorq/mkJzntKIgQVBJLOaMieWFs+mUruivjeaQnOe+juiCoeS4quiCoeaWsOmXuyjkuK3mlofor63mlpkp44CCCgogICAg5paw5rWqIHJvbGwg5o6l5Y+j55qEIGs9IOWPguaVsOWunua1i+iiq+W/veeVpSjku7vkvZXor43ov5Tlm57lkIzkuIDmibnmu5rliqjmlrDpl7spLAogICAg5Lic6LSi5pCc57Si5o6l5Y+jKHNlYXJjaC1hcGktd2ViLmVhc3Rtb25leS5jb20p5piv55yf5YWz6ZSu6K+N5pCc57SiLAogICAg6L+U5Zue6LSi6IGU56S+L+Wkruinhui0oue7j+etiei0oue7j+WqkuS9k+agh+mimCvmraPmlocs6LSo6YeP5Y+v55So44CCCgogICAg6L+U5ZueIFt7dGl0bGUsIHB1Yl9kYXRlLCB1cmwsIHJhd190ZXh0fV3jgILlhbPplK7or43mmK/kuK3mloflkI0o5aaCIOiLseS8n+i+vinjgIIKICAgICIiIgogICAgcGFyYW0gPSB7CiAgICAgICAgInVpZCI6ICIiLCAia2V5d29yZCI6IGtleXdvcmQsICJ0eXBlIjogWyJjbXNBcnRpY2xlV2ViT2xkIl0sCiAgICAgICAgImNsaWVudCI6ICJ3ZWIiLCAiY2xpZW50VHlwZSI6ICJ3ZWIiLCAiY2xpZW50VmVyc2lvbiI6ICJjdXJyIiwKICAgICAgICAicGFyYW0iOiB7ImNtc0FydGljbGVXZWJPbGQiOiB7InNlYXJjaFNjb3BlIjogImRlZmF1bHQiLCAic29ydCI6ICJkZWZhdWx0IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgInBhZ2VJbmRleCI6IDEsICJwYWdlU2l6ZSI6IG51bSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgInByZVRhZyI6ICI8ZW0+IiwgInBvc3RUYWciOiAiPC9lbT4ifX0sCiAgICB9CiAgICByID0gY2FsbF93aXRoX3RpbWVvdXQoCiAgICAgICAgcmVxdWVzdHMuZ2V0LAogICAgICAgICJodHRwczovL3NlYXJjaC1hcGktd2ViLmVhc3Rtb25leS5jb20vc2VhcmNoL2pzb25wIiwKICAgICAgICBwYXJhbXM9eyJjYiI6ICJjYiIsICJwYXJhbSI6IGpzb24uZHVtcHMocGFyYW0sIGVuc3VyZV9hc2NpaT1GYWxzZSl9LAogICAgICAgIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogIk1vemlsbGEvNS4wIChNYWNpbnRvc2g7IEludGVsIE1hYyBPUyBYIDEwXzE1XzcpIn0sCiAgICAgICAgdGltZW91dD1ORVdTX1RJTUVPVVQsIHdoYXQ9ZiLnvo7ogqHmlrDpl7t7a2V5d29yZH0iKQogICAgci5yYWlzZV9mb3Jfc3RhdHVzKCkKICAgIG0gPSByZS5zZWFyY2gociJjYlwoKC4qKVwpIiwgci50ZXh0LCByZS5TKQogICAgZGF0YSA9IGpzb24ubG9hZHMobS5ncm91cCgxKSkgaWYgbSBlbHNlIHt9CiAgICBhcnRzID0gKGRhdGEuZ2V0KCJyZXN1bHQiKSBvciB7fSkuZ2V0KCJjbXNBcnRpY2xlV2ViT2xkIikgb3IgW10KICAgIGl0ZW1zID0gW10KICAgIGZvciBhIGluIGFydHM6CiAgICAgICAgdGl0bGUgPSByZS5zdWIociI8Lz9lbT4iLCAiIiwgc3RyKGEuZ2V0KCJ0aXRsZSIpIG9yICIiKSkuc3RyaXAoKQogICAgICAgIGlmIG5vdCB0aXRsZToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpdGVtcy5hcHBlbmQoewogICAgICAgICAgICAidGl0bGUiOiB0aXRsZSwKICAgICAgICAgICAgInB1Yl9kYXRlIjogKHN0cihhLmdldCgiZGF0ZSIpIG9yICIiKSlbOjEwXSwKICAgICAgICAgICAgInVybCI6IHN0cihhLmdldCgidXJsIikgb3IgIiIpLAogICAgICAgICAgICAicmF3X3RleHQiOiByZS5zdWIociI8Lz9lbT4iLCAiIiwgc3RyKGEuZ2V0KCJjb250ZW50Iikgb3IgIiIpKVs6MjAwMF0sCiAgICAgICAgfSkKICAgIHJldHVybiBpdGVtcwoKCmRlZiBzeW5jX3Bvb2xfbmV3cyhjZmc6IGRpY3QgfCBOb25lID0gTm9uZSkgLT4gZGljdFtzdHIsIGludF06CiAgICBjZmcgPSBjZmcgb3IgbG9hZF9jb25maWcoKQogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIHJlc3VsdDogZGljdFtzdHIsIGludF0gPSB7fQogICAgICAgIGZvciBzdG9jayBpbiBjZmdbInN0b2NrX3Bvb2wiXToKICAgICAgICAgICAgY29kZSA9IHN0b2NrWyJjb2RlIl0KICAgICAgICAgICAgaWYgc3RvY2suZ2V0KCJtYXJrZXQiKSBpbiAoInVzIiwgImhrIik6CiAgICAgICAgICAgICAgICByZXN1bHRbY29kZV0gPSBfc3luY191c19uZXdzKGNvbm4sIGNvZGUsIHN0b2NrLmdldCgibmV3c19rZXl3b3JkIiwgIiIpKQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgZGYgPSBjYWxsX3dpdGhfdGltZW91dChhay5zdG9ja19uZXdzX2VtLCBzeW1ib2w9Y29kZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZW91dD1ORVdTX1RJTUVPVVQsIHdoYXQ9ZiLkuKrogqHmlrDpl7t7Y29kZX0iKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMSAtIOWNleelqOWksei0peS4jemYu+aWrQogICAgICAgICAgICAgICAgbG9nLndhcm5pbmcoIuS4quiCoeaWsOmXu+aLieWPluWksei0pSAlczogJXMiLCBjb2RlLCBlKQogICAgICAgICAgICAgICAgcmVzdWx0W2NvZGVdID0gMAogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgIyDmibnph4/lj5bor6XogqHlt7LmnIkgKHRpdGxlLCBwdWJfZGF0ZSkg6ZuG5ZCILOWGheWtmOWIpOmHjeKAlOKAlAogICAgICAgICAgICAjIOavj+iCoSB+MTAwIOadoeaWsOmXuyzpgJDooYwgU0VMRUNUIDEg5pivIE4rMSDmn6Xor6Is5YWo5rGg5LiA5qyh5ZCM5q2l5pWw5Y2D5qyhIFNRTAogICAgICAgICAgICBleGlzdGluZyA9IHsoclsidGl0bGUiXSwgclsicHViX2RhdGUiXSkgZm9yIHIgaW4gY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgIlNFTEVDVCB0aXRsZSwgcHViX2RhdGUgRlJPTSBuZXdzX3NlbnRpbWVudCBXSEVSRSBjb2RlPT8iLCAoY29kZSwpCiAgICAgICAgICAgICkuZmV0Y2hhbGwoKX0KICAgICAgICAgICAgYWRkZWQgPSAwCiAgICAgICAgICAgIGZvciBfLCByb3cgaW4gZGYuaXRlcnJvd3MoKToKICAgICAgICAgICAgICAgIHRpdGxlID0gc3RyKHJvdy5nZXQoIuaWsOmXu+agh+mimCIsICIiKSkKICAgICAgICAgICAgICAgIHB1YiA9IHN0cihyb3cuZ2V0KCLlj5HluIPml7bpl7QiLCAiIikpWzoxMF0KICAgICAgICAgICAgICAgIGlmICh0aXRsZSwgcHViKSBpbiBleGlzdGluZzoKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgICAgICJJTlNFUlQgSU5UTyBuZXdzX3NlbnRpbWVudChjb2RlLCB0aXRsZSwgc291cmNlLCBwdWJfZGF0ZSwgdXJsLCByYXdfdGV4dCkgIgogICAgICAgICAgICAgICAgICAgICJWQUxVRVMoPyw/LD8sPyw/LD8pIiwKICAgICAgICAgICAgICAgICAgICAoY29kZSwgdGl0bGUsIHN0cihyb3cuZ2V0KCLmlofnq6DmnaXmupAiLCAiIikpLCBwdWIsCiAgICAgICAgICAgICAgICAgICAgIHN0cihyb3cuZ2V0KCLmlrDpl7vpk77mjqUiLCAiIikpLCBzdHIocm93LmdldCgi5paw6Ze75YaF5a65IiwgIiIpKVs6MjAwMF0pLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZXhpc3RpbmcuYWRkKCh0aXRsZSwgcHViKSkKICAgICAgICAgICAgICAgIGFkZGVkICs9IDEKICAgICAgICAgICAgY29ubi5jb21taXQoKQogICAgICAgICAgICByZXN1bHRbY29kZV0gPSBhZGRlZAogICAgICAgICAgICBsb2cuaW5mbygiJXMg5paw6Ze75YWl5bqTICVkIOadoSjmlrDlop4pIiwgY29kZSwgYWRkZWQpCiAgICByZXR1cm4gcmVzdWx0CgoKZGVmIF9zeW5jX3VzX25ld3MoY29ubiwgY29kZTogc3RyLCBrZXl3b3JkOiBzdHIpIC0+IGludDoKICAgICIiIue+juiCoTrkuJzotKLotYTorq/mkJzntKLlhbPplK7or43lhaXlupMs5Y676YeN6YC76L6R5LiOIEEg6IKh5LiA6Ie044CCCgogICAg56m657uT5p6c6YeN6K+V5LiA5qyhLOS4lOavj+iCoeS5i+mXtCBzbGVlcCzpgb/lhY0gMTAg5Y+q56Wo6L+e57ut6K+35rGC6Kem5Y+R6ZmQ5rWB44CCCiAgICAiIiIKICAgIGlmIG5vdCBrZXl3b3JkOgogICAgICAgIGxvZy53YXJuaW5nKCLnvo7ogqEv5riv6IKhICVzIOacqumFjee9riBuZXdzX2tleXdvcmQs6Lez6L+H5paw6Ze76YeH6ZuGIiwgY29kZSkKICAgICAgICByZXR1cm4gMAogICAgaXRlbXM6IGxpc3RbZGljdF0gPSBbXQogICAgdHJ5OgogICAgICAgIGl0ZW1zID0gX2ZldGNoX3VzX25ld3Moa2V5d29yZCkKICAgICAgICBpZiBub3QgaXRlbXM6CiAgICAgICAgICAgIHRpbWUuc2xlZXAoMikKICAgICAgICAgICAgaXRlbXMgPSBfZmV0Y2hfdXNfbmV3cyhrZXl3b3JkKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEgLSDljZXnpajlpLHotKXkuI3pmLvmlq0KICAgICAgICBsb2cud2FybmluZygi576O6IKh5paw6Ze75ouJ5Y+W5aSx6LSlICVzKCVzKTogJXMiLCBjb2RlLCBrZXl3b3JkLCBlKQogICAgICAgIHJldHVybiAwCiAgICB0aW1lLnNsZWVwKDAuNikgICMg6ZmQ5rWB5L+d5oqkOuS4pOWPquelqOS5i+mXtOeVmemXtOmalAogICAgZXhpc3RpbmcgPSB7KHJbInRpdGxlIl0sIHJbInB1Yl9kYXRlIl0pIGZvciByIGluIGNvbm4uZXhlY3V0ZSgKICAgICAgICAiU0VMRUNUIHRpdGxlLCBwdWJfZGF0ZSBGUk9NIG5ld3Nfc2VudGltZW50IFdIRVJFIGNvZGU9PyIsIChjb2RlLCkKICAgICkuZmV0Y2hhbGwoKX0KICAgIGFkZGVkID0gMAogICAgZm9yIGl0IGluIGl0ZW1zOgogICAgICAgIGlmIChpdFsidGl0bGUiXSwgaXRbInB1Yl9kYXRlIl0pIGluIGV4aXN0aW5nIG9yIG5vdCBpdFsicHViX2RhdGUiXToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBjb25uLmV4ZWN1dGUoCiAgICAgICAgICAgICJJTlNFUlQgSU5UTyBuZXdzX3NlbnRpbWVudChjb2RlLCB0aXRsZSwgc291cmNlLCBwdWJfZGF0ZSwgdXJsLCByYXdfdGV4dCkgIgogICAgICAgICAgICAiVkFMVUVTKD8sPyw/LD8sPyw/KSIsCiAgICAgICAgICAgIChjb2RlLCBpdFsidGl0bGUiXSwgIuS4nOi0oui1hOiuryIsIGl0WyJwdWJfZGF0ZSJdLCBpdFsidXJsIl0sIGl0WyJyYXdfdGV4dCJdKSwKICAgICAgICApCiAgICAgICAgZXhpc3RpbmcuYWRkKChpdFsidGl0bGUiXSwgaXRbInB1Yl9kYXRlIl0pKQogICAgICAgIGFkZGVkICs9IDEKICAgIGNvbm4uY29tbWl0KCkKICAgIGxvZy5pbmZvKCIlcyDnvo7ogqHmlrDpl7vlhaXlupMgJWQg5p2hKOaWsOWinizlhbPplK7or40gJXMpIiwgY29kZSwgYWRkZWQsIGtleXdvcmQpCiAgICByZXR1cm4gYWRkZWQKCgpkZWYgbG9hZF9uZXdzKGNvZGU6IHN0ciwgZGF5czogaW50ID0gMzApIC0+IGxpc3RbZGljdF06CiAgICBpbXBvcnQgZGF0ZXRpbWUgYXMgZHQKICAgIGN1dG9mZiA9IChkdC5kYXRlLnRvZGF5KCkgLSBkdC50aW1lZGVsdGEoZGF5cz1kYXlzKSkuaXNvZm9ybWF0KCkKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICByb3dzID0gY29ubi5leGVjdXRlKAogICAgICAgICAgICAiU0VMRUNUIGlkLCB0aXRsZSwgc291cmNlLCBwdWJfZGF0ZSwgcmF3X3RleHQgRlJPTSBuZXdzX3NlbnRpbWVudCAiCiAgICAgICAgICAgICJXSEVSRSBjb2RlPT8gQU5EIHB1Yl9kYXRlID49ID8gT1JERVIgQlkgcHViX2RhdGUgREVTQyIsCiAgICAgICAgICAgIChjb2RlLCBjdXRvZmYpLAogICAgICAgICkuZmV0Y2hhbGwoKQogICAgcmV0dXJuIFtkaWN0KHIpIGZvciByIGluIHJvd3NdCg==
+"""个股新闻抓取:A 股走东财个股新闻接口;美股/港股走东财资讯搜索 API 的关键词搜索
+(搜索接口与个股接口是不同域名,本网络均可访问;港股按 news_keyword 中文名搜索)。
+
+每股每次拉最新约100条(A股)/20条(美股/港股),按 (code, title, pub_date) 去重入库。
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+import re
+import time
+
+import akshare as ak
+import requests
+
+from ..config import load_config
+from ..db import get_db
+from ._net import NEWS_TIMEOUT, call_with_timeout
+
+log = logging.getLogger(__name__)
+
+
+def _fetch_us_news(keyword: str, num: int = 20) -> list[dict]:
+    """东财资讯搜索 API,按关键词搜美股个股新闻(中文语料)。
+
+    新浪 roll 接口的 k= 参数实测被忽略(任何词返回同一批滚动新闻),
+    东财搜索接口(search-api-web.eastmoney.com)是真关键词搜索,
+    返回财联社/央视财经等财经媒体标题+正文,质量可用。
+
+    返回 [{title, pub_date, url, raw_text}]。关键词是中文名(如 英伟达)。
+    """
+    param = {
+        "uid": "", "keyword": keyword, "type": ["cmsArticleWebOld"],
+        "client": "web", "clientType": "web", "clientVersion": "curr",
+        "param": {"cmsArticleWebOld": {"searchScope": "default", "sort": "default",
+                                       "pageIndex": 1, "pageSize": num,
+                                       "preTag": "<em>", "postTag": "</em>"}},
+    }
+    r = call_with_timeout(
+        requests.get,
+        "https://search-api-web.eastmoney.com/search/jsonp",
+        params={"cb": "cb", "param": json.dumps(param, ensure_ascii=False)},
+        headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"},
+        timeout=NEWS_TIMEOUT, what=f"美股新闻{keyword}")
+    r.raise_for_status()
+    m = re.search(r"cb\((.*)\)", r.text, re.S)
+    data = json.loads(m.group(1)) if m else {}
+    arts = (data.get("result") or {}).get("cmsArticleWebOld") or []
+    items = []
+    for a in arts:
+        title = re.sub(r"</?em>", "", str(a.get("title") or "")).strip()
+        if not title:
+            continue
+        items.append({
+            "title": title,
+            "pub_date": (str(a.get("date") or ""))[:10],
+            "url": str(a.get("url") or ""),
+            "raw_text": re.sub(r"</?em>", "", str(a.get("content") or ""))[:2000],
+        })
+    return items
+
+
+def sync_pool_news(cfg: dict | None = None) -> dict[str, int]:
+    cfg = cfg or load_config()
+    with get_db() as conn:
+        result: dict[str, int] = {}
+        for stock in cfg["stock_pool"]:
+            code = stock["code"]
+            if stock.get("market") in ("us", "hk"):
+                result[code] = _sync_us_news(conn, code, stock.get("news_keyword", ""))
+                continue
+            try:
+                df = call_with_timeout(ak.stock_news_em, symbol=code,
+                                       timeout=NEWS_TIMEOUT, what=f"个股新闻{code}")
+            except Exception as e:  # noqa: BLE001 - 单票失败不阻断
+                log.warning("个股新闻拉取失败 %s: %s", code, e)
+                result[code] = 0
+                continue
+            # 批量取该股已有 (title, pub_date) 集合,内存判重——
+            # 每股 ~100 条新闻,逐行 SELECT 1 是 N+1 查询,全池一次同步数千次 SQL
+            existing = {(r["title"], r["pub_date"]) for r in conn.execute(
+                "SELECT title, pub_date FROM news_sentiment WHERE code=?", (code,)
+            ).fetchall()}
+            added = 0
+            for _, row in df.iterrows():
+                title = str(row.get("新闻标题", ""))
+                pub = str(row.get("发布时间", ""))[:10]
+                if (title, pub) in existing:
+                    continue
+                conn.execute(
+                    "INSERT INTO news_sentiment(code, title, source, pub_date, url, raw_text) "
+                    "VALUES(?,?,?,?,?,?)",
+                    (code, title, str(row.get("文章来源", "")), pub,
+                     str(row.get("新闻链接", "")), str(row.get("新闻内容", ""))[:2000]),
+                )
+                existing.add((title, pub))
+                added += 1
+            conn.commit()
+            result[code] = added
+            log.info("%s 新闻入库 %d 条(新增)", code, added)
+    return result
+
+
+def _sync_us_news(conn, code: str, keyword: str) -> int:
+    """美股:东财资讯搜索关键词入库,去重逻辑与 A 股一致。
+
+    空结果重试一次,且每股之间 sleep,避免 10 只票连续请求触发限流。
+    """
+    if not keyword:
+        log.warning("美股/港股 %s 未配置 news_keyword,跳过新闻采集", code)
+        return 0
+    items: list[dict] = []
+    try:
+        items = _fetch_us_news(keyword)
+        if not items:
+            time.sleep(2)
+            items = _fetch_us_news(keyword)
+    except Exception as e:  # noqa: BLE001 - 单票失败不阻断
+        log.warning("美股新闻拉取失败 %s(%s): %s", code, keyword, e)
+        return 0
+    time.sleep(0.6)  # 限流保护:两只票之间留间隔
+    existing = {(r["title"], r["pub_date"]) for r in conn.execute(
+        "SELECT title, pub_date FROM news_sentiment WHERE code=?", (code,)
+    ).fetchall()}
+    added = 0
+    for it in items:
+        if (it["title"], it["pub_date"]) in existing or not it["pub_date"]:
+            continue
+        conn.execute(
+            "INSERT INTO news_sentiment(code, title, source, pub_date, url, raw_text) "
+            "VALUES(?,?,?,?,?,?)",
+            (code, it["title"], "东财资讯", it["pub_date"], it["url"], it["raw_text"]),
+        )
+        existing.add((it["title"], it["pub_date"]))
+        added += 1
+    conn.commit()
+    log.info("%s 美股新闻入库 %d 条(新增,关键词 %s)", code, added, keyword)
+    return added
+
+
+def load_news(code: str, days: int = 30) -> list[dict]:
+    import datetime as dt
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    with get_db() as conn:
+        rows = conn.execute(
+            "SELECT id, title, source, pub_date, raw_text FROM news_sentiment "
+            "WHERE code=? AND pub_date >= ? ORDER BY pub_date DESC",
+            (code, cutoff),
+        ).fetchall()
+    return [dict(r) for r in rows]

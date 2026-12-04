@@ -1,1 +1,17 @@
-IiIiTWluaS1BbGFkZGluOkHogqEgQUkg56eR5oqA6IKh5oqV6LWE5YiG5p6Q5LiO5Yaz562W6L6F5Yqp57O757uf44CCCgrovpPlh7rku4Xkvpvph4/ljJbnoJTnqbblj4LogIMs5LiN5p6E5oiQ5oqV6LWE5bu66K6u44CCCiIiIgoKaW1wb3J0IHNvY2tldAoKIyBha3NoYXJlIOWGhemDqCByZXF1ZXN0cyDkuI3kvKAgdGltZW91dCznm67moIfnq5nngrkgVENQIOi/numAmuS9hiBUTFMg5o+h5omL5oyC6LW35pe25Lya5peg6ZmQ5pyf6Zi75aGe44CCCiMgMjAyNi0wOS0xNyDlrp7mtYs65rWB5rC057q/57q/56iL5ZyoIFNTTCDmj6HmiYsgcmVhZCDkuIrljaHmrbsgNDArIOWIhumSnyzmnJ/pl7TljaDnnYAgU1FMaXRlIOWGmemUgSwKIyDmioogL3Jpc2sg6aG1562J5omA5pyJ5YaZ5pa55YWo6YOo5ouW5oiQICJkYXRhYmFzZSBpcyBsb2NrZWQi44CCCiMg6K6+5YWo5bGAIHNvY2tldCDpu5jorqTotoXml7Y65oyC6LW355qE6LCD55SoIDYwIOenkuWGheaKm+W8guW4uCzooqvlkITmqKHlnZflt7LmnInnmoQi5Y2V56Wo5aSx6LSl5LiN6Zi75patIgojIOmZjee6p+mAu+i+keaOpeS9j+OAguaYvuW8j+S8oOS6hiB0aW1lb3V0IOeahOiwg+eUqChkZWVwc2Vlay/lt6jmva4p5LiN5Y+X5b2x5ZON44CCCnNvY2tldC5zZXRkZWZhdWx0dGltZW91dCg2MCkKCl9fdmVyc2lvbl9fID0gIjAuMi4wIgoKRElTQ0xBSU1FUiA9ICLmnKzns7vnu5/ovpPlh7rkuLrph4/ljJbnoJTnqbblj4LogIMs5LiN5p6E5oiQ5oqV6LWE5bu66K6uIgo=
+"""Mini-Aladdin:A股 AI 科技股投资分析与决策辅助系统。
+
+输出仅供量化研究参考,不构成投资建议。
+"""
+
+import socket
+
+# akshare 内部 requests 不传 timeout,目标站点 TCP 连通但 TLS 握手挂起时会无限期阻塞。
+# 2026-09-17 实测:流水线线程在 SSL 握手 read 上卡死 40+ 分钟,期间占着 SQLite 写锁,
+# 把 /risk 页等所有写方全部拖成 "database is locked"。
+# 设全局 socket 默认超时:挂起的调用 60 秒内抛异常,被各模块已有的"单票失败不阻断"
+# 降级逻辑接住。显式传了 timeout 的调用(deepseek/巨潮)不受影响。
+socket.setdefaulttimeout(60)
+
+__version__ = "0.2.0"
+
+DISCLAIMER = "本系统输出为量化研究参考,不构成投资建议"

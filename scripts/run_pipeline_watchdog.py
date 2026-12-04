@@ -1,1 +1,22 @@
-IiIi5bim6LaF5pe26L2s5YKo55qE5rWB5rC057q/5ZCv5Yqo5ZmoOui2heaXtuWQjuaJk+WNsOaJgOaciee6v+eoi+WghuagiOWGjemAgOWHuuOAggoK55So6YCUOuS4h+S4gOa1geawtOe6v+WGjeasoeaMguS9jyznm7TmjqXmi7/liLDljaHmrbvkvY3nva7nmoTlrozmlbTloIbmoIjjgIIK6LaF5pe256eS5pWw55Sx546v5aKD5Y+Y6YePIFBJUEVMSU5FX1dBVENIRE9HX1NFQ09ORFMg5o6n5Yi244CCCgrnlKjms5U6UElQRUxJTkVfV0FUQ0hET0dfU0VDT05EUz0xNTAwIHV2IHJ1biBweXRob24gbG9ncy9ydW5fcGlwZWxpbmVfd2F0Y2hkb2cucHkgLS1za2lwLWZldGNoCiIiIgoKaW1wb3J0IGZhdWx0aGFuZGxlcgppbXBvcnQgb3MKaW1wb3J0IHN5cwoKIyDnm7TmjqUgYHV2IHJ1biBweXRob24gc2NyaXB0cy94eHgucHlgIOaXtiBzeXMucGF0aFswXSDmmK8gc2NyaXB0cy8s5LiN5piv5LuT5bqT5qC555uu5b2VLAojIOi/memHjOihpeS4iizlhY3lvpfmr4/mrKHpg73opoHmiYvliqjorr4gUFlUSE9OUEFUSOOAggpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkpCgpmYXVsdGhhbmRsZXIuZHVtcF90cmFjZWJhY2tfbGF0ZXIoCiAgICBpbnQob3MuZW52aXJvbi5nZXQoIlBJUEVMSU5FX1dBVENIRE9HX1NFQ09ORFMiLCAiMTUwMCIpKSwgZXhpdD1UcnVlKQoKZnJvbSBtaW5pX2FsYWRkaW4ucGlwZWxpbmUgaW1wb3J0IG1haW4gICMgbm9xYTogRTQwMgoKbWFpbigpCg==
+"""带超时转储的流水线启动器:超时后打印所有线程堆栈再退出。
+
+用途:万一流水线再次挂住,直接拿到卡死位置的完整堆栈。
+超时秒数由环境变量 PIPELINE_WATCHDOG_SECONDS 控制。
+
+用法:PIPELINE_WATCHDOG_SECONDS=1500 uv run python logs/run_pipeline_watchdog.py --skip-fetch
+"""
+
+import faulthandler
+import os
+import sys
+
+# 直接 `uv run python scripts/xxx.py` 时 sys.path[0] 是 scripts/,不是仓库根目录,
+# 这里补上,免得每次都要手动设 PYTHONPATH。
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+faulthandler.dump_traceback_later(
+    int(os.environ.get("PIPELINE_WATCHDOG_SECONDS", "1500")), exit=True)
+
+from mini_aladdin.pipeline import main  # noqa: E402
+
+main()

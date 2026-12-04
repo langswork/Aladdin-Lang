@@ -1,1 +1,94 @@
-IiIi5oqA5pyv6Z2i5omT5YiGKOadg+mHjTE1JSk65Z2H57q/5o6S5YiX44CBTUFDROOAgemHj+S7t+mFjeWQiOOAgeebuOWvueW8uuW6puOAgeWMl+WQkei1hOmHkeOAggoK5q+P6aG5IDAtMjAg5YiGO+S4jeWPr+eUqOmhuSjlpoLljJflkJHotYTph5HlnKjpnZ7kuJzotKLnvZHnu5znjq/looMp5YmU6Zmk5ZCO5oyJ5Y+v55So6aG5562J5q+U5pig5bCE5YiwIDAtMTAw44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHBhbmRhcyBhcyBwZAoKZnJvbSAudXRpbHMgaW1wb3J0IGNsYW1wLCBtYSwgbWFjZAoKCmRlZiBzY29yZV90ZWNobmljYWwocXVvdGVzOiBwZC5EYXRhRnJhbWUsIGJlbmNobWFyazogcGQuRGF0YUZyYW1lIHwgTm9uZSA9IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgbm9ydGhib3VuZDogZmxvYXQgfCBOb25lID0gTm9uZSkgLT4gZGljdDoKICAgICIiInF1b3Rlczog5Y2V6IKh5pel57q/KOWNh+W6jyzlkKsgY2xvc2Uvdm9sdW1lKTtiZW5jaG1hcms6IOWfuuWHhuaMh+aVsOaXpee6v+OAgiIiIgogICAgY2xvc2UsIHZvbHVtZSA9IHF1b3Rlc1siY2xvc2UiXSwgcXVvdGVzWyJ2b2x1bWUiXQogICAgaXRlbXM6IGRpY3Rbc3RyLCBmbG9hdCB8IE5vbmVdID0ge30KICAgIG5vdGVzOiBsaXN0W3N0cl0gPSBbXQoKICAgICMgMSkg5Z2H57q/5aSa5aS05o6S5YiXIE1BNT5NQTIwPk1BNjAKICAgIGlmIGxlbihjbG9zZSkgPj0gNjA6CiAgICAgICAgbWE1LCBtYTIwLCBtYTYwID0gbWEoY2xvc2UsIDUpLmlsb2NbLTFdLCBtYShjbG9zZSwgMjApLmlsb2NbLTFdLCBtYShjbG9zZSwgNjApLmlsb2NbLTFdCiAgICAgICAgaWYgbWE1ID4gbWEyMCA+IG1hNjA6CiAgICAgICAgICAgIGl0ZW1zWyJtYV90cmVuZCJdID0gMjAuMAogICAgICAgIGVsaWYgbWE1ID4gbWEyMDoKICAgICAgICAgICAgaXRlbXNbIm1hX3RyZW5kIl0gPSAxMi4wCiAgICAgICAgZWxpZiBjbG9zZS5pbG9jWy0xXSA+IG1hMjA6CiAgICAgICAgICAgIGl0ZW1zWyJtYV90cmVuZCJdID0gOC4wCiAgICAgICAgZWxzZToKICAgICAgICAgICAgaXRlbXNbIm1hX3RyZW5kIl0gPSAyLjAKICAgIGVsc2U6CiAgICAgICAgaXRlbXNbIm1hX3RyZW5kIl0gPSBOb25lCiAgICAgICAgbm90ZXMuYXBwZW5kKCJL57q/5LiN6LazNjDml6Us5Z2H57q/6aG557y65aSxIikKCiAgICAjIDIpIE1BQ0Qg5L2N572uCiAgICBpZiBsZW4oY2xvc2UpID49IDM1OgogICAgICAgIGRpZiwgZGVhLCBfaGlzdCA9IG1hY2QoY2xvc2UpCiAgICAgICAgZCwgZSA9IGRpZi5pbG9jWy0xXSwgZGVhLmlsb2NbLTFdCiAgICAgICAgaWYgZCA+IGUgYW5kIGQgPiAwOgogICAgICAgICAgICBpdGVtc1sibWFjZCJdID0gMjAuMAogICAgICAgIGVsaWYgZCA+IGU6CiAgICAgICAgICAgIGl0ZW1zWyJtYWNkIl0gPSAxMy4wCiAgICAgICAgZWxpZiBkID4gMDoKICAgICAgICAgICAgaXRlbXNbIm1hY2QiXSA9IDguMAogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGl0ZW1zWyJtYWNkIl0gPSAzLjAKICAgIGVsc2U6CiAgICAgICAgaXRlbXNbIm1hY2QiXSA9IE5vbmUKCiAgICAjIDMpIOmHj+S7t+mFjeWQiDrov5EyMOaXpeS4iua2qOaXpeWdh+mHjyAvIOS4i+i3jOaXpeWdh+mHjwogICAgaWYgbGVuKGNsb3NlKSA+PSAyMToKICAgICAgICBjaGcgPSBjbG9zZS5kaWZmKCkudGFpbCgyMCkKICAgICAgICB2b2wyMCA9IHZvbHVtZS50YWlsKDIwKQogICAgICAgIHVwX3ZvbCA9IHZvbDIwW2NoZyA+IDBdLm1lYW4oKQogICAgICAgIGRvd25fdm9sID0gdm9sMjBbY2hnIDwgMF0ubWVhbigpCiAgICAgICAgaWYgcGQuaXNuYSh1cF92b2wpIG9yIHBkLmlzbmEoZG93bl92b2wpIG9yIGRvd25fdm9sID09IDA6CiAgICAgICAgICAgIGl0ZW1zWyJ2b2xfcHJpY2UiXSA9IDEwLjAKICAgICAgICBlbHNlOgogICAgICAgICAgICByYXRpbyA9IHVwX3ZvbCAvIGRvd25fdm9sCiAgICAgICAgICAgIGl0ZW1zWyJ2b2xfcHJpY2UiXSA9IGNsYW1wKChyYXRpbyAtIDAuNSkgLyAxLjUgKiAyMCwgMCwgMjApICAjIHJhdGlvIDAuNS0+MOWIhiwgMi4wLT4yMOWIhgogICAgZWxzZToKICAgICAgICBpdGVtc1sidm9sX3ByaWNlIl0gPSBOb25lCgogICAgIyA0KSDnm7jlr7nlvLrluqYgUlM66L+RNjDml6XmlLbnm4ogdnMg5Z+65YeGKOaMieaXpeacn+Wvuem9kCzkuI3nlKjkvY3nva7lr7npvZDigJTigJQKICAgICMg5L2N572u5a+56b2Q5Zyo5Z+65YeG5Ya757uTL+e8uuacgOaWsOaXpeaXtuS8muaLv+mUmeivr+eql+WPo+avlOi+g+S4lOaXoOS7u+S9leWRiuitpizlrqHorqHlj5HnjrApCiAgICBpZiBiZW5jaG1hcmsgaXMgbm90IE5vbmUgYW5kIGxlbihjbG9zZSkgPj0gNjEgYW5kIGxlbihiZW5jaG1hcmspID49IDYxOgogICAgICAgIGJlbmNoID0gYmVuY2htYXJrCiAgICAgICAgaWYgInRyYWRlX2RhdGUiIGluIHF1b3Rlcy5jb2x1bW5zIGFuZCAidHJhZGVfZGF0ZSIgaW4gYmVuY2htYXJrLmNvbHVtbnM6CiAgICAgICAgICAgIHN0b2NrX2VuZCA9IHF1b3Rlc1sidHJhZGVfZGF0ZSJdLmlsb2NbLTFdCiAgICAgICAgICAgIGJlbmNoID0gYmVuY2htYXJrW2JlbmNobWFya1sidHJhZGVfZGF0ZSJdIDw9IHN0b2NrX2VuZF0udGFpbCg2MSkKICAgICAgICAgICAgaWYgbGVuKGJlbmNoKSA8IDYxOgogICAgICAgICAgICAgICAgYmVuY2ggPSBiZW5jaG1hcmsudGFpbCg2MSkKICAgICAgICByX3N0b2NrID0gY2xvc2UuaWxvY1stMV0gLyBjbG9zZS5pbG9jWy02MV0gLSAxCiAgICAgICAgcl9iZW5jaCA9IGJlbmNoWyJjbG9zZSJdLmlsb2NbLTFdIC8gYmVuY2hbImNsb3NlIl0uaWxvY1swXSAtIDEKICAgICAgICBleGNlc3MgPSAocl9zdG9jayAtIHJfYmVuY2gpICogMTAwICAjIOeZvuWIhueCuQogICAgICAgIGl0ZW1zWyJycyJdID0gY2xhbXAoMTAgKyBleGNlc3MgLyAzLCAwLCAyMCkgICMg6LaF6aKdKzMwcGN0IOa7oeWIhiwtMzBwY3QgMOWIhgogICAgZWxzZToKICAgICAgICBpdGVtc1sicnMiXSA9IE5vbmUKICAgICAgICBub3Rlcy5hcHBlbmQoIuWfuuWHhuaMh+aVsOS4jeWPr+eUqCxSUyDpobnnvLrlpLEiKQoKICAgICMgNSkg5YyX5ZCR6LWE6YeR6L+RMjDml6Xlh4DmtYHlhaXmlrnlkJEo5Lic6LSi54us5pyJLOS4jeWPr+eUqOWImee8uuWksSkKICAgIGlmIG5vcnRoYm91bmQgaXMgbm90IE5vbmU6CiAgICAgICAgaXRlbXNbIm5vcnRoYm91bmQiXSA9IDIwLjAgaWYgbm9ydGhib3VuZCA+IDAgZWxzZSA1LjAKICAgIGVsc2U6CiAgICAgICAgaXRlbXNbIm5vcnRoYm91bmQiXSA9IE5vbmUKICAgICAgICBub3Rlcy5hcHBlbmQoIuWMl+WQkei1hOmHkeaVsOaNruS4jeWPr+eUqCjpnIDkuJzotKLmupApLOivpemhueS4jeiuoeWFpSIpCgogICAgYXZhaWwgPSB7azogdiBmb3IgaywgdiBpbiBpdGVtcy5pdGVtcygpIGlmIHYgaXMgbm90IE5vbmV9CiAgICAjIFYyLjQ6YXZhaWxhYmxlPUZhbHNlIOaXtiBzY29yZSDov5Tlm54gTm9uZSDogIzpnZ7ljaDkvY0gNTAuMCjlkIwgc2NvcmluZy9mdW5kYW1lbnRhbC5weSwKICAgICMg5Zub5a6h5p+l5oql5ZGKICM0KTtwaXBlbGluZSDljp/moLfmioogTm9uZSDkvKDnu5kgdjIyLnRpbWluZ19tb2R1bGUg5YGa57y65aSx6YeN5b2S5LiA44CCCiAgICBzY29yZSA9IHJvdW5kKHN1bShhdmFpbC52YWx1ZXMoKSkgLyAoMjAgKiBsZW4oYXZhaWwpKSAqIDEwMCwgMikgaWYgYXZhaWwgZWxzZSBOb25lCiAgICByZXR1cm4geyJzY29yZSI6IHNjb3JlLCAiYXZhaWxhYmxlIjogYm9vbChhdmFpbCksCiAgICAgICAgICAgICJkZXRhaWwiOiB7azogKHJvdW5kKHYsIDIpIGlmIHYgaXMgbm90IE5vbmUgZWxzZSBOb25lKSBmb3IgaywgdiBpbiBpdGVtcy5pdGVtcygpfSwKICAgICAgICAgICAgIm5vdGVzIjogbm90ZXN9Cg==
+"""技术面打分(权重15%):均线排列、MACD、量价配合、相对强度、北向资金。
+
+每项 0-20 分;不可用项(如北向资金在非东财网络环境)剔除后按可用项等比映射到 0-100。
+"""
+
+from __future__ import annotations
+
+import pandas as pd
+
+from .utils import clamp, ma, macd
+
+
+def score_technical(quotes: pd.DataFrame, benchmark: pd.DataFrame | None = None,
+                    northbound: float | None = None) -> dict:
+    """quotes: 单股日线(升序,含 close/volume);benchmark: 基准指数日线。"""
+    close, volume = quotes["close"], quotes["volume"]
+    items: dict[str, float | None] = {}
+    notes: list[str] = []
+
+    # 1) 均线多头排列 MA5>MA20>MA60
+    if len(close) >= 60:
+        ma5, ma20, ma60 = ma(close, 5).iloc[-1], ma(close, 20).iloc[-1], ma(close, 60).iloc[-1]
+        if ma5 > ma20 > ma60:
+            items["ma_trend"] = 20.0
+        elif ma5 > ma20:
+            items["ma_trend"] = 12.0
+        elif close.iloc[-1] > ma20:
+            items["ma_trend"] = 8.0
+        else:
+            items["ma_trend"] = 2.0
+    else:
+        items["ma_trend"] = None
+        notes.append("K线不足60日,均线项缺失")
+
+    # 2) MACD 位置
+    if len(close) >= 35:
+        dif, dea, _hist = macd(close)
+        d, e = dif.iloc[-1], dea.iloc[-1]
+        if d > e and d > 0:
+            items["macd"] = 20.0
+        elif d > e:
+            items["macd"] = 13.0
+        elif d > 0:
+            items["macd"] = 8.0
+        else:
+            items["macd"] = 3.0
+    else:
+        items["macd"] = None
+
+    # 3) 量价配合:近20日上涨日均量 / 下跌日均量
+    if len(close) >= 21:
+        chg = close.diff().tail(20)
+        vol20 = volume.tail(20)
+        up_vol = vol20[chg > 0].mean()
+        down_vol = vol20[chg < 0].mean()
+        if pd.isna(up_vol) or pd.isna(down_vol) or down_vol == 0:
+            items["vol_price"] = 10.0
+        else:
+            ratio = up_vol / down_vol
+            items["vol_price"] = clamp((ratio - 0.5) / 1.5 * 20, 0, 20)  # ratio 0.5->0分, 2.0->20分
+    else:
+        items["vol_price"] = None
+
+    # 4) 相对强度 RS:近60日收益 vs 基准(按日期对齐,不用位置对齐——
+    # 位置对齐在基准冻结/缺最新日时会拿错误窗口比较且无任何告警,审计发现)
+    if benchmark is not None and len(close) >= 61 and len(benchmark) >= 61:
+        bench = benchmark
+        if "trade_date" in quotes.columns and "trade_date" in benchmark.columns:
+            stock_end = quotes["trade_date"].iloc[-1]
+            bench = benchmark[benchmark["trade_date"] <= stock_end].tail(61)
+            if len(bench) < 61:
+                bench = benchmark.tail(61)
+        r_stock = close.iloc[-1] / close.iloc[-61] - 1
+        r_bench = bench["close"].iloc[-1] / bench["close"].iloc[0] - 1
+        excess = (r_stock - r_bench) * 100  # 百分点
+        items["rs"] = clamp(10 + excess / 3, 0, 20)  # 超额+30pct 满分,-30pct 0分
+    else:
+        items["rs"] = None
+        notes.append("基准指数不可用,RS 项缺失")
+
+    # 5) 北向资金近20日净流入方向(东财独有,不可用则缺失)
+    if northbound is not None:
+        items["northbound"] = 20.0 if northbound > 0 else 5.0
+    else:
+        items["northbound"] = None
+        notes.append("北向资金数据不可用(需东财源),该项不计入")
+
+    avail = {k: v for k, v in items.items() if v is not None}
+    # V2.4:available=False 时 score 返回 None 而非占位 50.0(同 scoring/fundamental.py,
+    # 四审查报告 #4);pipeline 原样把 None 传给 v22.timing_module 做缺失重归一。
+    score = round(sum(avail.values()) / (20 * len(avail)) * 100, 2) if avail else None
+    return {"score": score, "available": bool(avail),
+            "detail": {k: (round(v, 2) if v is not None else None) for k, v in items.items()},
+            "notes": notes}

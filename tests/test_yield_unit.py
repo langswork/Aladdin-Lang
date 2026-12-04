@@ -1,1 +1,46 @@
-IiIiVjIuNzp5ZmluYW5jZSDogqHmga/njofljZXkvY3jgILnuq/lh73mlbAs5LiN6K6/6Zeu572R57uc44CCIiIiCgpmcm9tIG1pbmlfYWxhZGRpbi5kYXRhLnlpZWxkX3VuaXQgaW1wb3J0IGRpdmlkZW5kX3BlcmlvZHMsIG5vcm1hbGl6ZV9kaXZpZGVuZF95aWVsZCwgdHJhaWxpbmdfZHBzCgoKZGVmIHRlc3RfcGVyY2VudF9saWtlX3ZhbHVlc19hcmVfbm90X3NjYWxlZF9hZ2FpbigpOgogICAgIyB5ZmluYW5jZSAxLjcg5a6e5rWL5Y6f5aeL5YC8OuW+rui9ryAwLjgw44CB6Iu55p6cIDAuMzDjgIHms6Hms6HnjpvnibkgMS45NQogICAgYXNzZXJ0IG5vcm1hbGl6ZV9kaXZpZGVuZF95aWVsZCgwLjgwKSA9PSAwLjgwCiAgICBhc3NlcnQgbm9ybWFsaXplX2RpdmlkZW5kX3lpZWxkKDAuMzApID09IDAuMzAKICAgIGFzc2VydCBub3JtYWxpemVfZGl2aWRlbmRfeWllbGQoMS45NSkgPT0gMS45NQogICAgYXNzZXJ0IG5vcm1hbGl6ZV9kaXZpZGVuZF95aWVsZCgzLjYxKSA9PSAzLjYxCgoKZGVmIHRlc3RfYWxyZWFkeV9kb3VibGVfY291bnRlZF9pc19kaXZpZGVkKCk6CiAgICBhc3NlcnQgbm9ybWFsaXplX2RpdmlkZW5kX3lpZWxkKDgwKSA9PSAwLjgwCiAgICBhc3NlcnQgbm9ybWFsaXplX2RpdmlkZW5kX3lpZWxkKDE5NSkgPT0gMS45NQoKCmRlZiB0ZXN0X29sZF9kZWNpbWFsX2FwaV9zdGlsbF9zY2FsZXMoKToKICAgIGFzc2VydCBub3JtYWxpemVfZGl2aWRlbmRfeWllbGQoMC4wMDgpID09IDAuODAKICAgIGFzc2VydCBub3JtYWxpemVfZGl2aWRlbmRfeWllbGQoMC4wNCkgPT0gNC4wCgoKZGVmIHRlc3RfbWlzc2luZ19hbmRfbmVnYXRpdmUoKToKICAgIGFzc2VydCBub3JtYWxpemVfZGl2aWRlbmRfeWllbGQoTm9uZSkgaXMgTm9uZQogICAgYXNzZXJ0IG5vcm1hbGl6ZV9kaXZpZGVuZF95aWVsZCgtMSkgaXMgTm9uZQoKCmRlZiB0ZXN0X3Rva2VuX2RpdmlkZW5kX2RvZXNfbm90X3N5bnRoZXNpemVfcmV0dXJuKCk6CiAgICBmcm9tIG1pbmlfYWxhZGRpbi5zY29yaW5nIGltcG9ydCB2MjIKICAgIHIgPSB2MjIuaW1wbGllZF9yZXR1cm4oMC4yNiwgMTIuMCwgOC4wKQogICAgYXNzZXJ0IHJbImFkanVzdG1lbnQiXSA9PSAwLjAKICAgIGFzc2VydCByWyJyYXRlIl0gaXMgTm9uZQoKCmRlZiB0ZXN0X251Y2xlYXJfYW5udWFsX2RpdmlkZW5kX2lzX25vdF9kcm9wcGVkKCk6CiAgICAiIiLkuK3lm73moLjnlLUgMjAyNSDlubTmiqUgMTDmtL4xLjYwIOS4jeiDveiiq+S4pOacn+S4reaKpSAxMOa0vjAuMjAg55uW5o6J44CCIiIiCiAgICBwbGFucyA9IFsKICAgICAgICB7InJlcG9ydF9kYXRlIjogIjIwMjYtMDYtMzAiLCAicHJldGF4X3Blcl8xMCI6IDAuMiwgInByb2dyZXNzIjogIuWunuaWveWIhumFjSJ9LAogICAgICAgIHsicmVwb3J0X2RhdGUiOiAiMjAyNS0xMi0zMSIsICJwcmV0YXhfcGVyXzEwIjogMS42LCAicHJvZ3Jlc3MiOiAi5a6e5pa95YiG6YWNIn0sCiAgICAgICAgeyJyZXBvcnRfZGF0ZSI6ICIyMDI1LTA2LTMwIiwgInByZXRheF9wZXJfMTAiOiAwLjIsICJwcm9ncmVzcyI6ICLlrp7mlr3liIbphY0ifSwKICAgICAgICB7InJlcG9ydF9kYXRlIjogIjIwMjQtMTItMzEiLCAicHJldGF4X3Blcl8xMCI6IDEuNiwgInByb2dyZXNzIjogIuWunuaWveWIhumFjSJ9LAogICAgXQogICAgZHBzID0gdHJhaWxpbmdfZHBzKHBsYW5zLCBkaXZpZGVuZF9wZXJpb2RzKDIwMjYsIDEyKSkKICAgIGFzc2VydCBkcHMgPT0gMC4yCiAgICBhc3NlcnQgZGl2aWRlbmRfcGVyaW9kcygyMDI2LCAxMikgPT0gWyIyMDI1LTEyLTMxIiwgIjIwMjUtMDYtMzAiLCAiMjAyNi0wNi0zMCJdCg==
+"""V2.7:yfinance 股息率单位。纯函数,不访问网络。"""
+
+from mini_aladdin.data.yield_unit import dividend_periods, normalize_dividend_yield, trailing_dps
+
+
+def test_percent_like_values_are_not_scaled_again():
+    # yfinance 1.7 实测原始值:微软 0.80、苹果 0.30、泡泡玛特 1.95
+    assert normalize_dividend_yield(0.80) == 0.80
+    assert normalize_dividend_yield(0.30) == 0.30
+    assert normalize_dividend_yield(1.95) == 1.95
+    assert normalize_dividend_yield(3.61) == 3.61
+
+
+def test_already_double_counted_is_divided():
+    assert normalize_dividend_yield(80) == 0.80
+    assert normalize_dividend_yield(195) == 1.95
+
+
+def test_old_decimal_api_still_scales():
+    assert normalize_dividend_yield(0.008) == 0.80
+    assert normalize_dividend_yield(0.04) == 4.0
+
+
+def test_missing_and_negative():
+    assert normalize_dividend_yield(None) is None
+    assert normalize_dividend_yield(-1) is None
+
+
+def test_token_dividend_does_not_synthesize_return():
+    from mini_aladdin.scoring import v22
+    r = v22.implied_return(0.26, 12.0, 8.0)
+    assert r["adjustment"] == 0.0
+    assert r["rate"] is None
+
+
+def test_nuclear_annual_dividend_is_not_dropped():
+    """中国核电 2025 年报 10派1.60 不能被两期中报 10派0.20 盖掉。"""
+    plans = [
+        {"report_date": "2026-06-30", "pretax_per_10": 0.2, "progress": "实施分配"},
+        {"report_date": "2025-12-31", "pretax_per_10": 1.6, "progress": "实施分配"},
+        {"report_date": "2025-06-30", "pretax_per_10": 0.2, "progress": "实施分配"},
+        {"report_date": "2024-12-31", "pretax_per_10": 1.6, "progress": "实施分配"},
+    ]
+    dps = trailing_dps(plans, dividend_periods(2026, 12))
+    assert dps == 0.2
+    assert dividend_periods(2026, 12) == ["2025-12-31", "2025-06-30", "2026-06-30"]

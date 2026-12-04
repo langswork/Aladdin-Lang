@@ -1,1 +1,111 @@
-IiIi5Zue5rWLIENMSTp1diBydW4gcHl0aG9uIC1tIG1pbmlfYWxhZGRpbi5iYWNrdGVzdC5ydW4KCuWKoOi9veW6k+S4reWOhuWPsuaVsOaNriAtPiDpgJDmnIjosIPku5Pml6XpooTorqHnrpfkuInnu7TliIYgLT4g5b2T5YmN5p2D6YeN5Zue5rWLICsg572R5qC85qCh5YeGIC0+IOe7k+aenOWFpeW6k+OAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBkYXRldGltZSBhcyBkdAppbXBvcnQganNvbgppbXBvcnQgbG9nZ2luZwoKZnJvbSAuLmNvbmZpZyBpbXBvcnQgbG9hZF9jb25maWcKZnJvbSAuLmRhdGEgaW1wb3J0IG1hcmtldApmcm9tIC4uZGIgaW1wb3J0IGdldF9kYiwgaW5pdF9kYgpmcm9tIC5lbmdpbmUgaW1wb3J0IChjYWxpYnJhdGUsIG1vbnRoX2VuZF9kYXRlcywgcGVyZl9tZXRyaWNzLAogICAgICAgICAgICAgICAgICAgICBwcmVjb21wdXRlX2RpbV9oaXN0b3J5LCBydW5fYmFja3Rlc3QsCiAgICAgICAgICAgICAgICAgICAgIHN0YWJpbGl0eV9vYmplY3RpdmUpCgpsb2cgPSBsb2dnaW5nLmdldExvZ2dlcihfX25hbWVfXykKCgpkZWYgbG9hZF9maW5hbmNpYWxzX2FsbChjb2RlOiBzdHIpIC0+IGxpc3RbZGljdF06CiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgcm93cyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCAqIEZST00gZmluYW5jaWFscyBXSEVSRSBjb2RlPT8gT1JERVIgQlkgcmVwb3J0X2RhdGUgQVNDIiwgKGNvZGUsKQogICAgICAgICkuZmV0Y2hhbGwoKQogICAgcmV0dXJuIFtkaWN0KHIpIGZvciByIGluIHJvd3NdCgoKZGVmIG1haW4oKSAtPiBkaWN0OgogICAgbG9nZ2luZy5iYXNpY0NvbmZpZyhsZXZlbD1sb2dnaW5nLklORk8sIGZvcm1hdD0iJShsZXZlbG5hbWUpczogJShtZXNzYWdlKXMiKQogICAgY2ZnID0gbG9hZF9jb25maWcoKQogICAgaW5pdF9kYigpCiAgICBidF9jZmcgPSBjZmdbImJhY2t0ZXN0Il0KCiAgICAjIOe+juiCoeWPquWFpeS6huacgOi/keS4gOacn+i0ouWKoSh5ZmluYW5jZSDlv6vnhacpLOWOhuWPsuiwg+S7k+iLpeeUqOW9k+acn+i0ouWKoeWNs+WJjeinhuazhOa8j+KAlOKAlAogICAgIyDlnKjmjqXlhaXnvo7ogqHlraPluqbljoblj7LotKLliqHliY0s5Zue5rWL5qC35pys5o6S6Zmk576O6IKhKOihjOaDheS4juivhOWIhueFp+W4uCnjgIIKICAgIGNvZGVzID0gW3NbImNvZGUiXSBmb3IgcyBpbiBjZmdbInN0b2NrX3Bvb2wiXSBpZiBzLmdldCgibWFya2V0IikgIT0gInVzIl0KICAgIHF1b3Rlc19tYXAgPSB7YzogbWFya2V0LmxvYWRfcXVvdGVzKGMsIGxpbWl0PTEyMDApIGZvciBjIGluIGNvZGVzfQogICAgcXVvdGVzX21hcCA9IHtjOiBxIGZvciBjLCBxIGluIHF1b3Rlc19tYXAuaXRlbXMoKSBpZiBsZW4ocSkgPiAxMDB9CiAgICBmaW5hbmNpYWxzX21hcCA9IHtjOiBsb2FkX2ZpbmFuY2lhbHNfYWxsKGMpIGZvciBjIGluIHF1b3Rlc19tYXB9CgogICAgYWxsX2RhdGVzID0gc29ydGVkKHtkIGZvciBxIGluIHF1b3Rlc19tYXAudmFsdWVzKCkgZm9yIGQgaW4gcVsidHJhZGVfZGF0ZSJdfSkKICAgIGlmIG5vdCBhbGxfZGF0ZXM6CiAgICAgICAgbG9nLndhcm5pbmcoIuW6k+S4reaXoOihjOaDheaVsOaNrizlm57mtYvot7Pov4ciKQogICAgICAgIHJldHVybiB7fQogICAgd2luZG93ID0gYWxsX2RhdGVzWy1idF9jZmdbImxvb2tiYWNrX2RheXMiXTpdCiAgICByZWJhbCA9IG1vbnRoX2VuZF9kYXRlcyh3aW5kb3cpWzotMV0gICMg5pyA5ZCO5LiA5Liq5pyI5pyr5LiN6LCD5LuTKOaXoOWQjue7reaVsOaNrikKICAgIGxvZy5pbmZvKCLlm57mtYvnqpflj6MgJXMgfiAlcyzosIPku5MgJWQg5qyhIiwgd2luZG93WzBdLCB3aW5kb3dbLTFdLCBsZW4ocmViYWwpKQoKICAgIGVuZCA9IGR0LmRhdGUudG9kYXkoKS5zdHJmdGltZSgiJVklbSVkIikKICAgIHRyeToKICAgICAgICBiZW5jaG1hcmsgPSBtYXJrZXQuZmV0Y2hfYmVuY2htYXJrKGNmZ1siYmVuY2htYXJrIl0sIHdpbmRvd1swXS5yZXBsYWNlKCItIiwgIiIpLCBlbmQpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgIGxvZy53YXJuaW5nKCLln7rlh4bmjIfmlbDojrflj5blpLHotKU6ICVzIiwgZSkKICAgICAgICBiZW5jaG1hcmsgPSBOb25lCgogICAgbG9nLmluZm8oIumihOiuoeeul+WQhOiwg+S7k+aXpeS4iee7tOW+l+WIhijpmLLliY3op4YpLi4uIikKICAgIGhpc3QgPSBwcmVjb21wdXRlX2RpbV9oaXN0b3J5KAogICAgICAgIHF1b3Rlc19tYXAsIGZpbmFuY2lhbHNfbWFwLCByZWJhbCwgYmVuY2htYXJrLAogICAgICAgIHRhcmdldF9jYXBpdGFsPWNmZ1sicG9ydGZvbGlvIl1bInRhcmdldF9jYXBpdGFsIl0sCiAgICAgICAgbWF4X3Bvc2l0aW9uX3BjdD1jZmdbInBvcnRmb2xpbyJdWyJtYXhfcG9zaXRpb25fcGN0Il0sCiAgICAgICAgY2F0ZWdvcnlfbWFwPXtzWyJjb2RlIl06IHMuZ2V0KCJjYXRlZ29yeSIsICJBSeenkeaKgCIpIGZvciBzIGluIGNmZ1sic3RvY2tfcG9vbCJdfSwKICAgICkKCiAgICBidCA9IHJ1bl9iYWNrdGVzdChoaXN0LCBxdW90ZXNfbWFwLCB3aW5kb3csIGNmZ1sid2VpZ2h0cyJdLCBidF9jZmdbInRvcF9uIl0pCiAgICBiZW5jaF9uYXYgPSBOb25lCiAgICBpZiBiZW5jaG1hcmsgaXMgbm90IE5vbmUgYW5kIGJ0WyJkYXRlcyJdOgogICAgICAgIGIgPSBiZW5jaG1hcmsuc2V0X2luZGV4KCJ0cmFkZV9kYXRlIilbImNsb3NlIl0KICAgICAgICBiID0gYltiLmluZGV4LmlzaW4oYnRbImRhdGVzIl0pXQogICAgICAgICMgYi5zaXplID4gMDrlm57mtYvljLrpl7TkuI7ln7rlh4bml6Dph43lj6Dml7YgYiDkuLrnqbosaWxvY1swXSDkvJogSW5kZXhFcnJvcgogICAgICAgIGlmIGIuc2l6ZSA+IDAgYW5kIGxlbihiKSA9PSBsZW4oYnRbImRhdGVzIl0pOgogICAgICAgICAgICBiZW5jaF9uYXYgPSAoYiAvIGIuaWxvY1swXSkudG9saXN0KCkKICAgIG1ldHJpY3MgPSBwZXJmX21ldHJpY3MoYnRbImRhdGVzIl0sIGJ0WyJuYXYiXSwgYmVuY2hfbmF2KQogICAgbWV0cmljc1sic3RhYmlsaXR5X3Njb3JlIl0gPSBzdGFiaWxpdHlfb2JqZWN0aXZlKG1ldHJpY3MpICAjIDIwMjYtMTEtMTkg56iz5a6a55uu5qCH5Y+j5b6ECgogICAgbG9nLmluZm8oIue9keagvOaQnOe0ouadg+mHjeagoeWHhijorq3nu4Mv6aqM6K+B5YiG56a7KS4uLiIpCiAgICBjYWwgPSBjYWxpYnJhdGUoaGlzdCwgcXVvdGVzX21hcCwgd2luZG93LCBidF9jZmdbInRvcF9uIl0sCiAgICAgICAgICAgICAgICAgICAgYnRfY2ZnWyJ0cmFpbl9yYXRpbyJdLCBjZmdbIndlaWdodHMiXSwKICAgICAgICAgICAgICAgICAgICBidF9jZmdbIm92ZXJmaXRfc2hhcnBlX2Ryb3AiXSkKCiAgICByZXN1bHQgPSB7CiAgICAgICAgInJ1bl9kYXRlIjogZHQuZGF0ZS50b2RheSgpLmlzb2Zvcm1hdCgpLAogICAgICAgICJ3aW5kb3ciOiBbd2luZG93WzBdLCB3aW5kb3dbLTFdXSwKICAgICAgICAidG9wX24iOiBidF9jZmdbInRvcF9uIl0sCiAgICAgICAgIm5vdGUiOiAi5Zue5rWL5LuF5ZCr5Z+65pys6Z2iL+aKgOacry/po47pmankuInnu7Qo5pS/562WL+iIhuaDheWOhuWPsuS4jeWPr+mHjeW7uik7562W55Wl5Li65q+P5pyI6LCD5LuT5oyB5pyJ57u85ZCI5YiG5YmNTuWQjSIsCiAgICAgICAgIm1ldHJpY3MiOiBtZXRyaWNzLAogICAgICAgICJjYWxpYnJhdGlvbiI6IGNhbCwKICAgICAgICAic2VyaWVzIjogeyJkYXRlcyI6IGJ0WyJkYXRlcyJdWzo6Ml0sICJuYXYiOiBbcm91bmQodiwgNCkgZm9yIHYgaW4gYnRbIm5hdiJdWzo6Ml1dLAogICAgICAgICAgICAgICAgICAgImJlbmNoX25hdiI6IFtyb3VuZCh2LCA0KSBmb3IgdiBpbiBiZW5jaF9uYXZbOjoyXV0gaWYgYmVuY2hfbmF2IGVsc2UgTm9uZX0sCiAgICAgICAgImxhc3RfaG9sZGluZ3MiOiBidFsiaG9sZGluZ3MiXS5nZXQobWF4KGJ0WyJob2xkaW5ncyJdKSwgW10pIGlmIGJ0WyJob2xkaW5ncyJdIGVsc2UgW10sCiAgICB9CiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgY29ubi5leGVjdXRlKCJDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBiYWNrdGVzdF9yZXN1bHRzICgiCiAgICAgICAgICAgICAgICAgICAgICJpZCBJTlRFR0VSIFBSSU1BUlkgS0VZIEFVVE9JTkNSRU1FTlQsIHJ1bl9kYXRlIFRFWFQsIHJlc3VsdF9qc29uIFRFWFQpIikKICAgICAgICBjb25uLmV4ZWN1dGUoIklOU0VSVCBJTlRPIGJhY2t0ZXN0X3Jlc3VsdHMocnVuX2RhdGUsIHJlc3VsdF9qc29uKSBWQUxVRVMoPyw/KSIsCiAgICAgICAgICAgICAgICAgICAgIChyZXN1bHRbInJ1bl9kYXRlIl0sIGpzb24uZHVtcHMocmVzdWx0LCBlbnN1cmVfYXNjaWk9RmFsc2UpKSkKICAgICAgICBjb25uLmNvbW1pdCgpCgogICAgcHJpbnQoIlxuPT09IOWbnua1i+e7k+aenCjnu4TlkIggdnMg5Z+65YeGIHt9ICk9PT0iLmZvcm1hdChjZmdbImJlbmNobWFyayJdKSkKICAgIGZvciBrLCB2IGluIG1ldHJpY3MuaXRlbXMoKToKICAgICAgICBwcmludChmIiAge2t9OiB7dn0iKQogICAgcHJpbnQoIlxuPT09IOadg+mHjeagoeWHhiA9PT0iKQogICAgZm9yIGssIHYgaW4gY2FsLml0ZW1zKCk6CiAgICAgICAgaWYgayAhPSAidG9wNSI6CiAgICAgICAgICAgIHByaW50KGYiICB7a306IHt2fSIpCiAgICByZXR1cm4gcmVzdWx0CgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+"""回测 CLI:uv run python -m mini_aladdin.backtest.run
+
+加载库中历史数据 -> 逐月调仓日预计算三维分 -> 当前权重回测 + 网格校准 -> 结果入库。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import logging
+
+from ..config import load_config
+from ..data import market
+from ..db import get_db, init_db
+from .engine import (calibrate, month_end_dates, perf_metrics,
+                     precompute_dim_history, run_backtest,
+                     stability_objective)
+
+log = logging.getLogger(__name__)
+
+
+def load_financials_all(code: str) -> list[dict]:
+    with get_db() as conn:
+        rows = conn.execute(
+            "SELECT * FROM financials WHERE code=? ORDER BY report_date ASC", (code,)
+        ).fetchall()
+    return [dict(r) for r in rows]
+
+
+def main() -> dict:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+    cfg = load_config()
+    init_db()
+    bt_cfg = cfg["backtest"]
+
+    # 美股只入了最近一期财务(yfinance 快照),历史调仓若用当期财务即前视泄漏——
+    # 在接入美股季度历史财务前,回测样本排除美股(行情与评分照常)。
+    codes = [s["code"] for s in cfg["stock_pool"] if s.get("market") != "us"]
+    quotes_map = {c: market.load_quotes(c, limit=1200) for c in codes}
+    quotes_map = {c: q for c, q in quotes_map.items() if len(q) > 100}
+    financials_map = {c: load_financials_all(c) for c in quotes_map}
+
+    all_dates = sorted({d for q in quotes_map.values() for d in q["trade_date"]})
+    if not all_dates:
+        log.warning("库中无行情数据,回测跳过")
+        return {}
+    window = all_dates[-bt_cfg["lookback_days"]:]
+    rebal = month_end_dates(window)[:-1]  # 最后一个月末不调仓(无后续数据)
+    log.info("回测窗口 %s ~ %s,调仓 %d 次", window[0], window[-1], len(rebal))
+
+    end = dt.date.today().strftime("%Y%m%d")
+    try:
+        benchmark = market.fetch_benchmark(cfg["benchmark"], window[0].replace("-", ""), end)
+    except Exception as e:  # noqa: BLE001
+        log.warning("基准指数获取失败: %s", e)
+        benchmark = None
+
+    log.info("预计算各调仓日三维得分(防前视)...")
+    hist = precompute_dim_history(
+        quotes_map, financials_map, rebal, benchmark,
+        target_capital=cfg["portfolio"]["target_capital"],
+        max_position_pct=cfg["portfolio"]["max_position_pct"],
+        category_map={s["code"]: s.get("category", "AI科技") for s in cfg["stock_pool"]},
+    )
+
+    bt = run_backtest(hist, quotes_map, window, cfg["weights"], bt_cfg["top_n"])
+    bench_nav = None
+    if benchmark is not None and bt["dates"]:
+        b = benchmark.set_index("trade_date")["close"]
+        b = b[b.index.isin(bt["dates"])]
+        # b.size > 0:回测区间与基准无重叠时 b 为空,iloc[0] 会 IndexError
+        if b.size > 0 and len(b) == len(bt["dates"]):
+            bench_nav = (b / b.iloc[0]).tolist()
+    metrics = perf_metrics(bt["dates"], bt["nav"], bench_nav)
+    metrics["stability_score"] = stability_objective(metrics)  # 2026-11-19 稳定目标口径
+
+    log.info("网格搜索权重校准(训练/验证分离)...")
+    cal = calibrate(hist, quotes_map, window, bt_cfg["top_n"],
+                    bt_cfg["train_ratio"], cfg["weights"],
+                    bt_cfg["overfit_sharpe_drop"])
+
+    result = {
+        "run_date": dt.date.today().isoformat(),
+        "window": [window[0], window[-1]],
+        "top_n": bt_cfg["top_n"],
+        "note": "回测仅含基本面/技术/风险三维(政策/舆情历史不可重建);策略为每月调仓持有综合分前N名",
+        "metrics": metrics,
+        "calibration": cal,
+        "series": {"dates": bt["dates"][::2], "nav": [round(v, 4) for v in bt["nav"][::2]],
+                   "bench_nav": [round(v, 4) for v in bench_nav[::2]] if bench_nav else None},
+        "last_holdings": bt["holdings"].get(max(bt["holdings"]), []) if bt["holdings"] else [],
+    }
+    with get_db() as conn:
+        conn.execute("CREATE TABLE IF NOT EXISTS backtest_results ("
+                     "id INTEGER PRIMARY KEY AUTOINCREMENT, run_date TEXT, result_json TEXT)")
+        conn.execute("INSERT INTO backtest_results(run_date, result_json) VALUES(?,?)",
+                     (result["run_date"], json.dumps(result, ensure_ascii=False)))
+        conn.commit()
+
+    print("\n=== 回测结果(组合 vs 基准 {} )===".format(cfg["benchmark"]))
+    for k, v in metrics.items():
+        print(f"  {k}: {v}")
+    print("\n=== 权重校准 ===")
+    for k, v in cal.items():
+        if k != "top5":
+            print(f"  {k}: {v}")
+    return result
+
+
+if __name__ == "__main__":
+    main()

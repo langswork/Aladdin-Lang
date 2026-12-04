@@ -1,1 +1,457 @@
-IiIi5Lyw5YC85pWw5o2u6YeH6ZuGKFYyLjIg5paH5qGj56ysN+iKgiBNYXJrZXQvVmFsdWF0aW9uIOWtl+WFuDtWMi4zIOi1t+WQq+iCoeaBr+eOh+e7tOW6pinjgIIKCkHogqE6IOeZvuW6puiCoeW4gumAmuS8sOWAvOaOpeWPoyhzdG9ja196aF92YWx1YXRpb25fYmFpZHUpLOaLvyBQRShUVE0pIOaXpemikeWOhuWPsiwKICAgICDmlK/mjIEi6Ieq6LqrNeW5tOWOhuWPsuWIhuS9jSLkuI7msaDlhoXlkIzooYzliIbkvY3jgIIKICAgICDogqHmga/njoc65Lic5pa56LSi5a+M5YiG57qi6YCB6YWN5o6l5Y+jKHN0b2NrX2ZocHNfZW0s5oyJ5oql5ZGK5pyf5YWo6YeP5oiq6Z2iKeWPluacgOi/keS4gOS4qgogICAgIOW3suaKq+mcsuW5tOaKpeW5tOW6pueahCLnjrDph5HliIbnuqIt6IKh5oGv546HIijlsI/mlbDDlzEwMCDovaznmb7liIbmr5QpLOW5tuWFpeacgOaWsOS4gOadoQogICAgIOS8sOWAvOihjOWFpeW6kyxzb3VyY2Ug6K6wIGVhc3Rtb25leV9maHBzO+Wksei0peWQnuW8guW4uOi/lOWbniBOb25lLOS4jemYu+WhnuS8sOWAvOS4u+a1geeoi+OAggrnvo7ogqE6IHlmaW5hbmNlIC5pbmZvIOeahCB0cmFpbGluZ1BFL2ZvcndhcmRQRSArIGZyZWVDYXNoZmxvdy9tYXJrZXRDYXAoRkNGIOaUtuebiueOhykKICAgICDkuI7ogqHmga/njoco5LyY5YWI5q+P6IKh6IKh5Yipw7fnjrDku7c7ZGl2aWRlbmRZaWVsZCDmjIkgbm9ybWFsaXplX2RpdmlkZW5kX3lpZWxkIOW9kuS4gCwKICAgICDkuI3lho3ml6DmnaHku7Ygw5cxMDApLOWQjOS4gOW/q+eFp+WGmeWFpTsKICAgICBZYWhvbyDkuI3mj5DkvpsgNSDlubQgUEUg5Y6G5Y+yLOWOhuWPsuWIhuS9jSBOL0Eo572u5L+h5bqm6ZqP5LmL6ZmN5L2OKeOAggogICAgIEEg6IKh5biC5YeA546H5ZyoIHN5bmMg5pyr5bC+55SxIGJhY2tmaWxsX2FfcGIg5Zue5aGrLOWQpuWImSB1dGlsaXR5IOeahCBQQiDljoblj7LliIbkvY3msqHmnInmlbDmja7jgIIKCuihqCB2YWx1YXRpb25zKGNvZGUsIHRyYWRlX2RhdGUsIHBlX3R0bSwgcGVfZm9yd2FyZCwgcGIsIGZjZl95aWVsZCwgZGl2aWRlbmRfeWllbGQsIHNvdXJjZSk6CkHogqHmr4/npajlhajph4/ljoblj7LlhaXlupMo57qmIDYwMH4zMDAwIOihjC/npagpLOe+juiCoeWPquWFpeacgOi/keS4gOihjOW/q+eFp+OAggpkaXZpZGVuZF95aWVsZCDkuLogVjIuMyDmlrDlop7liJc7ZGIucHkg55qEIFNDSEVNQSDkuI3lnKjmnKzmqKHlnZflhpnojIPlm7Qs6ICB5bqT55SxCm1pZ3JhdGVfdmFsdWF0aW9uc19zY2hlbWEoKSDluYLnrYnooaXpvZAoUFJBR01BIHRhYmxlX2luZm8g5qOA5p+l5ZCOIEFMVEVSLArmg6/kvovlkIwgZGIuaW5pdF9kYiDnmoQgTUlHUkFUSU9OUynjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgbG9nZ2luZwppbXBvcnQgc3FsaXRlMwoKaW1wb3J0IGFrc2hhcmUgYXMgYWsKaW1wb3J0IHBhbmRhcyBhcyBwZAoKZnJvbSAuLmNvbmZpZyBpbXBvcnQgbG9hZF9jb25maWcKZnJvbSAuLmRiIGltcG9ydCBnZXRfZGIKZnJvbSAuX25ldCBpbXBvcnQgRklOQU5DSUFMX1RJTUVPVVQsIFFVT1RFX1RJTUVPVVQsIGNhbGxfd2l0aF90aW1lb3V0CmZyb20gLnlpZWxkX3VuaXQgaW1wb3J0IG5vcm1hbGl6ZV9kaXZpZGVuZF95aWVsZAoKbG9nID0gbG9nZ2luZy5nZXRMb2dnZXIoX19uYW1lX18pCgojIFYyLjMg6IKh5oGv546H5YiX6L+B56e7OuiAgeW6k+ihpeWIlyhTUUxpdGUg5peg5YiX57qnIElGIE5PVCBFWElTVFMs5YWIIFBSQUdNQSDmo4Dmn6UpCl9NSUdSQVRFX0RJVklERU5EX1lJRUxEID0gIkFMVEVSIFRBQkxFIHZhbHVhdGlvbnMgQUREIENPTFVNTiBkaXZpZGVuZF95aWVsZCBSRUFMIgoKCmRlZiBtaWdyYXRlX3ZhbHVhdGlvbnNfc2NoZW1hKCkgLT4gTm9uZToKICAgICIiIuW5guetiei/geenuyhWMi4zKTp2YWx1YXRpb25zIOihqOihpem9kCBkaXZpZGVuZF95aWVsZCDliJfjgIIKCiAgICBwaXBlbGluZS5ydW5fcGlwZWxpbmUg5ZyoIGluaXRfZGIoKSDlkI7osIPnlKg7c3luY19wb29sX3ZhbHVhdGlvbnMg5YaZ6Lev5b6ECiAgICDkuqbpmLLlvqHmgKfosIPnlKjjgILmlrDlupPnlLEgZGIuU0NIRU1BIOW7uuihqCjml6Dor6XliJcp5ZCO5ZCM6Lev5b6E6KGl6b2QLOiAgeW6k+ebtOaOpeihpeWIl+OAggogICAgIiIiCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgY29scyA9IHtyWyJuYW1lIl0gZm9yIHIgaW4gY29ubi5leGVjdXRlKCJQUkFHTUEgdGFibGVfaW5mbyh2YWx1YXRpb25zKSIpfQogICAgICAgIGlmIG5vdCBjb2xzOgogICAgICAgICAgICByZXR1cm4gICMg6KGo5bCa5pyq5Yib5bu6KGRiLmluaXRfZGIg6LSf6LSj5bu66KGoO+S4i+asoeiwg+eUqOWNs+S8muihpeWIlykKICAgICAgICBpZiAiZGl2aWRlbmRfeWllbGQiIGluIGNvbHM6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHRyeToKICAgICAgICAgICAgY29ubi5leGVjdXRlKF9NSUdSQVRFX0RJVklERU5EX1lJRUxEKQogICAgICAgICAgICBjb25uLmNvbW1pdCgpCiAgICAgICAgICAgIGxvZy5pbmZvKCJ2YWx1YXRpb25zIOihqOW3sui/geenuzrmlrDlop7liJcgZGl2aWRlbmRfeWllbGQiKQogICAgICAgIGV4Y2VwdCBzcWxpdGUzLk9wZXJhdGlvbmFsRXJyb3IgYXMgZToKICAgICAgICAgICAgaWYgImR1cGxpY2F0ZSBjb2x1bW4iIG5vdCBpbiBzdHIoZSk6CiAgICAgICAgICAgICAgICByYWlzZSAgIyBEQiBsb2NrZWQg562J55yf5a6e6ZSZ6K+v5LiN6IO95b2TIuWIl+W3suWtmOWcqCLlkJ7mjoko5ZCMIGRiLmluaXRfZGIg5oOv5L6LKQoKCmRlZiBzeW5jX3Bvb2xfdmFsdWF0aW9ucyhjZmc6IGRpY3QgfCBOb25lID0gTm9uZSkgLT4gZGljdFtzdHIsIGludF06CiAgICAiIiLogqHnpajmsaDkvLDlgLzlkIzmraUo5bmC562JLElOU0VSVCBPUiBSRVBMQUNFKeOAgui/lOWbniB7Y29kZTog6KGM5pWwfeOAgiIiIgogICAgY2ZnID0gY2ZnIG9yIGxvYWRfY29uZmlnKCkKICAgICMgVjIuMzogQeiCoeiCoeaBr+eOh+WFqOmHj+W9k+aXpeaIqumdouS4gOasoeaLieWPlijlpLHotKXkuI3pmLvmlq0s6IKh5oGv57u05bqm55WZ56m6KTvnvo7ogqEv5riv6IKh5LiN5Y+C5LiOCiAgICBhX2NvZGVzID0gW3NbImNvZGUiXSBmb3IgcyBpbiBjZmdbInN0b2NrX3Bvb2wiXSBpZiBzLmdldCgibWFya2V0Iikgbm90IGluICgidXMiLCAiaGsiKV0KICAgIGRpdl9zbmFwID0gX2ZldGNoX2FfZGl2aWRlbmRfc25hcHNob3QoYV9jb2RlcykKICAgIG1pZ3JhdGVfdmFsdWF0aW9uc19zY2hlbWEoKQogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIHJlc3VsdDogZGljdFtzdHIsIGludF0gPSB7fQogICAgICAgIGZvciBzdG9jayBpbiBjZmdbInN0b2NrX3Bvb2wiXToKICAgICAgICAgICAgY29kZSA9IHN0b2NrWyJjb2RlIl0KICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgaWYgc3RvY2suZ2V0KCJtYXJrZXQiKSA9PSAidXMiOgogICAgICAgICAgICAgICAgICAgIHJvd3MgPSBfZmV0Y2hfdXNfdmFsdWF0aW9uKGNvZGUpCiAgICAgICAgICAgICAgICBlbGlmIHN0b2NrLmdldCgibWFya2V0IikgPT0gImhrIjoKICAgICAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgICAgIHJvd3MgPSBfZmV0Y2hfdXNfdmFsdWF0aW9uKGNvZGUpCiAgICAgICAgICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOiAgIyBub3FhOiBCTEUwMDEgLSB5ZmluYW5jZSDlpLHotKXlm57pgIDnmb7luqbmuK/ogqHkvLDlgLwKICAgICAgICAgICAgICAgICAgICAgICAgbG9nLndhcm5pbmcoInlmaW5hbmNlIOa4r+iCoeS8sOWAvOaLieWPluWksei0pSAlcyzlm57pgIDnmb7luqbmuK/ogqHkvLDlgLw6ICVzIiwgY29kZSwgZSkKICAgICAgICAgICAgICAgICAgICAgICAgcm93cyA9IF9mZXRjaF9oa192YWx1YXRpb25fYmFpZHUoY29kZSkKICAgICAgICAgICAgICAgICAgICAgICAgIyBWMi40OuWbnumAgOWPquihpeS4u+i3r+W+hOe8uuWkseaXpeacn+KAlOKAlOWQjOaXpeW3suacieihjCjmraTliY0geWZpbmFuY2UKICAgICAgICAgICAgICAgICAgICAgICAgIyDlv6vnhaflhpnlhaXnmoQgcGIvcGVfZm9yd2FyZC9mY2ZfeWllbGQvZGl2aWRlbmRfeWllbGQpCiAgICAgICAgICAgICAgICAgICAgICAgICMg5LiN6KKr55m+5bqm5rqQKOS7hSBwZV90dG0p6KaG55uWLOmBv+WFjeWGsuaOieWUr+S4gOadpea6kOeahOWtl+autQogICAgICAgICAgICAgICAgICAgICAgICBleGlzdGluZyA9IHtyWyJ0cmFkZV9kYXRlIl0gZm9yIHIgaW4gY29ubi5leGVjdXRlKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIlNFTEVDVCB0cmFkZV9kYXRlIEZST00gdmFsdWF0aW9ucyBXSEVSRSBjb2RlPT8iLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKGNvZGUsKSkuZmV0Y2hhbGwoKX0KICAgICAgICAgICAgICAgICAgICAgICAgcm93cyA9IFtyIGZvciByIGluIHJvd3MgaWYgclsidHJhZGVfZGF0ZSJdIG5vdCBpbiBleGlzdGluZ10KICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAgcm93cyA9IF9mZXRjaF9hX3ZhbHVhdGlvbihjb2RlKQogICAgICAgICAgICAgICAgICAgIF9tZXJnZV9kaXZpZGVuZF95aWVsZChyb3dzLCBkaXZfc25hcC5nZXQoX25vcm1fYV9jb2RlKGNvZGUpIG9yIGNvZGUpKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMSAtIOWNleelqOWksei0peS4jemYu+aWrQogICAgICAgICAgICAgICAgbG9nLndhcm5pbmcoIuS8sOWAvOaLieWPluWksei0pSAlczogJXMiLCBjb2RlLCBlKQogICAgICAgICAgICAgICAgcmVzdWx0W2NvZGVdID0gMAogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaWYgbm90IHJvd3M6CiAgICAgICAgICAgICAgICByZXN1bHRbY29kZV0gPSAwCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBjb25uLmV4ZWN1dGVtYW55KAogICAgICAgICAgICAgICAgIklOU0VSVCBPUiBSRVBMQUNFIElOVE8gdmFsdWF0aW9ucyIKICAgICAgICAgICAgICAgICIoY29kZSwgdHJhZGVfZGF0ZSwgcGVfdHRtLCBwZV9mb3J3YXJkLCBwYiwgZmNmX3lpZWxkLCBkaXZpZGVuZF95aWVsZCwgc291cmNlKSAiCiAgICAgICAgICAgICAgICAiVkFMVUVTKD8sPyw/LD8sPyw/LD8sPykiLAogICAgICAgICAgICAgICAgWyhjb2RlLCByWyJ0cmFkZV9kYXRlIl0sIHIuZ2V0KCJwZV90dG0iKSwgci5nZXQoInBlX2ZvcndhcmQiKSwKICAgICAgICAgICAgICAgICAgci5nZXQoInBiIiksIHIuZ2V0KCJmY2ZfeWllbGQiKSwgci5nZXQoImRpdmlkZW5kX3lpZWxkIiksCiAgICAgICAgICAgICAgICAgIHJbInNvdXJjZSJdKSBmb3IgciBpbiByb3dzXSwKICAgICAgICAgICAgKQogICAgICAgICAgICBjb25uLmNvbW1pdCgpICAjIOmAkOiCoeaPkOS6pCzlhpnplIHkuI3ot6jnvZHnu5zosIPnlKgKICAgICAgICAgICAgcmVzdWx0W2NvZGVdID0gbGVuKHJvd3MpCiAgICAgICAgICAgIGxvZy5pbmZvKCIlcyDkvLDlgLzlhaXlupMgJWQg6KGMIiwgY29kZSwgbGVuKHJvd3MpKQogICAgIyBWMi43OkEg6IKh5biC5YeA546H5LiN5Zyo55m+5bqmIFBFIOaOpeWPo+mHjOOAguS4jeWbnuWhq+eahOivnSxWMi42IOeahCB1dGlsaXR5IOWOhuWPsuWIhuS9jQogICAgIyDmsLjov5zotbDkuI3liLAgUEIo5bqT6YeMIEEg6IKhIHBiIOWFqOaYryBOVUxMKeOAguWNleelqOWksei0peS4jemYu+aWreOAggogICAgdHJ5OgogICAgICAgIHBiX3VwZGF0ZWQgPSBiYWNrZmlsbF9hX3BiKGFfY29kZXMpCiAgICAgICAgZmlsbGVkID0gc3VtKDEgZm9yIG4gaW4gcGJfdXBkYXRlZC52YWx1ZXMoKSBpZiBuKQogICAgICAgIGxvZy5pbmZvKCJB6IKh5biC5YeA546H5Zue5aGrOiAlZC8lZCDlj6rmnInmm7TmlrAiLCBmaWxsZWQsIGxlbihhX2NvZGVzKSkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogICMgbm9xYTogQkxFMDAxCiAgICAgICAgbG9nLndhcm5pbmcoIuW4guWHgOeOh+WbnuWhq+Wksei0pSzlj5fnrqHliLbotYTkuqfmnKzova7ku43nlKggUEUg5Y6G5Y+y5YiG5L2NOiAlcyIsIGUpCiAgICByZXBhaXJlZCA9IHJlcGFpcl95ZmluYW5jZV9kaXZpZGVuZF91bml0cygpCiAgICBpZiByZXBhaXJlZDoKICAgICAgICBsb2cuaW5mbygi5L+u5q2jIHlmaW5hbmNlIOiCoeaBr+eOh+WNleS9jSAlZCDooYwoPjE1JSUg6Zmk5LulIDEwMCkiLCByZXBhaXJlZCkKICAgIHJldHVybiByZXN1bHQKCgpkZWYgX2ZldGNoX2FfdmFsdWF0aW9uKGNvZGU6IHN0cikgLT4gbGlzdFtkaWN0XToKICAgICIiIkHogqE655m+5bqm6IKh5biC6YCaIFBFKFRUTSkg5pel6aKR5Y6G5Y+yKOaUr+aMgTXlubTljoblj7LliIbkvY0p44CCIiIiCiAgICBkZiA9IGNhbGxfd2l0aF90aW1lb3V0KAogICAgICAgIGFrLnN0b2NrX3poX3ZhbHVhdGlvbl9iYWlkdSwgc3ltYm9sPWNvZGUsIGluZGljYXRvcj0i5biC55uI546HKFRUTSkiLAogICAgICAgIHBlcmlvZD0i5YWo6YOoIiwgdGltZW91dD1GSU5BTkNJQUxfVElNRU9VVCwgd2hhdD1mIkHogqHkvLDlgLx7Y29kZX0iKQogICAgcm93cyA9IFtdCiAgICBmb3IgXywgciBpbiBkZi5pdGVycm93cygpOgogICAgICAgIHYgPSBmbG9hdChyWyJ2YWx1ZSJdKSBpZiBwZC5ub3RuYShyWyJ2YWx1ZSJdKSBlbHNlIE5vbmUKICAgICAgICBpZiB2IGlzIE5vbmUgb3IgdiA8PSAwOgogICAgICAgICAgICBjb250aW51ZSAgIyDkuo/mjZ/mnJ8gUEUg5peg5oSP5LmJLOS4jeWFpeW6kyjliIbkvY3orqHnrpfkvJrliZTpmaQpCiAgICAgICAgcm93cy5hcHBlbmQoeyJ0cmFkZV9kYXRlIjogc3RyKHJbImRhdGUiXSlbOjEwXSwgInBlX3R0bSI6IHYsCiAgICAgICAgICAgICAgICAgICAgICJwZV9mb3J3YXJkIjogTm9uZSwgInBiIjogTm9uZSwgImZjZl95aWVsZCI6IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICJkaXZpZGVuZF95aWVsZCI6IE5vbmUsICJzb3VyY2UiOiAiYmFpZHUifSkKICAgIHJldHVybiByb3dzCgoKZGVmIF9mZXRjaF9hX3BiKGNvZGU6IHN0cikgLT4gbGlzdFtkaWN0XToKICAgICIiIkHogqHluILlh4Dnjofml6XpopEo55m+5bqm6IKh5biC6YCaKeOAguWPl+euoeWItui1hOS6p+eahOS8sOWAvOmUmixQRSDljoblj7LliIbkvY3kvJror6/mnYDjgIIiIiIKICAgIGRmID0gY2FsbF93aXRoX3RpbWVvdXQoCiAgICAgICAgYWsuc3RvY2tfemhfdmFsdWF0aW9uX2JhaWR1LCBzeW1ib2w9Y29kZSwgaW5kaWNhdG9yPSLluILlh4DnjociLAogICAgICAgIHBlcmlvZD0i5YWo6YOoIiwgdGltZW91dD1GSU5BTkNJQUxfVElNRU9VVCwgd2hhdD1mIkHogqHluILlh4Dnjod7Y29kZX0iKQogICAgcm93cyA9IFtdCiAgICBmb3IgXywgciBpbiBkZi5pdGVycm93cygpOgogICAgICAgIHYgPSBfbnVtKHIuZ2V0KCJ2YWx1ZSIpKQogICAgICAgIGlmIHYgaXMgTm9uZSBvciB2IDw9IDA6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgcm93cy5hcHBlbmQoeyJ0cmFkZV9kYXRlIjogc3RyKHJbImRhdGUiXSlbOjEwXSwgInBiIjogcm91bmQodiwgNCl9KQogICAgcmV0dXJuIHJvd3MKCgpkZWYgYmFja2ZpbGxfYV9wYihjb2RlczogbGlzdFtzdHJdIHwgTm9uZSA9IE5vbmUpIC0+IGRpY3Rbc3RyLCBpbnRdOgogICAgIiIi5oqK55m+5bqm5biC5YeA546H5oyJ5pel5pyf5bm25YWl5bey5pyJ5Lyw5YC86KGM44CC5LiN5paw5bu65Y+q5pyJIFBCIOeahOihjCzpgb/lhY3lhrLmjokgUEXjgIIKCiAgICDov5Tlm54ge2NvZGU6IOabtOaWsOihjOaVsH3jgILljZXnpajlpLHotKXkuI3pmLvmlq3jgIIKICAgICIiIgogICAgY2ZnID0gbG9hZF9jb25maWcoKQogICAgaWYgY29kZXMgaXMgTm9uZToKICAgICAgICBjb2RlcyA9IFtzWyJjb2RlIl0gZm9yIHMgaW4gY2ZnWyJzdG9ja19wb29sIl0KICAgICAgICAgICAgICAgICBpZiBzLmdldCgibWFya2V0Iikgbm90IGluICgidXMiLCAiaGsiKV0KICAgIHVwZGF0ZWQ6IGRpY3Rbc3RyLCBpbnRdID0ge30KICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBmb3IgY29kZSBpbiBjb2RlczoKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcm93cyA9IF9mZXRjaF9hX3BiKGNvZGUpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogICMgbm9xYTogQkxFMDAxCiAgICAgICAgICAgICAgICBsb2cud2FybmluZygi5biC5YeA546H5ouJ5Y+W5aSx6LSlICVzOiAlcyIsIGNvZGUsIGUpCiAgICAgICAgICAgICAgICB1cGRhdGVkW2NvZGVdID0gMAogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgbiA9IDAKICAgICAgICAgICAgZm9yIHIgaW4gcm93czoKICAgICAgICAgICAgICAgIGN1ciA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgICAgICAgICAiVVBEQVRFIHZhbHVhdGlvbnMgU0VUIHBiPT8gV0hFUkUgY29kZT0/IEFORCB0cmFkZV9kYXRlPT8gQU5EIHBiIElTIE5VTEwiLAogICAgICAgICAgICAgICAgICAgIChyWyJwYiJdLCBjb2RlLCByWyJ0cmFkZV9kYXRlIl0pKQogICAgICAgICAgICAgICAgbiArPSBjdXIucm93Y291bnQKICAgICAgICAgICAgY29ubi5jb21taXQoKQogICAgICAgICAgICB1cGRhdGVkW2NvZGVdID0gbgogICAgICAgICAgICBsb2cuaW5mbygiJXMg5biC5YeA546H5Zue5aGrICVkIOihjCIsIGNvZGUsIG4pCiAgICByZXR1cm4gdXBkYXRlZAoKCmRlZiBfbnVtKHYpIC0+IGZsb2F0IHwgTm9uZToKICAgICIiIumYsuW+oeaAp+aVsOWAvOi9rOaNojpOb25lL05hTi/pnZ7mlbDlgLwgLT4gTm9uZeOAgiIiIgogICAgdHJ5OgogICAgICAgIGYgPSBmbG9hdCh2KQogICAgICAgIHJldHVybiBOb25lIGlmIHBkLmlzbmEoZikgZWxzZSBmCiAgICBleGNlcHQgKFR5cGVFcnJvciwgVmFsdWVFcnJvcik6CiAgICAgICAgcmV0dXJuIE5vbmUKCgpkZWYgX25vcm1fYV9jb2RlKGNvZGUpIC0+IHN0ciB8IE5vbmU6CiAgICAiIiJB6IKh5Luj56CB5b2S5LiA5Li6IDYg5L2N57qv5pWw5a2X5a2X56ym5LiyKOWFvOWuuSBzaC9zei9iaiDliY3nvIDjgIHmlbTlnosv5rWu54K55Z6L44CB5Y675YmN5a+86Zu2KeOAgiIiIgogICAgaWYgY29kZSBpcyBOb25lOgogICAgICAgIHJldHVybiBOb25lCiAgICBpZiBpc2luc3RhbmNlKGNvZGUsIGZsb2F0KSBhbmQgY29kZS5pc19pbnRlZ2VyKCk6CiAgICAgICAgY29kZSA9IGludChjb2RlKSAgIyBwYW5kYXMg5re35YWlIE5hTiDml7YgY29kZSDliJflj6/og73lj5ggZmxvYXQKICAgIHMgPSBzdHIoY29kZSkuc3RyaXAoKS5sb3dlcigpCiAgICBmb3IgcCBpbiAoInNoIiwgInN6IiwgImJqIik6CiAgICAgICAgaWYgcy5zdGFydHN3aXRoKHApOgogICAgICAgICAgICBzID0gc1tsZW4ocCk6XQogICAgICAgICAgICBicmVhawogICAgaWYgbm90IHMuaXNkaWdpdCgpIG9yIGxlbihzKSA+IDY6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJldHVybiBzLnpmaWxsKDYpCgoKZGVmIF9mZXRjaF9hX2RpdmlkZW5kX2RpcmVjdChjb2RlczogbGlzdFtzdHJdKSAtPiBkaWN0W3N0ciwgZmxvYXQgfCBOb25lXSB8IE5vbmU6CiAgICAiIiLmjInku6PnoIHlkJHkuJzotKLlj5bliIbnuqLmlrnmoYjjgILlhajlpLHotKXov5Tlm54gTm9uZSzorqnosIPnlKjmlrnlm57pgIDlhajph4/miKrpnaLjgIIiIiIKICAgIGZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGUKCiAgICBmcm9tIC5kaXZpZGVuZF9lbSBpbXBvcnQgZGl2aWRlbmRfeWllbGRfcGN0CgogICAgdG9kYXkgPSBkYXRlLnRvZGF5KCkKICAgIG91dDogZGljdFtzdHIsIGZsb2F0IHwgTm9uZV0gPSB7fQogICAgaGl0cyA9IDAKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICBmb3IgY29kZSBpbiBjb2RlczoKICAgICAgICAgICAgbm9ybSA9IF9ub3JtX2FfY29kZShjb2RlKQogICAgICAgICAgICBpZiBub3Qgbm9ybToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHJvdyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgICAgICJTRUxFQ1QgY2xvc2UgRlJPTSBkYWlseV9xdW90ZXMgV0hFUkUgY29kZT0/IE9SREVSIEJZIHRyYWRlX2RhdGUgREVTQyBMSU1JVCAxIiwKICAgICAgICAgICAgICAgIChub3JtLCkpLmZldGNob25lKCkKICAgICAgICAgICAgY2xvc2UgPSByb3dbImNsb3NlIl0gaWYgcm93IGVsc2UgTm9uZQogICAgICAgICAgICB5ID0gZGl2aWRlbmRfeWllbGRfcGN0KG5vcm0sIGNsb3NlLCB0b2RheSkKICAgICAgICAgICAgb3V0W25vcm1dID0geQogICAgICAgICAgICBpZiB5IGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgaGl0cyArPSAxCiAgICBpZiBub3QgaGl0czoKICAgICAgICByZXR1cm4gTm9uZQogICAgbG9nLmluZm8oIkHogqHogqHmga/njofmjInku6PnoIHph43nrpcgJWQvJWQg5Y+qIiwgaGl0cywgbGVuKG91dCkpCiAgICByZXR1cm4gb3V0CgoKZGVmIF9mZXRjaF9hX2RpdmlkZW5kX3NuYXBzaG90KGNvZGVzOiBsaXN0W3N0cl0pIC0+IGRpY3Rbc3RyLCBmbG9hdCB8IE5vbmVdOgogICAgIiIi5Lic6LSi5YiG57qi6YCB6YWN5oiq6Z2iKOaMieaKpeWRiuacn+WFqOmHjykgLT4ge2NvZGU6IOiCoeaBr+eOhyV944CCCgogICAgVjIuNCDlj6PlvoTkv67lpI065Y6f5a6e546w55u05o6l5Y+WIueOsOmHkeWIhue6oi3ogqHmga/njoci5YiX4oCU4oCU6K+l5YiX5oyJKirpooTmoYjlhazlkYrml6XogqHku7cqKgogICAg6K6h566XKOWunua1iyA2MDEwODggMjAyNSDlubTmiqXmlrnmoYg6MS4wMyDlhYMgw7cg6aKE5qGI5pel6IKh5Lu3IDQyLjA0ID0gMi40NSUs6ICM546w5Lu3CiAgICA1MC44NixUdG0g5bqU5Li6IH41LjklKSzlr7zoh7Tpq5jogqHmga/ogqHooqvns7vnu5/mgKfkvY7kvLDjgILmlLnkuLo65q+P6IKh6IKh5YipCiAgICBEUFMgPSAi546w6YeR5YiG57qiLeeOsOmHkeWIhue6ouavlOS+iyIo5q+PMTDogqHmtL5Y5YWDKS8xMCzmsYfmgLsi5pyA6L+R5a6M5pW06LSi5bm0CiAgICAo5bm05oqlK+S4reaKpSkrIOacrOW5tOS4reaKpSLkuInmnJ/mlrnmoYjnmoQgRFBTLOWGjeeUqCBkYWlseV9xdW90ZXMg5pyA5paw5pS255uY5Lu36YeN566XOgogICAg6IKh5oGv546HJSA9IM6jRFBTIMO3IOacgOaWsOaUtuebmOS7tyDDlyAxMDDjgIJEUFMg57y65aSx5pe25Zue6YCA5pen6IKh5oGv546H5YiXKMOXMTAwLAogICAg6ZmI5pen5Y+j5b6E5L2G5Y+v55SoKTvlho3nvLrlpLEgTm9uZeOAguaOpeWPo+Wksei0pS/nu5PmnoTlj5jljJbkuI3pmLvloZ7kvLDlgLzkuLvmtYHnqIvjgIIKICAgICIiIgogICAgaWYgbm90IGNvZGVzOgogICAgICAgIHJldHVybiB7fQogICAgZGlyZWN0ID0gX2ZldGNoX2FfZGl2aWRlbmRfZGlyZWN0KGNvZGVzKQogICAgaWYgZGlyZWN0OgogICAgICAgIHJldHVybiBkaXJlY3QKICAgIGxvZy53YXJuaW5nKCLmjInku6PnoIHmi4nliIbnuqLmsqHmnInnu5Pmnpws5Zue6YCA5Lic6LSi5YWo6YeP5oiq6Z2iIikKICAgIHdhbnQgPSB7X25vcm1fYV9jb2RlKGMpIGZvciBjIGluIGNvZGVzfQogICAgd2FudC5kaXNjYXJkKE5vbmUpCiAgICB0b2RheSA9IHBkLlRpbWVzdGFtcC50b2RheSgpCiAgICAjIOacgOi/keS4gOS4quW3suaKq+mcsuW5tOaKpeeahOi0ouW5tDo1IOaciOWQjuWPluS4iuS4gOW5tCwxfjQg5pyI5bm05oql5a2j5Y+W5YaN5LiK5LiA5bm0CiAgICBmeSA9IHRvZGF5LnllYXIgLSAxIGlmIHRvZGF5Lm1vbnRoID49IDUgZWxzZSB0b2RheS55ZWFyIC0gMgogICAgZHBzX3N1bTogZGljdFtzdHIsIGZsb2F0XSA9IHt9CiAgICBzdGFsZV9kdjogZGljdFtzdHIsIGZsb2F0XSA9IHt9CiAgICBmb3IgcGVyaW9kIGluIChmIntmeX0xMjMxIiwgZiJ7Znl9MDYzMCIsIGYie2Z5ICsgMX0wNjMwIik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBkZiA9IGNhbGxfd2l0aF90aW1lb3V0KGFrLnN0b2NrX2ZocHNfZW0sIGRhdGU9cGVyaW9kLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpbWVvdXQ9RklOQU5DSUFMX1RJTUVPVVQsIHdoYXQ9ZiJB6IKh5YiG57qi5oiq6Z2ie3BlcmlvZH0iKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogICMgbm9xYTogQkxFMDAxIC0g6IKh5oGv57u05bqm5aSx6LSl5LiN6Zi75aGe5Li75rWB56iLCiAgICAgICAgICAgIGxvZy53YXJuaW5nKCJB6IKh5YiG57qi5oiq6Z2iICVzIOiOt+WPluWksei0pTogJXMiLCBwZXJpb2QsIGUpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYgZGYgaXMgTm9uZSBvciBnZXRhdHRyKGRmLCAiZW1wdHkiLCBUcnVlKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBjb2RlX2NvbCA9ICLku6PnoIEiIGlmICLku6PnoIEiIGluIGRmLmNvbHVtbnMgZWxzZSBOb25lCiAgICAgICAgZHBzX2NvbCA9ICLnjrDph5HliIbnuqIt546w6YeR5YiG57qi5q+U5L6LIiBpZiAi546w6YeR5YiG57qiLeeOsOmHkeWIhue6ouavlOS+iyIgaW4gZGYuY29sdW1ucyBlbHNlIE5vbmUKICAgICAgICBkeV9jb2wgPSAi546w6YeR5YiG57qiLeiCoeaBr+eOhyIgaWYgIueOsOmHkeWIhue6oi3ogqHmga/njociIGluIGRmLmNvbHVtbnMgZWxzZSBOb25lCiAgICAgICAgaWYgY29kZV9jb2wgaXMgTm9uZSBvciAoZHBzX2NvbCBpcyBOb25lIGFuZCBkeV9jb2wgaXMgTm9uZSk6CiAgICAgICAgICAgIGxvZy53YXJuaW5nKCJB6IKh5YiG57qi5oiq6Z2iICVzIOe8uuWwkSDku6PnoIEv5YiG57qiIOWIlyjmjqXlj6Pnu5PmnoTlj5jljJY/KSzot7Pov4ciLCBwZXJpb2QpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZm9yIF8sIHIgaW4gZGYuaXRlcnJvd3MoKToKICAgICAgICAgICAgYyA9IF9ub3JtX2FfY29kZShyLmdldChjb2RlX2NvbCkpCiAgICAgICAgICAgIGlmIGMgaXMgTm9uZSBvciBjIG5vdCBpbiB3YW50OgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgZHBzID0gX251bShyLmdldChkcHNfY29sKSkgaWYgZHBzX2NvbCBlbHNlIE5vbmUKICAgICAgICAgICAgaWYgZHBzIGlzIG5vdCBOb25lIGFuZCBkcHMgPiAwOgogICAgICAgICAgICAgICAgZHBzX3N1bVtjXSA9IGRwc19zdW0uZ2V0KGMsIDAuMCkgKyBkcHMgLyAxMC4wICAjIOavjzEw6IKh5rS+WOWFgyAtPiDmr4/ogqEKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIGR2ID0gX251bShyLmdldChkeV9jb2wpKSBpZiBkeV9jb2wgZWxzZSBOb25lCiAgICAgICAgICAgICAgICBpZiBjIG5vdCBpbiBzdGFsZV9kdiBhbmQgZHYgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICAgICAgc3RhbGVfZHZbY10gPSByb3VuZChkdiAqIDEwMCwgMikKICAgICMg5pep5pyf5bm05bqm5Zue6YCAKOaXp+iCoeaBr+eOh+WIl+WPo+W+hCk65Y+q6KGl5LiK6Z2i5LiJ5pyf6YO95rKh5oqr6Zyy5pa55qGI55qE5Luj56CBCiAgICBtaXNzaW5nID0gW2MgZm9yIGMgaW4gd2FudCBpZiBjIG5vdCBpbiBkcHNfc3VtIGFuZCBjIG5vdCBpbiBzdGFsZV9kdl0KICAgIGZvciB5ZWFyIGluIHJhbmdlKGZ5IC0gMSwgZnkgLSA0LCAtMSk6CiAgICAgICAgaWYgbm90IG1pc3Npbmc6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgcGVyaW9kID0gZiJ7eWVhcn0xMjMxIgogICAgICAgIHRyeToKICAgICAgICAgICAgZGYgPSBjYWxsX3dpdGhfdGltZW91dChhay5zdG9ja19maHBzX2VtLCBkYXRlPXBlcmlvZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aW1lb3V0PUZJTkFOQ0lBTF9USU1FT1VULCB3aGF0PWYiQeiCoeWIhue6ouaIqumdontwZXJpb2R9IikKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMQogICAgICAgICAgICBsb2cud2FybmluZygiQeiCoeWIhue6ouaIqumdoiAlcyDojrflj5blpLHotKU6ICVzIiwgcGVyaW9kLCBlKQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGRmIGlzIE5vbmUgb3IgZ2V0YXR0cihkZiwgImVtcHR5IiwgVHJ1ZSk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgY29kZV9jb2wgPSAi5Luj56CBIiBpZiAi5Luj56CBIiBpbiBkZi5jb2x1bW5zIGVsc2UgTm9uZQogICAgICAgIGR5X2NvbCA9ICLnjrDph5HliIbnuqIt6IKh5oGv546HIiBpZiAi546w6YeR5YiG57qiLeiCoeaBr+eOhyIgaW4gZGYuY29sdW1ucyBlbHNlIE5vbmUKICAgICAgICBpZiBjb2RlX2NvbCBpcyBOb25lIG9yIGR5X2NvbCBpcyBOb25lOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGZvciBfLCByIGluIGRmLml0ZXJyb3dzKCk6CiAgICAgICAgICAgIGMgPSBfbm9ybV9hX2NvZGUoci5nZXQoY29kZV9jb2wpKQogICAgICAgICAgICBpZiBjIGluIG1pc3Npbmc6CiAgICAgICAgICAgICAgICBkdiA9IF9udW0oci5nZXQoZHlfY29sKSkKICAgICAgICAgICAgICAgIGlmIGR2IGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgICAgIHN0YWxlX2R2W2NdID0gcm91bmQoZHYgKiAxMDAsIDIpCiAgICAgICAgICAgICAgICAgICAgbWlzc2luZy5yZW1vdmUoYykKICAgICMg5pyA5paw5pS255uY5Lu35L2c5Li66YeN566X5YiG5q+NKOmAkOeggeWPliBkYWlseV9xdW90ZXMg5pyA5paw5LiA6KGMKQogICAgY2xvc2VzOiBkaWN0W3N0ciwgZmxvYXQgfCBOb25lXSA9IHt9CiAgICBpZiBkcHNfc3VtOgogICAgICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICAgICAgZm9yIGMgaW4gZHBzX3N1bToKICAgICAgICAgICAgICAgIHJvdyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgICAgICAgICAiU0VMRUNUIGNsb3NlIEZST00gZGFpbHlfcXVvdGVzIFdIRVJFIGNvZGU9PyAiCiAgICAgICAgICAgICAgICAgICAgIk9SREVSIEJZIHRyYWRlX2RhdGUgREVTQyBMSU1JVCAxIiwgKGMsKSkuZmV0Y2hvbmUoKQogICAgICAgICAgICAgICAgY2xvc2VzW2NdID0gcm93WyJjbG9zZSJdIGlmIHJvdyBlbHNlIE5vbmUKICAgIHNuYXBzaG90OiBkaWN0W3N0ciwgZmxvYXQgfCBOb25lXSA9IHt9CiAgICBmb3IgYyBpbiB3YW50OgogICAgICAgIGQgPSBkcHNfc3VtLmdldChjKQogICAgICAgIGlmIGQ6CiAgICAgICAgICAgIGNsb3NlID0gY2xvc2VzLmdldChjKQogICAgICAgICAgICBzbmFwc2hvdFtjXSA9IHJvdW5kKGQgLyBjbG9zZSAqIDEwMCwgMikgaWYgY2xvc2UgZWxzZSBzdGFsZV9kdi5nZXQoYykKICAgICAgICBlbHNlOgogICAgICAgICAgICBzbmFwc2hvdFtjXSA9IHN0YWxlX2R2LmdldChjKQogICAgZmlsbGVkID0gc3VtKDEgZm9yIHYgaW4gc25hcHNob3QudmFsdWVzKCkgaWYgdiBpcyBub3QgTm9uZSkKICAgIGlmIG5vdCBmaWxsZWQ6CiAgICAgICAgbG9nLndhcm5pbmcoIkHogqHliIbnuqLmiKrpnaLmnKrljLnphY3liLDmsaDlhoXku7vkvZXku6PnoIEs5pys6L2u6IKh5oGv57u05bqm57y65aSxIikKICAgIGVsc2U6CiAgICAgICAgbG9nLmluZm8oIkHogqHogqHmga/njofmiKrpnaLljLnphY0gJWQvJWQg5Y+qKERQU8OX5pyA5paw5pS255uY5Lu36YeN566XKSIsIGZpbGxlZCwgbGVuKHdhbnQpKQogICAgcmV0dXJuIHNuYXBzaG90CgoKZGVmIF9tZXJnZV9kaXZpZGVuZF95aWVsZChyb3dzOiBsaXN0W2RpY3RdLCBkdjogZmxvYXQgfCBOb25lKSAtPiBOb25lOgogICAgIiIi5oqK5b2T5pel6IKh5oGv546H5bm25YWl5pyA5paw5LiA5p2h5Lyw5YC86KGMKOS4jiBwZV90dG0g5ZCM5LiA6KGM5YWl5bqTLHNvdXJjZSDorrAgZWFzdG1vbmV5X2ZocHMp44CCIiIiCiAgICBpZiBub3Qgcm93cyBvciBkdiBpcyBOb25lOgogICAgICAgIHJldHVybgogICAgbGF0ZXN0ID0gbWF4KHJvd3MsIGtleT1sYW1iZGEgcjogclsidHJhZGVfZGF0ZSJdKQogICAgbGF0ZXN0WyJkaXZpZGVuZF95aWVsZCJdID0gZHYKICAgIGxhdGVzdFsic291cmNlIl0gPSAiZWFzdG1vbmV5X2ZocHMiCgoKZGVmIHJlcGFpcl95ZmluYW5jZV9kaXZpZGVuZF91bml0cygpIC0+IGludDoKICAgICIiIuS/ruato+W3suWFpeW6k+eahCB5ZmluYW5jZSDogqHmga/njofjgII+MTUlIOeahOihjOmZpOS7pSAxMDDjgILluYLnrYnjgIIKCiAgICDlj6rliqggc291cmNlPSd5ZmluYW5jZSfjgIJBIOiCoei1sCBEUFPDt+aUtuebmOS7tyzkuI3lnKjov5nph4zjgIIKICAgICIiIgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIGN1ciA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlVQREFURSB2YWx1YXRpb25zIFNFVCBkaXZpZGVuZF95aWVsZCA9IFJPVU5EKGRpdmlkZW5kX3lpZWxkIC8gMTAwLjAsIDIpICIKICAgICAgICAgICAgIldIRVJFIHNvdXJjZSA9ICd5ZmluYW5jZScgQU5EIGRpdmlkZW5kX3lpZWxkID4gMTUiCiAgICAgICAgKQogICAgICAgIGNvbm4uY29tbWl0KCkKICAgICAgICByZXR1cm4gY3VyLnJvd2NvdW50CgoKZGVmIF9mZXRjaF91c192YWx1YXRpb24odGlja2VyOiBzdHIpIC0+IGxpc3RbZGljdF06CiAgICAiIiLnvo7ogqEv5riv6IKhOnlmaW5hbmNlIC5pbmZvIOW/q+eFpyjlj6rlhaXmnIDov5HkuIDooYw75Y6G5Y+yIFBFIOW+heaOpeWFpSnjgIJWMi4zIOWinuWKoOiCoeaBr+eOh+OAggoKICAgIOa4r+iCoeebtOaOpeS8oCAiLkhLIiDlkI7nvIDku6PnoIEs5LiO576O6IKh5ZCM6Lev5b6E44CC6IKh5oGv546H5LyY5YWI55SoCiAgICDmr4/ogqHogqHliKnDt+eOsOS7tyzpgb/lhY0gZGl2aWRlbmRZaWVsZCDlnKggeWZpbmFuY2UgMS54IOmHjOW3sue7j+aYr+eZvuWIhuaVsOWNtOWGjSDDlzEwMOOAggogICAgIiIiCiAgICBpbXBvcnQgeWZpbmFuY2UgYXMgeWYKCiAgICBkZWYgX3B1bGwoKToKICAgICAgICByZXR1cm4geWYuVGlja2VyKHRpY2tlcikuaW5mbwoKICAgIGluZm8gPSBjYWxsX3dpdGhfdGltZW91dChfcHVsbCwgdGltZW91dD1GSU5BTkNJQUxfVElNRU9VVCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aGF0PWYi576O6IKhL+a4r+iCoeS8sOWAvHt0aWNrZXJ9IikKCiAgICBkZWYgX2YodikgLT4gZmxvYXQgfCBOb25lOgogICAgICAgIHRyeToKICAgICAgICAgICAgZiA9IGZsb2F0KHYpCiAgICAgICAgICAgIHJldHVybiBOb25lIGlmIHBkLmlzbmEoZikgZWxzZSBmCiAgICAgICAgZXhjZXB0IChUeXBlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgIGZjZl95aWVsZCA9IE5vbmUKICAgIGZjZiwgbWNhcCA9IF9mKGluZm8uZ2V0KCJmcmVlQ2FzaGZsb3ciKSksIF9mKGluZm8uZ2V0KCJtYXJrZXRDYXAiKSkKICAgIGlmIGZjZiBpcyBub3QgTm9uZSBhbmQgbWNhcDoKICAgICAgICBmY2ZfeWllbGQgPSByb3VuZChmY2YgLyBtY2FwICogMTAwLCAyKQogICAgcmF0ZSA9IF9mKGluZm8uZ2V0KCJ0cmFpbGluZ0FubnVhbERpdmlkZW5kUmF0ZSIpKQogICAgaWYgcmF0ZSBpcyBOb25lOgogICAgICAgIHJhdGUgPSBfZihpbmZvLmdldCgiZGl2aWRlbmRSYXRlIikpCiAgICBwcmljZSA9IChfZihpbmZvLmdldCgiY3VycmVudFByaWNlIikpIG9yIF9mKGluZm8uZ2V0KCJyZWd1bGFyTWFya2V0UHJpY2UiKSkKICAgICAgICAgICAgIG9yIF9mKGluZm8uZ2V0KCJwcmV2aW91c0Nsb3NlIikpKQogICAgaWYgcmF0ZSBpcyBub3QgTm9uZSBhbmQgcHJpY2UgYW5kIHByaWNlID4gMCBhbmQgcmF0ZSA+PSAwOgogICAgICAgIGRpdmlkZW5kX3lpZWxkID0gcm91bmQocmF0ZSAvIHByaWNlICogMTAwLCAyKQogICAgICAgIGlmIGRpdmlkZW5kX3lpZWxkID4gMTU6CiAgICAgICAgICAgIGRpdmlkZW5kX3lpZWxkID0gcm91bmQoZGl2aWRlbmRfeWllbGQgLyAxMDAsIDIpCiAgICBlbHNlOgogICAgICAgIGRpdmlkZW5kX3lpZWxkID0gbm9ybWFsaXplX2RpdmlkZW5kX3lpZWxkKF9mKGluZm8uZ2V0KCJkaXZpZGVuZFlpZWxkIikpKQogICAgcmV0dXJuIFt7CiAgICAgICAgInRyYWRlX2RhdGUiOiBwZC5UaW1lc3RhbXAudG9kYXkoKS5zdHJmdGltZSgiJVktJW0tJWQiKSwKICAgICAgICAicGVfdHRtIjogX2YoaW5mby5nZXQoInRyYWlsaW5nUEUiKSksCiAgICAgICAgInBlX2ZvcndhcmQiOiBfZihpbmZvLmdldCgiZm9yd2FyZFBFIikpLAogICAgICAgICJwYiI6IF9mKGluZm8uZ2V0KCJwcmljZVRvQm9vayIpKSwKICAgICAgICAiZmNmX3lpZWxkIjogZmNmX3lpZWxkLAogICAgICAgICJkaXZpZGVuZF95aWVsZCI6IGRpdmlkZW5kX3lpZWxkLAogICAgICAgICJzb3VyY2UiOiAieWZpbmFuY2UiLAogICAgfV0KCgpkZWYgX2ZldGNoX2hrX3ZhbHVhdGlvbl9iYWlkdShjb2RlOiBzdHIpIC0+IGxpc3RbZGljdF06CiAgICAiIiLmuK/ogqE655m+5bqm6IKh5biC6YCaIFBFKFRUTSkoeWZpbmFuY2Ug55qE5Zue6YCA5rqQKSzkuI4gX2ZldGNoX2FfdmFsdWF0aW9uIOi+k+WHuuWQjOaehOOAggoKICAgIHN0b2NrX2hrX3ZhbHVhdGlvbl9iYWlkdSDov5Tlm54gZGF0ZS92YWx1ZSDkuKTliJfml6XpopHluo/liJc7cGVfZm9yd2FyZC9wYi8KICAgIGZjZl95aWVsZC9kaXZpZGVuZF95aWVsZCDmuK/ogqHmupDmmoLml6As572uIE5vbmUo6IKh5oGv546H6LWwIHlmaW5hbmNlIOS4u+i3r+W+hCnjgIIKICAgICIiIgogICAgc3ltYm9sID0gY29kZVs6LTNdLnpmaWxsKDUpIGlmIGNvZGUudXBwZXIoKS5lbmRzd2l0aCgiLkhLIikgZWxzZSBzdHIoY29kZSkuemZpbGwoNSkKICAgIGRmID0gY2FsbF93aXRoX3RpbWVvdXQoCiAgICAgICAgYWsuc3RvY2tfaGtfdmFsdWF0aW9uX2JhaWR1LCBzeW1ib2w9c3ltYm9sLCBpbmRpY2F0b3I9IuW4guebiOeOhyhUVE0pIiwKICAgICAgICBwZXJpb2Q9Iui/keS4gOW5tCIsIHRpbWVvdXQ9RklOQU5DSUFMX1RJTUVPVVQsIHdoYXQ9ZiLnmb7luqbmuK/ogqHkvLDlgLx7Y29kZX0iKQogICAgcm93cyA9IFtdCiAgICBmb3IgXywgciBpbiBkZi5pdGVycm93cygpOgogICAgICAgIHYgPSBmbG9hdChyWyJ2YWx1ZSJdKSBpZiBwZC5ub3RuYShyWyJ2YWx1ZSJdKSBlbHNlIE5vbmUKICAgICAgICBpZiB2IGlzIE5vbmUgb3IgdiA8PSAwOgogICAgICAgICAgICBjb250aW51ZSAgIyDkuo/mjZ/mnJ8gUEUg5peg5oSP5LmJLOS4jeWFpeW6kyjliIbkvY3orqHnrpfkvJrliZTpmaQpCiAgICAgICAgcm93cy5hcHBlbmQoeyJ0cmFkZV9kYXRlIjogc3RyKHJbImRhdGUiXSlbOjEwXSwgInBlX3R0bSI6IHYsCiAgICAgICAgICAgICAgICAgICAgICJwZV9mb3J3YXJkIjogTm9uZSwgInBiIjogTm9uZSwgImZjZl95aWVsZCI6IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICJkaXZpZGVuZF95aWVsZCI6IE5vbmUsICJzb3VyY2UiOiAiYmFpZHVfaGsifSkKICAgIHJldHVybiByb3dzCgoKZGVmIGxvYWRfbGF0ZXN0X3ZhbHVhdGlvbihjb2RlOiBzdHIpIC0+IGRpY3QgfCBOb25lOgogICAgIiIi5pyA6L+R5LiA6KGM5Lyw5YC844CCIiIiCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgcm93ID0gY29ubi5leGVjdXRlKAogICAgICAgICAgICAiU0VMRUNUICogRlJPTSB2YWx1YXRpb25zIFdIRVJFIGNvZGU9PyBPUkRFUiBCWSB0cmFkZV9kYXRlIERFU0MgTElNSVQgMSIsCiAgICAgICAgICAgIChjb2RlLCksCiAgICAgICAgKS5mZXRjaG9uZSgpCiAgICByZXR1cm4gZGljdChyb3cpIGlmIHJvdyBlbHNlIE5vbmUKCgpkZWYgbG9hZF9wZV9oaXN0b3J5KGNvZGU6IHN0ciwgbGltaXQ6IGludCA9IDE1MDApIC0+IGxpc3RbZmxvYXRdOgogICAgIiIiUEUoVFRNKSDljoblj7Lluo/liJco5Y2H5bqPKSznlKjkuo7oh6rouqvljoblj7LliIbkvY3jgIIiIiIKICAgIHdpdGggZ2V0X2RiKCkgYXMgY29ubjoKICAgICAgICByb3dzID0gY29ubi5leGVjdXRlKAogICAgICAgICAgICAiU0VMRUNUIHBlX3R0bSBGUk9NIChTRUxFQ1QgcGVfdHRtLCB0cmFkZV9kYXRlIEZST00gdmFsdWF0aW9ucyAiCiAgICAgICAgICAgICJXSEVSRSBjb2RlPT8gT1JERVIgQlkgdHJhZGVfZGF0ZSBERVNDIExJTUlUID8pIE9SREVSIEJZIHRyYWRlX2RhdGUgQVNDIiwKICAgICAgICAgICAgKGNvZGUsIGxpbWl0KSwKICAgICAgICApLmZldGNoYWxsKCkKICAgIHJldHVybiBbclsicGVfdHRtIl0gZm9yIHIgaW4gcm93cyBpZiByWyJwZV90dG0iXSBpcyBub3QgTm9uZV0KCgpkZWYgbG9hZF9wYl9oaXN0b3J5KGNvZGU6IHN0ciwgbGltaXQ6IGludCA9IDE1MDApIC0+IGxpc3RbZmxvYXRdOgogICAgIiIi5biC5YeA546H5Y6G5Y+y5bqP5YiXKOWNh+W6jynjgILlj5fnrqHliLbotYTkuqfnlKjlroPlgZrljoblj7LliIbkvY0s5LiN55SoIFBF44CCIiIiCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgcm93cyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCBwYiBGUk9NIChTRUxFQ1QgcGIsIHRyYWRlX2RhdGUgRlJPTSB2YWx1YXRpb25zICIKICAgICAgICAgICAgIldIRVJFIGNvZGU9PyBBTkQgcGIgSVMgTk9UIE5VTEwgT1JERVIgQlkgdHJhZGVfZGF0ZSBERVNDIExJTUlUID8pICIKICAgICAgICAgICAgIk9SREVSIEJZIHRyYWRlX2RhdGUgQVNDIiwKICAgICAgICAgICAgKGNvZGUsIGxpbWl0KSwKICAgICAgICApLmZldGNoYWxsKCkKICAgIHJldHVybiBbclsicGIiXSBmb3IgciBpbiByb3dzIGlmIHJbInBiIl0gaXMgbm90IE5vbmVdCg==
+"""估值数据采集(V2.2 文档第7节 Market/Valuation 字典;V2.3 起含股息率维度)。
+
+A股: 百度股市通估值接口(stock_zh_valuation_baidu),拿 PE(TTM) 日频历史,
+     支持"自身5年历史分位"与池内同行分位。
+     股息率:东方财富分红送配接口(stock_fhps_em,按报告期全量截面)取最近一个
+     已披露年报年度的"现金分红-股息率"(小数×100 转百分比),并入最新一条
+     估值行入库,source 记 eastmoney_fhps;失败吞异常返回 None,不阻塞估值主流程。
+美股: yfinance .info 的 trailingPE/forwardPE + freeCashflow/marketCap(FCF 收益率)
+     与股息率(优先每股股利÷现价;dividendYield 按 normalize_dividend_yield 归一,
+     不再无条件 ×100),同一快照写入;
+     Yahoo 不提供 5 年 PE 历史,历史分位 N/A(置信度随之降低)。
+     A 股市净率在 sync 末尾由 backfill_a_pb 回填,否则 utility 的 PB 历史分位没有数据。
+
+表 valuations(code, trade_date, pe_ttm, pe_forward, pb, fcf_yield, dividend_yield, source):
+A股每票全量历史入库(约 600~3000 行/票),美股只入最近一行快照。
+dividend_yield 为 V2.3 新增列;db.py 的 SCHEMA 不在本模块写范围,老库由
+migrate_valuations_schema() 幂等补齐(PRAGMA table_info 检查后 ALTER,
+惯例同 db.init_db 的 MIGRATIONS)。
+"""
+
+from __future__ import annotations
+
+import logging
+import sqlite3
+
+import akshare as ak
+import pandas as pd
+
+from ..config import load_config
+from ..db import get_db
+from ._net import FINANCIAL_TIMEOUT, QUOTE_TIMEOUT, call_with_timeout
+from .yield_unit import normalize_dividend_yield
+
+log = logging.getLogger(__name__)
+
+# V2.3 股息率列迁移:老库补列(SQLite 无列级 IF NOT EXISTS,先 PRAGMA 检查)
+_MIGRATE_DIVIDEND_YIELD = "ALTER TABLE valuations ADD COLUMN dividend_yield REAL"
+
+
+def migrate_valuations_schema() -> None:
+    """幂等迁移(V2.3):valuations 表补齐 dividend_yield 列。
+
+    pipeline.run_pipeline 在 init_db() 后调用;sync_pool_valuations 写路径
+    亦防御性调用。新库由 db.SCHEMA 建表(无该列)后同路径补齐,老库直接补列。
+    """
+    with get_db() as conn:
+        cols = {r["name"] for r in conn.execute("PRAGMA table_info(valuations)")}
+        if not cols:
+            return  # 表尚未创建(db.init_db 负责建表;下次调用即会补列)
+        if "dividend_yield" in cols:
+            return
+        try:
+            conn.execute(_MIGRATE_DIVIDEND_YIELD)
+            conn.commit()
+            log.info("valuations 表已迁移:新增列 dividend_yield")
+        except sqlite3.OperationalError as e:
+            if "duplicate column" not in str(e):
+                raise  # DB locked 等真实错误不能当"列已存在"吞掉(同 db.init_db 惯例)
+
+
+def sync_pool_valuations(cfg: dict | None = None) -> dict[str, int]:
+    """股票池估值同步(幂等,INSERT OR REPLACE)。返回 {code: 行数}。"""
+    cfg = cfg or load_config()
+    # V2.3: A股股息率全量当日截面一次拉取(失败不阻断,股息维度留空);美股/港股不参与
+    a_codes = [s["code"] for s in cfg["stock_pool"] if s.get("market") not in ("us", "hk")]
+    div_snap = _fetch_a_dividend_snapshot(a_codes)
+    migrate_valuations_schema()
+    with get_db() as conn:
+        result: dict[str, int] = {}
+        for stock in cfg["stock_pool"]:
+            code = stock["code"]
+            try:
+                if stock.get("market") == "us":
+                    rows = _fetch_us_valuation(code)
+                elif stock.get("market") == "hk":
+                    try:
+                        rows = _fetch_us_valuation(code)
+                    except Exception as e:  # noqa: BLE001 - yfinance 失败回退百度港股估值
+                        log.warning("yfinance 港股估值拉取失败 %s,回退百度港股估值: %s", code, e)
+                        rows = _fetch_hk_valuation_baidu(code)
+                        # V2.4:回退只补主路径缺失日期——同日已有行(此前 yfinance
+                        # 快照写入的 pb/pe_forward/fcf_yield/dividend_yield)
+                        # 不被百度源(仅 pe_ttm)覆盖,避免冲掉唯一来源的字段
+                        existing = {r["trade_date"] for r in conn.execute(
+                            "SELECT trade_date FROM valuations WHERE code=?",
+                            (code,)).fetchall()}
+                        rows = [r for r in rows if r["trade_date"] not in existing]
+                else:
+                    rows = _fetch_a_valuation(code)
+                    _merge_dividend_yield(rows, div_snap.get(_norm_a_code(code) or code))
+            except Exception as e:  # noqa: BLE001 - 单票失败不阻断
+                log.warning("估值拉取失败 %s: %s", code, e)
+                result[code] = 0
+                continue
+            if not rows:
+                result[code] = 0
+                continue
+            conn.executemany(
+                "INSERT OR REPLACE INTO valuations"
+                "(code, trade_date, pe_ttm, pe_forward, pb, fcf_yield, dividend_yield, source) "
+                "VALUES(?,?,?,?,?,?,?,?)",
+                [(code, r["trade_date"], r.get("pe_ttm"), r.get("pe_forward"),
+                  r.get("pb"), r.get("fcf_yield"), r.get("dividend_yield"),
+                  r["source"]) for r in rows],
+            )
+            conn.commit()  # 逐股提交,写锁不跨网络调用
+            result[code] = len(rows)
+            log.info("%s 估值入库 %d 行", code, len(rows))
+    # V2.7:A 股市净率不在百度 PE 接口里。不回填的话,V2.6 的 utility 历史分位
+    # 永远走不到 PB(库里 A 股 pb 全是 NULL)。单票失败不阻断。
+    try:
+        pb_updated = backfill_a_pb(a_codes)
+        filled = sum(1 for n in pb_updated.values() if n)
+        log.info("A股市净率回填: %d/%d 只有更新", filled, len(a_codes))
+    except Exception as e:  # noqa: BLE001
+        log.warning("市净率回填失败,受管制资产本轮仍用 PE 历史分位: %s", e)
+    repaired = repair_yfinance_dividend_units()
+    if repaired:
+        log.info("修正 yfinance 股息率单位 %d 行(>15%% 除以 100)", repaired)
+    return result
+
+
+def _fetch_a_valuation(code: str) -> list[dict]:
+    """A股:百度股市通 PE(TTM) 日频历史(支持5年历史分位)。"""
+    df = call_with_timeout(
+        ak.stock_zh_valuation_baidu, symbol=code, indicator="市盈率(TTM)",
+        period="全部", timeout=FINANCIAL_TIMEOUT, what=f"A股估值{code}")
+    rows = []
+    for _, r in df.iterrows():
+        v = float(r["value"]) if pd.notna(r["value"]) else None
+        if v is None or v <= 0:
+            continue  # 亏损期 PE 无意义,不入库(分位计算会剔除)
+        rows.append({"trade_date": str(r["date"])[:10], "pe_ttm": v,
+                     "pe_forward": None, "pb": None, "fcf_yield": None,
+                     "dividend_yield": None, "source": "baidu"})
+    return rows
+
+
+def _fetch_a_pb(code: str) -> list[dict]:
+    """A股市净率日频(百度股市通)。受管制资产的估值锚,PE 历史分位会误杀。"""
+    df = call_with_timeout(
+        ak.stock_zh_valuation_baidu, symbol=code, indicator="市净率",
+        period="全部", timeout=FINANCIAL_TIMEOUT, what=f"A股市净率{code}")
+    rows = []
+    for _, r in df.iterrows():
+        v = _num(r.get("value"))
+        if v is None or v <= 0:
+            continue
+        rows.append({"trade_date": str(r["date"])[:10], "pb": round(v, 4)})
+    return rows
+
+
+def backfill_a_pb(codes: list[str] | None = None) -> dict[str, int]:
+    """把百度市净率按日期并入已有估值行。不新建只有 PB 的行,避免冲掉 PE。
+
+    返回 {code: 更新行数}。单票失败不阻断。
+    """
+    cfg = load_config()
+    if codes is None:
+        codes = [s["code"] for s in cfg["stock_pool"]
+                 if s.get("market") not in ("us", "hk")]
+    updated: dict[str, int] = {}
+    with get_db() as conn:
+        for code in codes:
+            try:
+                rows = _fetch_a_pb(code)
+            except Exception as e:  # noqa: BLE001
+                log.warning("市净率拉取失败 %s: %s", code, e)
+                updated[code] = 0
+                continue
+            n = 0
+            for r in rows:
+                cur = conn.execute(
+                    "UPDATE valuations SET pb=? WHERE code=? AND trade_date=? AND pb IS NULL",
+                    (r["pb"], code, r["trade_date"]))
+                n += cur.rowcount
+            conn.commit()
+            updated[code] = n
+            log.info("%s 市净率回填 %d 行", code, n)
+    return updated
+
+
+def _num(v) -> float | None:
+    """防御性数值转换:None/NaN/非数值 -> None。"""
+    try:
+        f = float(v)
+        return None if pd.isna(f) else f
+    except (TypeError, ValueError):
+        return None
+
+
+def _norm_a_code(code) -> str | None:
+    """A股代码归一为 6 位纯数字字符串(兼容 sh/sz/bj 前缀、整型/浮点型、去前导零)。"""
+    if code is None:
+        return None
+    if isinstance(code, float) and code.is_integer():
+        code = int(code)  # pandas 混入 NaN 时 code 列可能变 float
+    s = str(code).strip().lower()
+    for p in ("sh", "sz", "bj"):
+        if s.startswith(p):
+            s = s[len(p):]
+            break
+    if not s.isdigit() or len(s) > 6:
+        return None
+    return s.zfill(6)
+
+
+def _fetch_a_dividend_direct(codes: list[str]) -> dict[str, float | None] | None:
+    """按代码向东财取分红方案。全失败返回 None,让调用方回退全量截面。"""
+    from datetime import date
+
+    from .dividend_em import dividend_yield_pct
+
+    today = date.today()
+    out: dict[str, float | None] = {}
+    hits = 0
+    with get_db() as conn:
+        for code in codes:
+            norm = _norm_a_code(code)
+            if not norm:
+                continue
+            row = conn.execute(
+                "SELECT close FROM daily_quotes WHERE code=? ORDER BY trade_date DESC LIMIT 1",
+                (norm,)).fetchone()
+            close = row["close"] if row else None
+            y = dividend_yield_pct(norm, close, today)
+            out[norm] = y
+            if y is not None:
+                hits += 1
+    if not hits:
+        return None
+    log.info("A股股息率按代码重算 %d/%d 只", hits, len(out))
+    return out
+
+
+def _fetch_a_dividend_snapshot(codes: list[str]) -> dict[str, float | None]:
+    """东财分红送配截面(按报告期全量) -> {code: 股息率%}。
+
+    V2.4 口径修复:原实现直接取"现金分红-股息率"列——该列按**预案公告日股价**
+    计算(实测 601088 2025 年报方案:1.03 元 ÷ 预案日股价 42.04 = 2.45%,而现价
+    50.86,Ttm 应为 ~5.9%),导致高股息股被系统性低估。改为:每股股利
+    DPS = "现金分红-现金分红比例"(每10股派X元)/10,汇总"最近完整财年
+    (年报+中报)+ 本年中报"三期方案的 DPS,再用 daily_quotes 最新收盘价重算:
+    股息率% = ΣDPS ÷ 最新收盘价 × 100。DPS 缺失时回退旧股息率列(×100,
+    陈旧口径但可用);再缺失 None。接口失败/结构变化不阻塞估值主流程。
+    """
+    if not codes:
+        return {}
+    direct = _fetch_a_dividend_direct(codes)
+    if direct:
+        return direct
+    log.warning("按代码拉分红没有结果,回退东财全量截面")
+    want = {_norm_a_code(c) for c in codes}
+    want.discard(None)
+    today = pd.Timestamp.today()
+    # 最近一个已披露年报的财年:5 月后取上一年,1~4 月年报季取再上一年
+    fy = today.year - 1 if today.month >= 5 else today.year - 2
+    dps_sum: dict[str, float] = {}
+    stale_dv: dict[str, float] = {}
+    for period in (f"{fy}1231", f"{fy}0630", f"{fy + 1}0630"):
+        try:
+            df = call_with_timeout(ak.stock_fhps_em, date=period,
+                                   timeout=FINANCIAL_TIMEOUT, what=f"A股分红截面{period}")
+        except Exception as e:  # noqa: BLE001 - 股息维度失败不阻塞主流程
+            log.warning("A股分红截面 %s 获取失败: %s", period, e)
+            continue
+        if df is None or getattr(df, "empty", True):
+            continue
+        code_col = "代码" if "代码" in df.columns else None
+        dps_col = "现金分红-现金分红比例" if "现金分红-现金分红比例" in df.columns else None
+        dy_col = "现金分红-股息率" if "现金分红-股息率" in df.columns else None
+        if code_col is None or (dps_col is None and dy_col is None):
+            log.warning("A股分红截面 %s 缺少 代码/分红 列(接口结构变化?),跳过", period)
+            continue
+        for _, r in df.iterrows():
+            c = _norm_a_code(r.get(code_col))
+            if c is None or c not in want:
+                continue
+            dps = _num(r.get(dps_col)) if dps_col else None
+            if dps is not None and dps > 0:
+                dps_sum[c] = dps_sum.get(c, 0.0) + dps / 10.0  # 每10股派X元 -> 每股
+            else:
+                dv = _num(r.get(dy_col)) if dy_col else None
+                if c not in stale_dv and dv is not None:
+                    stale_dv[c] = round(dv * 100, 2)
+    # 早期年度回退(旧股息率列口径):只补上面三期都没披露方案的代码
+    missing = [c for c in want if c not in dps_sum and c not in stale_dv]
+    for year in range(fy - 1, fy - 4, -1):
+        if not missing:
+            break
+        period = f"{year}1231"
+        try:
+            df = call_with_timeout(ak.stock_fhps_em, date=period,
+                                   timeout=FINANCIAL_TIMEOUT, what=f"A股分红截面{period}")
+        except Exception as e:  # noqa: BLE001
+            log.warning("A股分红截面 %s 获取失败: %s", period, e)
+            continue
+        if df is None or getattr(df, "empty", True):
+            continue
+        code_col = "代码" if "代码" in df.columns else None
+        dy_col = "现金分红-股息率" if "现金分红-股息率" in df.columns else None
+        if code_col is None or dy_col is None:
+            continue
+        for _, r in df.iterrows():
+            c = _norm_a_code(r.get(code_col))
+            if c in missing:
+                dv = _num(r.get(dy_col))
+                if dv is not None:
+                    stale_dv[c] = round(dv * 100, 2)
+                    missing.remove(c)
+    # 最新收盘价作为重算分母(逐码取 daily_quotes 最新一行)
+    closes: dict[str, float | None] = {}
+    if dps_sum:
+        with get_db() as conn:
+            for c in dps_sum:
+                row = conn.execute(
+                    "SELECT close FROM daily_quotes WHERE code=? "
+                    "ORDER BY trade_date DESC LIMIT 1", (c,)).fetchone()
+                closes[c] = row["close"] if row else None
+    snapshot: dict[str, float | None] = {}
+    for c in want:
+        d = dps_sum.get(c)
+        if d:
+            close = closes.get(c)
+            snapshot[c] = round(d / close * 100, 2) if close else stale_dv.get(c)
+        else:
+            snapshot[c] = stale_dv.get(c)
+    filled = sum(1 for v in snapshot.values() if v is not None)
+    if not filled:
+        log.warning("A股分红截面未匹配到池内任何代码,本轮股息维度缺失")
+    else:
+        log.info("A股股息率截面匹配 %d/%d 只(DPS×最新收盘价重算)", filled, len(want))
+    return snapshot
+
+
+def _merge_dividend_yield(rows: list[dict], dv: float | None) -> None:
+    """把当日股息率并入最新一条估值行(与 pe_ttm 同一行入库,source 记 eastmoney_fhps)。"""
+    if not rows or dv is None:
+        return
+    latest = max(rows, key=lambda r: r["trade_date"])
+    latest["dividend_yield"] = dv
+    latest["source"] = "eastmoney_fhps"
+
+
+def repair_yfinance_dividend_units() -> int:
+    """修正已入库的 yfinance 股息率。>15% 的行除以 100。幂等。
+
+    只动 source='yfinance'。A 股走 DPS÷收盘价,不在这里。
+    """
+    with get_db() as conn:
+        cur = conn.execute(
+            "UPDATE valuations SET dividend_yield = ROUND(dividend_yield / 100.0, 2) "
+            "WHERE source = 'yfinance' AND dividend_yield > 15"
+        )
+        conn.commit()
+        return cur.rowcount
+
+
+def _fetch_us_valuation(ticker: str) -> list[dict]:
+    """美股/港股:yfinance .info 快照(只入最近一行;历史 PE 待接入)。V2.3 增加股息率。
+
+    港股直接传 ".HK" 后缀代码,与美股同路径。股息率优先用
+    每股股利÷现价,避免 dividendYield 在 yfinance 1.x 里已经是百分数却再 ×100。
+    """
+    import yfinance as yf
+
+    def _pull():
+        return yf.Ticker(ticker).info
+
+    info = call_with_timeout(_pull, timeout=FINANCIAL_TIMEOUT,
+                             what=f"美股/港股估值{ticker}")
+
+    def _f(v) -> float | None:
+        try:
+            f = float(v)
+            return None if pd.isna(f) else f
+        except (TypeError, ValueError):
+            return None
+
+    fcf_yield = None
+    fcf, mcap = _f(info.get("freeCashflow")), _f(info.get("marketCap"))
+    if fcf is not None and mcap:
+        fcf_yield = round(fcf / mcap * 100, 2)
+    rate = _f(info.get("trailingAnnualDividendRate"))
+    if rate is None:
+        rate = _f(info.get("dividendRate"))
+    price = (_f(info.get("currentPrice")) or _f(info.get("regularMarketPrice"))
+             or _f(info.get("previousClose")))
+    if rate is not None and price and price > 0 and rate >= 0:
+        dividend_yield = round(rate / price * 100, 2)
+        if dividend_yield > 15:
+            dividend_yield = round(dividend_yield / 100, 2)
+    else:
+        dividend_yield = normalize_dividend_yield(_f(info.get("dividendYield")))
+    return [{
+        "trade_date": pd.Timestamp.today().strftime("%Y-%m-%d"),
+        "pe_ttm": _f(info.get("trailingPE")),
+        "pe_forward": _f(info.get("forwardPE")),
+        "pb": _f(info.get("priceToBook")),
+        "fcf_yield": fcf_yield,
+        "dividend_yield": dividend_yield,
+        "source": "yfinance",
+    }]
+
+
+def _fetch_hk_valuation_baidu(code: str) -> list[dict]:
+    """港股:百度股市通 PE(TTM)(yfinance 的回退源),与 _fetch_a_valuation 输出同构。
+
+    stock_hk_valuation_baidu 返回 date/value 两列日频序列;pe_forward/pb/
+    fcf_yield/dividend_yield 港股源暂无,置 None(股息率走 yfinance 主路径)。
+    """
+    symbol = code[:-3].zfill(5) if code.upper().endswith(".HK") else str(code).zfill(5)
+    df = call_with_timeout(
+        ak.stock_hk_valuation_baidu, symbol=symbol, indicator="市盈率(TTM)",
+        period="近一年", timeout=FINANCIAL_TIMEOUT, what=f"百度港股估值{code}")
+    rows = []
+    for _, r in df.iterrows():
+        v = float(r["value"]) if pd.notna(r["value"]) else None
+        if v is None or v <= 0:
+            continue  # 亏损期 PE 无意义,不入库(分位计算会剔除)
+        rows.append({"trade_date": str(r["date"])[:10], "pe_ttm": v,
+                     "pe_forward": None, "pb": None, "fcf_yield": None,
+                     "dividend_yield": None, "source": "baidu_hk"})
+    return rows
+
+
+def load_latest_valuation(code: str) -> dict | None:
+    """最近一行估值。"""
+    with get_db() as conn:
+        row = conn.execute(
+            "SELECT * FROM valuations WHERE code=? ORDER BY trade_date DESC LIMIT 1",
+            (code,),
+        ).fetchone()
+    return dict(row) if row else None
+
+
+def load_pe_history(code: str, limit: int = 1500) -> list[float]:
+    """PE(TTM) 历史序列(升序),用于自身历史分位。"""
+    with get_db() as conn:
+        rows = conn.execute(
+            "SELECT pe_ttm FROM (SELECT pe_ttm, trade_date FROM valuations "
+            "WHERE code=? ORDER BY trade_date DESC LIMIT ?) ORDER BY trade_date ASC",
+            (code, limit),
+        ).fetchall()
+    return [r["pe_ttm"] for r in rows if r["pe_ttm"] is not None]
+
+
+def load_pb_history(code: str, limit: int = 1500) -> list[float]:
+    """市净率历史序列(升序)。受管制资产用它做历史分位,不用 PE。"""
+    with get_db() as conn:
+        rows = conn.execute(
+            "SELECT pb FROM (SELECT pb, trade_date FROM valuations "
+            "WHERE code=? AND pb IS NOT NULL ORDER BY trade_date DESC LIMIT ?) "
+            "ORDER BY trade_date ASC",
+            (code, limit),
+        ).fetchall()
+    return [r["pb"] for r in rows if r["pb"] is not None]

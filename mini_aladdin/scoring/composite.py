@@ -1,1 +1,155 @@
-IiIi57u85ZCI6K+E5YiG5LiO5L+h5Y+344CCCgoyMDI2LTA5LTIwIOi1t+aMieOAikHogqHnp5HmioDogqFfQUnor4TmtYvmqKHlnotf6K6+6K6h6K+05piO5paH5qGjX1YxLjDjgIvph43mnoQ6Ci0g56ys5YWr6IqCOuS6lOaho+ebtOeZveagh+etviDkubDlhaUv6KeC5a+fL+etieW+hS/ljZblh7ov5Zue6YG/KOabv+S7o+aXp+eahCDlu7rku5PlgJnpgIkv6KeC5a+fL+WbnumBvy/lh4/mjIHlgJnpgIkp44CCCiAg5paH5qGj55qE6Kem5Y+R6ZiI5YC8KOe7vOWQiOWIhuKJpTgw44CB5Z+65pys6Z2i4omlNzDjgIHpo47pmaniiaU2MCnmmK/mjInnkIbmg7PliIbluIPlhpnnmoQsCiAg5pys57O757uf6K+E5YiG5YiG5biD5pW05L2T5LiL56e7KOe7vOWQiOWIhuS4iumZkH42OSks6ZiI5YC86ZSa5a6a5Y6f5YiZOuaMieaWh+aho+eahOetm+mAieW8uuW6puaEj+WbvgogICjkubDlhaXiiYjliY0gMTV+MjAl44CB6KeC5a+f5bim6KaG55uW5Lit5LiK6YOo44CB5Zue6YG/PeWwvumDqCvlkKblhrMpLOmaj+acrOezu+e7n+WIhuW4g+mHjemUmuWumiwKICDmlbDlgLzlnKggY29uZmlnLnlhbWwgc2lnbmFsIOautSzli7/lnKjmraTnoaznvJbnoIHjgIIKLSDnrKzkuZ3oioI65LiA57qn5ZCm5YazKOW5tOaKpemjjumZqeS/oeWPty/mlbDmja7lj6/kv6HluqZEKeebtOaOpSDlm57pgb8s5bey5oyB5LuT5YiZIOWNluWHuuOAggogIOS6jOe6p+WQpuWGsyjlrqLmiLfpm4bkuK3jgIHnjrDph5HmtYHog4znprvnrYkp5b6F5pWw5o2u5o6l5YWlLOmihOeVmSB2ZXRvX2wyIOWPguaVsOOAggotIOesrOWNgeS4gOiKgjrmlbDmja7lj6/kv6HluqYgQS9CL0MvRCDni6znq4vkuo7mgLvliIblsZXnpLooY3JlZGliaWxpdHlfZ3JhZGUp44CCCi0g56ys5YWt6IqCOuS4ieWRqOacn+adg+mHjShwZXJpb2Rfd2VpZ2h0cynnlLEgY29uZmlnIOaPkOS+mywvYXBpL3Njb3JlcyDmjIkgcGVyaW9kIOmHjeeul+OAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCiMg5a6e55uY57u85ZCI5YiG5b+F6aG75piv5a6M5pW05LqU57u05p2D6YeNOuWbnua1i+WPquagoeWHhuS4iee7tCjln7rmnKzpnaIv5oqA5pyvL+mjjumZqSksCiMg5YW25p2D6YeN55u05o6l57KY6LS06L+bIGNvbmZpZyDkvJrpnZnpu5jkuKLmjonmlL/nrZYv6IiG5oOFKOWuoeiuoeWPkeeOsCks5q2k5aSE5pi+5byP5oql6ZSZ44CCClJFUVVJUkVEX0RJTVMgPSAoImZ1bmRhbWVudGFsIiwgInBvbGljeSIsICJzZW50aW1lbnQiLCAidGVjaG5pY2FsIiwgInJpc2siKQoKIyDkupTmoaPnm7Tnmb3moIfnrb4o5paH5qGj56ys5YWr6IqCKeOAgumhuuW6j+WNs+WNh+mZjee6p+aWueWQkeaEnzrlm57pgb8v5Y2W5Ye65Li657uI5oCBLOS5sOWFpeS4uuacgOW8uuaAgeOAggpTSUdOQUxTID0gKCLkubDlhaUiLCAi6KeC5a+fIiwgIuetieW+hSIsICLljZblh7oiLCAi5Zue6YG/IikKCiMg5L+h5Y+36buP5oCnOuWOn+Wni+S/oeWPt+mcgOi/nue7rei/meS5iOWkmuS6pOaYk+aXpeWQjOWQkSzor4TnuqfmiY3nv7vovawo5o+Q56S65paH5qGI5ZCM5qy+5Y+j5b6EKeOAggpTSUdOQUxfRkxJUF9EQVlTID0gNQoKCmRlZiBjb21wb3NpdGVfc2NvcmVfYXZhaWxhYmxlKGRpbXM6IGRpY3Rbc3RyLCBmbG9hdF0sIHdlaWdodHM6IGRpY3Rbc3RyLCBmbG9hdF0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGF2YWlsYWJsZTogZGljdFtzdHIsIGJvb2xdKSAtPiB0dXBsZVtmbG9hdCwgZGljdFtzdHIsIGZsb2F0XV06CiAgICAiIiLml6DmlbDmja7nu7TluqbliZTpmaTjgIHliankvZnmnYPph43lvZLkuIDljJblkI7nmoTnu7zlkIjliIbjgIIKCiAgICAi5peg5pWw5o2uIijmlbDmja7mupDmnKrmjqXlhaUv5oqT5Y+W5aSx6LSlKeS4jeWQjOS6jiLmlbDmja7kuLrkuK3mgKciOuWJjeiAheS4jeivpeS7pTUw5YiGCiAgICDmi5bmi73nu7zlkIjliIbjgILov5Tlm54gKOe7vOWQiOWIhiwg5a6e6ZmF5L2/55So55qE5b2S5LiA5YyW5p2D6YeNKSDkvpvmiqXlkYrlrqHorqHjgIIKICAgICIiIgogICAgbWlzc2luZyA9IFtrIGZvciBrIGluIFJFUVVJUkVEX0RJTVMgaWYgayBub3QgaW4gd2VpZ2h0c10KICAgIGlmIG1pc3Npbmc6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIndlaWdodHMg57y65bCR57u05bqmIHttaXNzaW5nfTrnu7zlkIjliIblv4XpobvlrozmlbTkupTnu7TmnYPph40sIgogICAgICAgICAgICAgICAgICAgICAgICAgZiLlm57mtYvkuInnu7TmnYPph43kuI3lj6/nm7TmjqXnlKjkuo7lrp7nm5go5Lya6Z2Z6buY5Lii5byD5pS/562WL+iIhuaDhSkiKQogICAgdXNlZCA9IHtrOiB3IGZvciBrLCB3IGluIHdlaWdodHMuaXRlbXMoKSBpZiBhdmFpbGFibGUuZ2V0KGssIEZhbHNlKX0KICAgIHRvdGFsID0gc3VtKHVzZWQudmFsdWVzKCkpCiAgICBpZiB0b3RhbCA8PSAwOgogICAgICAgIHJldHVybiAwLjAsIHt9CiAgICBub3JtID0ge2s6IHcgLyB0b3RhbCBmb3IgaywgdyBpbiB1c2VkLml0ZW1zKCl9CiAgICByZXR1cm4gcm91bmQoc3VtKGRpbXNba10gKiBub3JtW2tdIGZvciBrIGluIG5vcm0pLCAyKSwge2s6IHJvdW5kKHcsIDQpIGZvciBrLCB3IGluIG5vcm0uaXRlbXMoKX0KCgpkZWYgY3JlZGliaWxpdHlfZ3JhZGUoYXZhaWxhYmxlOiBkaWN0W3N0ciwgYm9vbF0sIGZpbGxlZF9zdWJtZXRyaWNzOiBpbnQpIC0+IHR1cGxlW3N0ciwgc3RyXToKICAgICIiIuaWh+aho+esrOWNgeS4gOiKgjrmlbDmja7lj6/kv6HluqYgQS9CL0MvRCzkuI3orqHlhaXmgLvliIYs54us56uL5bGV56S644CCCgogICAgLSBBOiDkupTnu7TpvZDlhajkuJTlrZDmjIfmoIfml6DljaDkvY3loavlhYUo5qC45b+D57uT6K665Y+v5Lqk5Y+J6aqM6K+BKQogICAgLSBCOiDkupTnu7TpvZDlhags5L2G5pyJ5a2Q5oyH5qCH5Li65Y2g5L2N5aGr5YWF5YC8CiAgICAtIEM6IOaciee7tOW6pue8uuWksSjln7rmnKzpnaLkuYvlpJYg4omkMSDnu7QpLOWFs+mUruWIpOaWreS+nei1luS4jeWujOaVtOaVsOaNrgogICAgLSBEOiDln7rmnKzpnaLnvLrlpLHmiJYg4omlMiDnu7TnvLrlpLEo6YeN6KaB5pWw5o2u57y65aSxLOS4jeW6lOW9ouaIkOW8uue7k+iuuikKCiAgICDov5Tlm54gKOetiee6pywg5LiA5Y+l6K+d55CG55SxKeOAggogICAgIiIiCiAgICBtaXNzaW5nID0gW2sgZm9yIGsgaW4gUkVRVUlSRURfRElNUyBpZiBub3QgYXZhaWxhYmxlLmdldChrLCBGYWxzZSldCiAgICBpZiAiZnVuZGFtZW50YWwiIGluIG1pc3Npbmcgb3IgbGVuKG1pc3NpbmcpID49IDI6CiAgICAgICAgcmV0dXJuICJEIiwgIumHjeimgeaVsOaNrue8uuWksSzkuI3lupTlvaLmiJDlvLrnu5PorroiCiAgICBpZiBtaXNzaW5nOgogICAgICAgIG5hbWVzID0geyJwb2xpY3kiOiAi5pS/562WIiwgInNlbnRpbWVudCI6ICLoiIbmg4UiLCAidGVjaG5pY2FsIjogIuaKgOacryIsCiAgICAgICAgICAgICAgICAgInJpc2siOiAi6aOO6ZmpIiwgImZ1bmRhbWVudGFsIjogIuWfuuacrOmdoiJ9CiAgICAgICAgcmV0dXJuICJDIiwgZiLnu7TluqbnvLrlpLE6eyfjgIEnLmpvaW4obmFtZXMuZ2V0KGssIGspIGZvciBrIGluIG1pc3NpbmcpfSIKICAgIGlmIGZpbGxlZF9zdWJtZXRyaWNzOgogICAgICAgIHJldHVybiAiQiIsIGYie2ZpbGxlZF9zdWJtZXRyaWNzfSDkuKrlrZDmjIfmoIfkuLrljaDkvY3loavlhYXlgLwiCiAgICByZXR1cm4gIkEiLCAi5qC45b+D5pWw5o2u6b2Q5aSHLOaXoOWNoOS9jeWhq+WFhSIKCgpkZWYgZGVjaWRlX3NpZ25hbChjb21wb3NpdGU6IGZsb2F0LCByaXNrX3Njb3JlOiBmbG9hdCwgY2ZnX3NpZ25hbDogZGljdCwKICAgICAgICAgICAgICAgICAgdmV0bzogYm9vbCA9IEZhbHNlLCByaXNrX2F2YWlsYWJsZTogYm9vbCA9IFRydWUsCiAgICAgICAgICAgICAgICAgIGZ1bmRhbWVudGFsX3Njb3JlOiBmbG9hdCB8IE5vbmUgPSBOb25lLAogICAgICAgICAgICAgICAgICBmdW5kYW1lbnRhbF9hdmFpbGFibGU6IGJvb2wgPSBUcnVlLAogICAgICAgICAgICAgICAgICBwcmljZV9zdHJldGNoZWQ6IGJvb2wgPSBGYWxzZSwgaGVsZDogYm9vbCA9IEZhbHNlKSAtPiBzdHI6CiAgICAiIiLmlofmoaPnrKzlhavoioI65Lmw5YWlL+inguWvny/nrYnlvoUv5Y2W5Ye6L+WbnumBv+OAggoKICAgIOinpuWPkeadoeS7tijpmIjlgLzlnKggY29uZmlnLnlhbWwgc2lnbmFsIOautSzmjInmnKzns7vnu5/liIbluIPplJrlrpopOgogICAgICDlm57pgb86IOS4gOe6p+WQpuWGsyAvIOe7vOWQiOWIhiA8IHdhdGNoKOWwvumDqCkKICAgICAg5Y2W5Ye6OiDku4Xlr7nlt7LmjIHku5PigJTigJTkuIDnuqflkKblhrPmiJbnu7zlkIjliIbot4znoLQgd2F0Y2go5Y6f6YC76L6R56C05Z2PLOmAgOWHuuWIpOaWrSkKICAgICAg562J5b6FOiDln7rmnKzpnaLovr7moIco6LSo6YeP57q/5Lul5LiKKeS9hui/keS4gOW5tOa2qOW5hei/h+WkpyjkvLDlgLwv5Lmw54K56YCP5pSvKSwKICAgICAgICAgICAg5LiN5piv5ZCm5a6a5YWs5Y+4LOiAjOaYr+etieW+heabtOWQiOeQhuS7t+agvAogICAgICDkubDlhaU6IOe7vOWQiOWIhiA+PSBidXlfY2FuZGlkYXRlIOS4lOWfuuacrOmdoiA+PSBxdWFsaXR5X2Zsb29yIOS4lOmjjumZqSA+PSByaXNrX2Zsb29yCiAgICAgICAgICAgIOS4lOaXoOWQpuWGs+S4lOS7t+agvOacqumAj+aUrwogICAgICDop4Llr586IOWFtuS9mSjpnIDopoHnu6fnu63noJTnqbYpCgogICAgcmlza19hdmFpbGFibGU9RmFsc2UgLyBmdW5kYW1lbnRhbF9hdmFpbGFibGU9RmFsc2Ug5pe25a+55bqU6Zeo5qeb5LiN6K6+CiAgICAo57y65aSx4omg5Lit5oCnLOingeWuoeiuoTvkvYblj6/kv6HluqbkvJrooqsgY3JlZGliaWxpdHlfZ3JhZGUg6ZmN57qnKeOAggogICAgIiIiCiAgICBpZiB2ZXRvIG9yIGNvbXBvc2l0ZSA8IGNmZ19zaWduYWxbIndhdGNoIl06CiAgICAgICAgcmV0dXJuICLljZblh7oiIGlmIGhlbGQgZWxzZSAi5Zue6YG/IgogICAgcXVhbGl0eSA9IChmdW5kYW1lbnRhbF9hdmFpbGFibGUgYW5kIGZ1bmRhbWVudGFsX3Njb3JlIGlzIG5vdCBOb25lCiAgICAgICAgICAgICAgIGFuZCBmdW5kYW1lbnRhbF9zY29yZSA+PSBjZmdfc2lnbmFsWyJxdWFsaXR5X2Zsb29yIl0pCiAgICBpZiBxdWFsaXR5IGFuZCBwcmljZV9zdHJldGNoZWQ6CiAgICAgICAgcmV0dXJuICLnrYnlvoUiCiAgICBpZiAoY29tcG9zaXRlID49IGNmZ19zaWduYWxbImJ1eV9jYW5kaWRhdGUiXSBhbmQgcXVhbGl0eQogICAgICAgICAgICBhbmQgKG5vdCByaXNrX2F2YWlsYWJsZSBvciByaXNrX3Njb3JlID49IGNmZ19zaWduYWxbInJpc2tfZmxvb3IiXSkKICAgICAgICAgICAgYW5kIG5vdCBwcmljZV9zdHJldGNoZWQpOgogICAgICAgIHJldHVybiAi5Lmw5YWlIgogICAgcmV0dXJuICLop4Llr58iCgoKZGVmIHNsb3dfZGltX3NpZ25hbChkaW1zOiBkaWN0W3N0ciwgZmxvYXRdLCB3ZWlnaHRzOiBkaWN0W3N0ciwgZmxvYXRdLAogICAgICAgICAgICAgICAgICAgIGF2YWlsYWJsZTogZGljdFtzdHIsIGJvb2xdLCByaXNrX3Njb3JlOiBmbG9hdCwKICAgICAgICAgICAgICAgICAgICBjZmdfc2lnbmFsOiBkaWN0LCB2ZXRvOiBib29sID0gRmFsc2UpIC0+IHN0cjoKICAgICIiIuWPqueUqOaFouWPmOmHjyjln7rmnKzpnaIr5pS/562WKeeul+S4gOS4qiLlrp7otKjkv6Hlj7ci44CCCgogICAg5L+h5Y+36buP5oCn55qE5b+r6L2m6YGT55SoOuaFouWPmOmHj+iHqui6q+W3suaMh+WQkeaWsOaWueWQkeaXtizor4Tnuqfnq4vljbPnv7vovawsCiAgICDkuI3nrYkgNSDkuKrkuqTmmJPml6Xnoa7orqQg4oCU4oCUIOaDhee7qi/mioDmnK/nmoTml6XpopHlmarpn7PkuI3or6Xmjqjliqjor4TnuqcsCiAgICDkvYbln7rmnKzpnaIv5pS/562W55qE5a6e6LSo5Y+Y5YyW6K+l44CC5rOo5oSPOumYiOWAvOmUmuWcqOWujOaVtOe7vOWQiOWIhueahOWIhuW4g+S4iiwKICAgIOaFouWPmOmHj+e7vOWQiOWIhuWIhuW4g+abtOeqhCzlv6vovabpgZPlm6DmraTlgY/kv53lrogo5Y2H57qn5pa55ZCR5bCk5YW2KSzov5nmmK/mnInmhI/nmoTjgIIKICAgIOaFoui9pumBk+S4jeS6p+WHuiDnrYnlvoUv5Y2W5Ye6KOS7t+agvOaXtuacuuS4juaMgeS7k+aAgeS4jeWxnuS6juaFouWPmOmHjynjgIIKICAgICIiIgogICAgc2xvdyA9IHtrOiBkaW1zW2tdIGZvciBrIGluICgiZnVuZGFtZW50YWwiLCAicG9saWN5IikgaWYgayBpbiBkaW1zfQogICAgc2xvd19hdmFpbCA9IHtrOiB2IGZvciBrLCB2IGluIGF2YWlsYWJsZS5pdGVtcygpIGlmIGsgaW4gc2xvd30KICAgIGNvbXAsIF8gPSBjb21wb3NpdGVfc2NvcmVfYXZhaWxhYmxlKHNsb3csIHdlaWdodHMsIHNsb3dfYXZhaWwpCiAgICByZXR1cm4gZGVjaWRlX3NpZ25hbChjb21wLCByaXNrX3Njb3JlLCBjZmdfc2lnbmFsLAogICAgICAgICAgICAgICAgICAgICAgICAgdmV0bz12ZXRvLCByaXNrX2F2YWlsYWJsZT1zbG93X2F2YWlsLmdldCgicmlzayIsIFRydWUpLAogICAgICAgICAgICAgICAgICAgICAgICAgZnVuZGFtZW50YWxfc2NvcmU9ZGltcy5nZXQoImZ1bmRhbWVudGFsIiksCiAgICAgICAgICAgICAgICAgICAgICAgICBmdW5kYW1lbnRhbF9hdmFpbGFibGU9YXZhaWxhYmxlLmdldCgiZnVuZGFtZW50YWwiLCBUcnVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgIHByaWNlX3N0cmV0Y2hlZD1GYWxzZSwgaGVsZD1GYWxzZSkKCgpkZWYgc3RpY2t5X3NpZ25hbChyYXc6IHN0ciwgc2xvdzogc3RyLCBwcmV2OiBzdHIgfCBOb25lLAogICAgICAgICAgICAgICAgICBoaXN0b3J5X3Jhd3M6IGxpc3Rbc3RyXSwgZmxpcF9kYXlzOiBpbnQgPSA1KSAtPiB0dXBsZVtzdHIsIGJvb2wsIHN0ciB8IE5vbmVdOgogICAgIiIi5L+h5Y+36buP5oCnKDIwMjYtMDktMTkg55So5oi35Y+N6aaI5ZCO5paw5aKeKTror4TnuqfkuI3pmo/ml6XpopHlmarpn7PpgJDml6Xnv7vovazjgIIKCiAgICDog4zmma865o+Q56S65paH5qGI5om/6K+6Iui/nue7rTXkuKrkuqTmmJPml6XpmY3nuqfmiY3nprvlnLoiLOS9huaXp+WunueOsOmHjOS/oeWPt+S4gOWkqeWwsee/u+i9rCwKICAgIOW7uuS7k+WAmemAieasoeaXpeWPmOinguWvnyzplb/mnJ/mjIHmnInmj5DnpLrlpLHljrvmhI/kuYnjgIIKCiAgICDop4TliJk6CiAgICAgIC0gcHJldiDkuLrnqboo6aaW5pelL+aJk+WIhueJiOacrOWPmOabtD3op4TliJnlrp7otKjph43or4QpOuS7pSByYXcg5Li65paw5Z+657q/LOebtOaOpemHh+eUqOOAggogICAgICAtIHJhdyA9PSBwcmV2Oue7tOaMgSzml6Dpu4/mgKfkuovku7bjgIIKICAgICAgLSByYXcg5Li6IOWbnumBvy/ljZblh7oo57uI5oCBOuWQpuWGs+OAgei3jOegtOinguWvn+S4i+eVjOOAgemAu+i+keegtOWdjyk656uL5Y2z5omn6KGMLOS4jeiuvuehruiupOacn+OAggogICAgICAtIHNsb3cgPT0gcmF3OuaFouWPmOmHj+W3suWunui0qOi9rOWQkSznq4vljbPnv7vovawo5b+r6L2m6YGTLOWPjOWQkSnjgIIKICAgICAgLSDlkKbliJkgcmF3IOmcgOi/nue7rSBmbGlwX2RheXMg5Liq5Lqk5piT5pel5ZCM5ZCR5omN57+76L2sLOacn+mXtOe7tOaMgSBwcmV2LAogICAgICAgIOi/lOWbniBibG9ja2VkPVRydWUg5L6b6aG16Z2i5o+Q56S6IuW+heehruiupCLjgIIKCiAgICBoaXN0b3J5X3Jhd3M6IOatpOWJjeWQhOS6pOaYk+aXpeeahOWOn+Wni+S/oeWPtyzmnIDmlrDlnKjliY0o55So5LqO6L+e5raoL+i/nui3jOiuoeaVsCnjgIIKICAgIOi/lOWbniAo5pyA57uI5L+h5Y+3LCDmmK/lkKbooqvpu4/mgKfmi6bmiKosIOivtOaYjuaIliBOb25lKeOAggogICAgIiIiCiAgICBpZiBwcmV2IGlzIE5vbmUgb3IgcHJldiA9PSByYXc6CiAgICAgICAgcmV0dXJuIHJhdywgRmFsc2UsIE5vbmUKICAgIGlmIHJhdyBpbiAoIuWbnumBvyIsICLljZblh7oiKToKICAgICAgICByZXR1cm4gcmF3LCBGYWxzZSwgIumHjeWkp+WQpuWGs+aIlumAu+i+keegtOWdjyzor4Tnuqfnq4vljbPmiafooYwiCiAgICBpZiBzbG93ID09IHJhdzoKICAgICAgICByZXR1cm4gcmF3LCBGYWxzZSwgIuaFouWPmOmHjyjln7rmnKzpnaIv5pS/562WKeW3suWunui0qOi9rOWQkSzor4Tnuqfnq4vljbPnv7vovawiCiAgICBuID0gMSAgIyDku4rlpKkKICAgIGZvciBoIGluIGhpc3RvcnlfcmF3czoKICAgICAgICBpZiBoID09IHJhdzoKICAgICAgICAgICAgbiArPSAxCiAgICAgICAgZWxzZToKICAgICAgICAgICAgYnJlYWsKICAgIGlmIG4gPj0gZmxpcF9kYXlzOgogICAgICAgIHJldHVybiByYXcsIEZhbHNlLCBmIuWOn+Wni+S/oeWPt+W3sui/nue7rSB7bn0g5Liq5Lqk5piT5pel5oyH5ZCRIHtyYXd9LOehruiupOe/u+i9rCIKICAgIHJldHVybiBwcmV2LCBUcnVlLCAoZiLljp/lp4vkv6Hlj7flt7LovazlkJEge3Jhd30o6L+e57utIHtufSDlpKks5pyq5ruhIHtmbGlwX2RheXN9IOWkqSksIgogICAgICAgICAgICAgICAgICAgICAgICBmIue7tOaMgSB7cHJldn0g5b6F56Gu6K6kIikK
+"""综合评分与信号。
+
+2026-09-20 起按《A股科技股_AI评测模型_设计说明文档_V1.0》重构:
+- 第八节:五档直白标签 买入/观察/等待/卖出/回避(替代旧的 建仓候选/观察/回避/减持候选)。
+  文档的触发阈值(综合分≥80、基本面≥70、风险≥60)是按理想分布写的,
+  本系统评分分布整体下移(综合分上限~69),阈值锚定原则:按文档的筛选强度意图
+  (买入≈前 15~20%、观察带覆盖中上部、回避=尾部+否决),随本系统分布重锚定,
+  数值在 config.yaml signal 段,勿在此硬编码。
+- 第九节:一级否决(年报风险信号/数据可信度D)直接 回避,已持仓则 卖出。
+  二级否决(客户集中、现金流背离等)待数据接入,预留 veto_l2 参数。
+- 第十一节:数据可信度 A/B/C/D 独立于总分展示(credibility_grade)。
+- 第六节:三周期权重(period_weights)由 config 提供,/api/scores 按 period 重算。
+"""
+
+from __future__ import annotations
+
+# 实盘综合分必须是完整五维权重:回测只校准三维(基本面/技术/风险),
+# 其权重直接粘贴进 config 会静默丢掉政策/舆情(审计发现),此处显式报错。
+REQUIRED_DIMS = ("fundamental", "policy", "sentiment", "technical", "risk")
+
+# 五档直白标签(文档第八节)。顺序即升降级方向感:回避/卖出为终态,买入为最强态。
+SIGNALS = ("买入", "观察", "等待", "卖出", "回避")
+
+# 信号黏性:原始信号需连续这么多交易日同向,评级才翻转(提示文案同款口径)。
+SIGNAL_FLIP_DAYS = 5
+
+
+def composite_score_available(dims: dict[str, float], weights: dict[str, float],
+                              available: dict[str, bool]) -> tuple[float, dict[str, float]]:
+    """无数据维度剔除、剩余权重归一化后的综合分。
+
+    "无数据"(数据源未接入/抓取失败)不同于"数据为中性":前者不该以50分
+    拖拽综合分。返回 (综合分, 实际使用的归一化权重) 供报告审计。
+    """
+    missing = [k for k in REQUIRED_DIMS if k not in weights]
+    if missing:
+        raise ValueError(f"weights 缺少维度 {missing}:综合分必须完整五维权重,"
+                         f"回测三维权重不可直接用于实盘(会静默丢弃政策/舆情)")
+    used = {k: w for k, w in weights.items() if available.get(k, False)}
+    total = sum(used.values())
+    if total <= 0:
+        return 0.0, {}
+    norm = {k: w / total for k, w in used.items()}
+    return round(sum(dims[k] * norm[k] for k in norm), 2), {k: round(w, 4) for k, w in norm.items()}
+
+
+def credibility_grade(available: dict[str, bool], filled_submetrics: int) -> tuple[str, str]:
+    """文档第十一节:数据可信度 A/B/C/D,不计入总分,独立展示。
+
+    - A: 五维齐全且子指标无占位填充(核心结论可交叉验证)
+    - B: 五维齐全,但有子指标为占位填充值
+    - C: 有维度缺失(基本面之外 ≤1 维),关键判断依赖不完整数据
+    - D: 基本面缺失或 ≥2 维缺失(重要数据缺失,不应形成强结论)
+
+    返回 (等级, 一句话理由)。
+    """
+    missing = [k for k in REQUIRED_DIMS if not available.get(k, False)]
+    if "fundamental" in missing or len(missing) >= 2:
+        return "D", "重要数据缺失,不应形成强结论"
+    if missing:
+        names = {"policy": "政策", "sentiment": "舆情", "technical": "技术",
+                 "risk": "风险", "fundamental": "基本面"}
+        return "C", f"维度缺失:{'、'.join(names.get(k, k) for k in missing)}"
+    if filled_submetrics:
+        return "B", f"{filled_submetrics} 个子指标为占位填充值"
+    return "A", "核心数据齐备,无占位填充"
+
+
+def decide_signal(composite: float, risk_score: float, cfg_signal: dict,
+                  veto: bool = False, risk_available: bool = True,
+                  fundamental_score: float | None = None,
+                  fundamental_available: bool = True,
+                  price_stretched: bool = False, held: bool = False) -> str:
+    """文档第八节:买入/观察/等待/卖出/回避。
+
+    触发条件(阈值在 config.yaml signal 段,按本系统分布锚定):
+      回避: 一级否决 / 综合分 < watch(尾部)
+      卖出: 仅对已持仓——一级否决或综合分跌破 watch(原逻辑破坏,退出判断)
+      等待: 基本面达标(质量线以上)但近一年涨幅过大(估值/买点透支),
+            不是否定公司,而是等待更合理价格
+      买入: 综合分 >= buy_candidate 且基本面 >= quality_floor 且风险 >= risk_floor
+            且无否决且价格未透支
+      观察: 其余(需要继续研究)
+
+    risk_available=False / fundamental_available=False 时对应门槛不设
+    (缺失≠中性,见审计;但可信度会被 credibility_grade 降级)。
+    """
+    if veto or composite < cfg_signal["watch"]:
+        return "卖出" if held else "回避"
+    quality = (fundamental_available and fundamental_score is not None
+               and fundamental_score >= cfg_signal["quality_floor"])
+    if quality and price_stretched:
+        return "等待"
+    if (composite >= cfg_signal["buy_candidate"] and quality
+            and (not risk_available or risk_score >= cfg_signal["risk_floor"])
+            and not price_stretched):
+        return "买入"
+    return "观察"
+
+
+def slow_dim_signal(dims: dict[str, float], weights: dict[str, float],
+                    available: dict[str, bool], risk_score: float,
+                    cfg_signal: dict, veto: bool = False) -> str:
+    """只用慢变量(基本面+政策)算一个"实质信号"。
+
+    信号黏性的快车道用:慢变量自身已指向新方向时,评级立即翻转,
+    不等 5 个交易日确认 —— 情绪/技术的日频噪音不该推动评级,
+    但基本面/政策的实质变化该。注意:阈值锚在完整综合分的分布上,
+    慢变量综合分分布更窄,快车道因此偏保守(升级方向尤其),这是有意的。
+    慢车道不产出 等待/卖出(价格时机与持仓态不属于慢变量)。
+    """
+    slow = {k: dims[k] for k in ("fundamental", "policy") if k in dims}
+    slow_avail = {k: v for k, v in available.items() if k in slow}
+    comp, _ = composite_score_available(slow, weights, slow_avail)
+    return decide_signal(comp, risk_score, cfg_signal,
+                         veto=veto, risk_available=slow_avail.get("risk", True),
+                         fundamental_score=dims.get("fundamental"),
+                         fundamental_available=available.get("fundamental", True),
+                         price_stretched=False, held=False)
+
+
+def sticky_signal(raw: str, slow: str, prev: str | None,
+                  history_raws: list[str], flip_days: int = 5) -> tuple[str, bool, str | None]:
+    """信号黏性(2026-09-19 用户反馈后新增):评级不随日频噪音逐日翻转。
+
+    背景:提示文案承诺"连续5个交易日降级才离场",但旧实现里信号一天就翻转,
+    建仓候选次日变观察,长期持有提示失去意义。
+
+    规则:
+      - prev 为空(首日/打分版本变更=规则实质重评):以 raw 为新基线,直接采用。
+      - raw == prev:维持,无黏性事件。
+      - raw 为 回避/卖出(终态:否决、跌破观察下界、逻辑破坏):立即执行,不设确认期。
+      - slow == raw:慢变量已实质转向,立即翻转(快车道,双向)。
+      - 否则 raw 需连续 flip_days 个交易日同向才翻转,期间维持 prev,
+        返回 blocked=True 供页面提示"待确认"。
+
+    history_raws: 此前各交易日的原始信号,最新在前(用于连涨/连跌计数)。
+    返回 (最终信号, 是否被黏性拦截, 说明或 None)。
+    """
+    if prev is None or prev == raw:
+        return raw, False, None
+    if raw in ("回避", "卖出"):
+        return raw, False, "重大否决或逻辑破坏,评级立即执行"
+    if slow == raw:
+        return raw, False, "慢变量(基本面/政策)已实质转向,评级立即翻转"
+    n = 1  # 今天
+    for h in history_raws:
+        if h == raw:
+            n += 1
+        else:
+            break
+    if n >= flip_days:
+        return raw, False, f"原始信号已连续 {n} 个交易日指向 {raw},确认翻转"
+    return prev, True, (f"原始信号已转向 {raw}(连续 {n} 天,未满 {flip_days} 天),"
+                        f"维持 {prev} 待确认")

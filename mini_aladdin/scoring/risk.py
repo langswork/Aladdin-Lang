@@ -1,1 +1,77 @@
-IiIi6aOO6Zmp6Z2i5omT5YiGKOadg+mHjTIwJSzlvpfliIbotorpq5jpo47pmanotorkvY4p44CCCgrljp/lnovpmLbmrrXopobnm5Y65rOi5Yqo546H44CB5pyA5aSn5Zue5pKk44CB5rWB5Yqo5oCnOwrogqHmnYPotKjmirwv5ZWG6KqJL+ino+emgS/kuJrnu6nlnLDpm7fpnIAgVHVzaGFyZSB0b2tlbiDmiJblubTmiqXop6PmnpAs5YWI5Lit5oCn5aSE55CG5bm25qCH5rOo44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHBhbmRhcyBhcyBwZAoKZnJvbSAudXRpbHMgaW1wb3J0IGFubnVhbGl6ZWRfdm9sYXRpbGl0eSwgY2xhbXAsIGZpbGxfbWlzc2luZ19zY29yZSwgbWF4X2RyYXdkb3duLCBwb29sX3BlcmNlbnRpbGUKClNVQl9XRUlHSFRTID0geyJ2b2xhdGlsaXR5IjogMC4zNSwgImRyYXdkb3duIjogMC4zMCwgImxpcXVpZGl0eSI6IDAuMzV9CgoKZGVmIF9saXF1aWRpdHlfZGF5cyhxdW90ZXM6IHBkLkRhdGFGcmFtZSwgdGFyZ2V0X2NhcGl0YWw6IGZsb2F0LCBtYXhfcG9zaXRpb25fcGN0OiBmbG9hdCkgLT4gZmxvYXQgfCBOb25lOgogICAgIiIi5oyJIuWNleaXpeW7uuS7k+S4jei2hei/h+aXpeWdh+aIkOS6pOminTIlIua1i+eul+W7uuS7k+aJgOmcgOWkqeaVsCjljp/lp4vlgLws5omT5YiG5YmN5YWI55m+5YiG5L2NKeOAggoKICAgIOWuoeiuoeWPkeeOsOaXp+WunueOsOebtOaOpeWvuSBkYXlzX25lZWRlZCDlgZrpkrPliLbmmKDlsIQ65YWo5rGg5pel5Z2H5oiQ5Lqk6aKd5beo5aSn5pe2CiAgICBkYXlzX25lZWRlZOKJiDAsNTMg5Y+q5rWB5Yqo5oCn5YiG5oGS5Li6IDEwMCDigJTigJQgMC4zNSDlrZDmnYPph43mmK/mrbvmnYPph40sCiAgICDkuJQgYW1vdW50IOe8uuWkseaXtuWPjeiAjOe7mSA1MCjkuI4i57y65aSx4omg5Lit5oCnIuebuOWPjSnjgIIKICAgICIiIgogICAgaWYgImFtb3VudCIgbm90IGluIHF1b3Rlcy5jb2x1bW5zIG9yIGxlbihxdW90ZXMpIDwgMjA6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGF2Z19hbW91bnQgPSBmbG9hdChxdW90ZXNbImFtb3VudCJdLnRhaWwoMjApLm1lYW4oKSkKICAgIGlmIGF2Z19hbW91bnQgPD0gMCBvciBwZC5pc25hKGF2Z19hbW91bnQpOgogICAgICAgIHJldHVybiBOb25lCiAgICB0YXJnZXRfcG9zaXRpb24gPSB0YXJnZXRfY2FwaXRhbCAqIG1heF9wb3NpdGlvbl9wY3QKICAgIHJldHVybiB0YXJnZXRfcG9zaXRpb24gLyAoYXZnX2Ftb3VudCAqIDAuMDIpCgoKZGVmIHNjb3JlX3Jpc2tfcG9vbChxdW90ZXNfbWFwOiBkaWN0W3N0ciwgcGQuRGF0YUZyYW1lXSwgdGFyZ2V0X2NhcGl0YWw6IGZsb2F0ID0gMV8wMDBfMDAwLAogICAgICAgICAgICAgICAgICAgIG1heF9wb3NpdGlvbl9wY3Q6IGZsb2F0ID0gMC4xNSkgLT4gZGljdFtzdHIsIGRpY3RdOgogICAgY29kZXMgPSBsaXN0KHF1b3Rlc19tYXApCgogICAgdm9scyA9IHtjOiBhbm51YWxpemVkX3ZvbGF0aWxpdHkocXVvdGVzX21hcFtjXVsiY2xvc2UiXSkgZm9yIGMgaW4gY29kZXN9CiAgICBkZHMgPSB7YzogbWF4X2RyYXdkb3duKHF1b3Rlc19tYXBbY11bImNsb3NlIl0pIGZvciBjIGluIGNvZGVzfQogICAgZGF5c19tYXAgPSB7YzogX2xpcXVpZGl0eV9kYXlzKHF1b3Rlc19tYXBbY10sIHRhcmdldF9jYXBpdGFsLCBtYXhfcG9zaXRpb25fcGN0KSBmb3IgYyBpbiBjb2Rlc30KICAgIHZvbF9wY3QgPSBwb29sX3BlcmNlbnRpbGUodm9scywgaGlnaGVyX2JldHRlcj1GYWxzZSkgICAgICMg5L2O5rOi5Yqo6auY5YiGCiAgICBkZF9wY3QgPSBwb29sX3BlcmNlbnRpbGUoZGRzLCBoaWdoZXJfYmV0dGVyPUZhbHNlKSAgICAgICAjIOS9juWbnuaSpOmrmOWIhgogICAgbGlxX3BjdCA9IHBvb2xfcGVyY2VudGlsZShkYXlzX21hcCwgaGlnaGVyX2JldHRlcj1GYWxzZSkgICMg5bu65LuT5aSp5pWw6LaK5bCR6LaK5aW9CgogICAgIyDopobnm5bnjofliKTmja4o5LiOIGZ1bmRhbWVudGFsIOWQjOWPo+W+hCk65rGg5YaF5pyJ5pWI5Y2g5q+UIDwzMCUg55qE5a2Q6aG55piv5bi45pWwLAogICAgIyDliZTpmaTlubbph43lvZLkuIAs5LiN57uZIDQwLzUwIOWNoOS9jSjlrqHorqE65rWB5Yqo5oCn5pen5a6e546w5oGSIDEwMCzmrbvmnYPph40pCiAgICBuID0gbGVuKGNvZGVzKQogICAga2VlcDogZGljdFtzdHIsIGRpY3RdID0ge30KICAgIGZvciBuYW1lLCBwY3QgaW4gKCgidm9sYXRpbGl0eSIsIHZvbF9wY3QpLCAoImRyYXdkb3duIiwgZGRfcGN0KSwgKCJsaXF1aWRpdHkiLCBsaXFfcGN0KSk6CiAgICAgICAgY292ID0gc3VtKDEgZm9yIHYgaW4gcGN0LnZhbHVlcygpIGlmIHYgaXMgbm90IE5vbmUpIC8gbiBpZiBuIGVsc2UgMC4wCiAgICAgICAgaWYgY292ID49IDAuMzoKICAgICAgICAgICAga2VlcFtuYW1lXSA9IHBjdAoKICAgIG91dDogZGljdFtzdHIsIGRpY3RdID0ge30KICAgIGZvciBjIGluIGNvZGVzOgogICAgICAgICMg5q+P5Y+q6IKh56Wo5Y+q6K6h5YWl6Ieq5bex5pyJ5YC855qE5a2Q6aG55bm26YeN5b2S5LiAOue8uuWkseWNs+WJlOmZpCzkuI3nu5nkuK3mgKfljaDkvY0KICAgICAgICBzdWJzID0ge2s6IGtlZXBba11bY10gZm9yIGsgaW4ga2VlcCBpZiBrZWVwW2tdW2NdIGlzIG5vdCBOb25lfQogICAgICAgIHdfdG90YWwgPSBzdW0oU1VCX1dFSUdIVFNba10gZm9yIGsgaW4gc3VicykKICAgICAgICBub3RlcyA9IFsi6IKh5p2D6LSo5oq8L+WVhuiqiS/op6PnpoEv5Lia57up5Zyw6Zu36aG55b6F5o6l5YWlIFR1c2hhcmUg5ZCO5ZCv55SoLOW9k+WJjeacquiuoeWFpSJdCiAgICAgICAgaWYgd190b3RhbCA8PSAwOgogICAgICAgICAgICBvdXRbY10gPSB7InNjb3JlIjogNTAuMCwgImF2YWlsYWJsZSI6IEZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgImRldGFpbCI6IHsibm90ZSI6ICLms6Lliqgv5Zue5pKkL+a1geWKqOaAp+Wdh+aXoOaVsOaNriznu7TluqbkuI3orqHlhaXnu7zlkIjliIYifSwKICAgICAgICAgICAgICAgICAgICAgICJub3RlcyI6IG5vdGVzfQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHRvdGFsID0gc3VtKHN1YnNba10gKiBTVUJfV0VJR0hUU1trXSBmb3IgayBpbiBzdWJzKSAvIHdfdG90YWwKICAgICAgICBvdXRbY10gPSB7CiAgICAgICAgICAgICJzY29yZSI6IHJvdW5kKHRvdGFsLCAyKSwKICAgICAgICAgICAgImF2YWlsYWJsZSI6IFRydWUsCiAgICAgICAgICAgICJkZXRhaWwiOiB7CiAgICAgICAgICAgICAgICAidm9sYXRpbGl0eV9wY3Q2MGQiOiB2b2xzW2NdIGFuZCByb3VuZCh2b2xzW2NdLCAyKSwKICAgICAgICAgICAgICAgICJ2b2xhdGlsaXR5X3Njb3JlIjogc3Vicy5nZXQoInZvbGF0aWxpdHkiKSwKICAgICAgICAgICAgICAgICJtYXhfZHJhd2Rvd25fMjUwZCI6IGRkc1tjXSBhbmQgcm91bmQoZGRzW2NdLCAyKSwKICAgICAgICAgICAgICAgICJkcmF3ZG93bl9zY29yZSI6IHN1YnMuZ2V0KCJkcmF3ZG93biIpLAogICAgICAgICAgICAgICAgImxpcXVpZGl0eV9kYXlzIjogKHJvdW5kKGRheXNfbWFwW2NdLCAzKSBpZiBkYXlzX21hcFtjXSBpcyBub3QgTm9uZSBlbHNlIE5vbmUpLAogICAgICAgICAgICAgICAgImxpcXVpZGl0eV9zY29yZSI6IHN1YnMuZ2V0KCJsaXF1aWRpdHkiKSwKICAgICAgICAgICAgfSwKICAgICAgICAgICAgIm5vdGVzIjogbm90ZXMsCiAgICAgICAgfQogICAgcmV0dXJuIG91dAo=
+"""风险面打分(权重20%,得分越高风险越低)。
+
+原型阶段覆盖:波动率、最大回撤、流动性;
+股权质押/商誉/解禁/业绩地雷需 Tushare token 或年报解析,先中性处理并标注。
+"""
+
+from __future__ import annotations
+
+import pandas as pd
+
+from .utils import annualized_volatility, clamp, fill_missing_score, max_drawdown, pool_percentile
+
+SUB_WEIGHTS = {"volatility": 0.35, "drawdown": 0.30, "liquidity": 0.35}
+
+
+def _liquidity_days(quotes: pd.DataFrame, target_capital: float, max_position_pct: float) -> float | None:
+    """按"单日建仓不超过日均成交额2%"测算建仓所需天数(原始值,打分前先百分位)。
+
+    审计发现旧实现直接对 days_needed 做钳制映射:全池日均成交额巨大时
+    days_needed≈0,53 只流动性分恒为 100 —— 0.35 子权重是死权重,
+    且 amount 缺失时反而给 50(与"缺失≠中性"相反)。
+    """
+    if "amount" not in quotes.columns or len(quotes) < 20:
+        return None
+    avg_amount = float(quotes["amount"].tail(20).mean())
+    if avg_amount <= 0 or pd.isna(avg_amount):
+        return None
+    target_position = target_capital * max_position_pct
+    return target_position / (avg_amount * 0.02)
+
+
+def score_risk_pool(quotes_map: dict[str, pd.DataFrame], target_capital: float = 1_000_000,
+                    max_position_pct: float = 0.15) -> dict[str, dict]:
+    codes = list(quotes_map)
+
+    vols = {c: annualized_volatility(quotes_map[c]["close"]) for c in codes}
+    dds = {c: max_drawdown(quotes_map[c]["close"]) for c in codes}
+    days_map = {c: _liquidity_days(quotes_map[c], target_capital, max_position_pct) for c in codes}
+    vol_pct = pool_percentile(vols, higher_better=False)     # 低波动高分
+    dd_pct = pool_percentile(dds, higher_better=False)       # 低回撤高分
+    liq_pct = pool_percentile(days_map, higher_better=False)  # 建仓天数越少越好
+
+    # 覆盖率判据(与 fundamental 同口径):池内有效占比 <30% 的子项是常数,
+    # 剔除并重归一,不给 40/50 占位(审计:流动性旧实现恒 100,死权重)
+    n = len(codes)
+    keep: dict[str, dict] = {}
+    for name, pct in (("volatility", vol_pct), ("drawdown", dd_pct), ("liquidity", liq_pct)):
+        cov = sum(1 for v in pct.values() if v is not None) / n if n else 0.0
+        if cov >= 0.3:
+            keep[name] = pct
+
+    out: dict[str, dict] = {}
+    for c in codes:
+        # 每只股票只计入自己有值的子项并重归一:缺失即剔除,不给中性占位
+        subs = {k: keep[k][c] for k in keep if keep[k][c] is not None}
+        w_total = sum(SUB_WEIGHTS[k] for k in subs)
+        notes = ["股权质押/商誉/解禁/业绩地雷项待接入 Tushare 后启用,当前未计入"]
+        if w_total <= 0:
+            out[c] = {"score": 50.0, "available": False,
+                      "detail": {"note": "波动/回撤/流动性均无数据,维度不计入综合分"},
+                      "notes": notes}
+            continue
+        total = sum(subs[k] * SUB_WEIGHTS[k] for k in subs) / w_total
+        out[c] = {
+            "score": round(total, 2),
+            "available": True,
+            "detail": {
+                "volatility_pct60d": vols[c] and round(vols[c], 2),
+                "volatility_score": subs.get("volatility"),
+                "max_drawdown_250d": dds[c] and round(dds[c], 2),
+                "drawdown_score": subs.get("drawdown"),
+                "liquidity_days": (round(days_map[c], 3) if days_map[c] is not None else None),
+                "liquidity_score": subs.get("liquidity"),
+            },
+            "notes": notes,
+        }
+    return out

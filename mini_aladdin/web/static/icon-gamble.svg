@@ -1,1 +1,11 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiNGRkYxRTAiLz4KICA8cmVjdCB4PSIxNCIgeT0iMTIiIHdpZHRoPSIzMCIgaGVpZ2h0PSI0MCIgcng9IjYiIGZpbGw9IiNFNjhBMDAiLz4KICA8cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNiIgcng9IjMiIGZpbGw9IiMxRDFEMUYiLz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI2IiByPSIzIiBmaWxsPSIjRkZENjBBIi8+CiAgPHJlY3QgeD0iMzEiIHk9IjIzIiB3aWR0aD0iNSIgaGVpZ2h0PSI2IiByeD0iMSIgZmlsbD0iI0ZGNDUzQSIvPgogIDxjaXJjbGUgY3g9IjI5IiBjeT0iMjYiIHI9IjEuMiIgZmlsbD0iIzY0RDJGRiIvPgogIDxyZWN0IHg9IjI0IiB5PSIzOCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQiIHJ4PSIyIiBmaWxsPSIjN0E0RTAwIi8+CiAgPHBhdGggZD0iTTQ0IDIwaDRhMyAzIDAgMCAxIDMgM3YxNiIgc3Ryb2tlPSIjQjI2QTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjUxIiBjeT0iNDIiIHI9IjMuNSIgZmlsbD0iI0Q3MDAxNSIvPgo8L3N2Zz4K
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#FFF1E0"/>
+  <rect x="14" y="12" width="30" height="40" rx="6" fill="#E68A00"/>
+  <rect x="18" y="18" width="22" height="16" rx="3" fill="#1D1D1F"/>
+  <circle cx="24" cy="26" r="3" fill="#FFD60A"/>
+  <rect x="31" y="23" width="5" height="6" rx="1" fill="#FF453A"/>
+  <circle cx="29" cy="26" r="1.2" fill="#64D2FF"/>
+  <rect x="24" y="38" width="10" height="4" rx="2" fill="#7A4E00"/>
+  <path d="M44 20h4a3 3 0 0 1 3 3v16" stroke="#B26A00" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="51" cy="42" r="3.5" fill="#D70015"/>
+</svg>

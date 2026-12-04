@@ -1,1 +1,72 @@
-IiIi5pS/562W6Z2i5omT5YiGKOadg+mHjTIwJSk65a6Y5pa55aqS5L2T5pS/562W5paH5pys55qE5YWz6ZSu6K+N5ZG95LitICsg5pe26Ze06KGw5YeP44CCCgrljp/lnovpmLbmrrXnlKgi5paw6Ze76IGU5pKt5YWo5paH5YWz6ZSu6K+N5ZG95LitIumHj+WMluaUv+etluaWueWQkeS4gOiHtOaApyjpnIDmsYLmlofmoaMgNy4yIOesrOS6jOmhuSk7CiLlm73lrrbnuqfmlL/nrZbnm7TmjqXlj5fnm4rluqYi55qEIExMTSDnm7jlhbPluqbnsr7liKQo5by65Yi2IENsYXVkZVNjb3JlcinlnKjphY3nva4gQVBJIGtleSDlkI7lkK/nlKjjgIIK5omT5YiG5Y+j5b6EOuWfuuWHhiA1MCDliIYs5q+P5qyh5ZG95Lit5oyJ5pe26Ze06KGw5YeP5Yqg5YiGLOi0n+mdouebkeeuoeWFs+mUruivjeaJo+WIhizmiKrmlq3liLAgMC0xMDDjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgZGF0ZXRpbWUgYXMgZHQKaW1wb3J0IG1hdGgKCmZyb20gLnV0aWxzIGltcG9ydCBjbGFtcAoKSElUX1BPSU5UUyA9IDMuMCAgICAgICAgIyDljZXmrKHlhbPplK7or43lkb3kuK3nmoTln7rnoYDliqDliIYo6KGw5YeP5YmNKQpORUdfUE9JTlRTID0gMTAuMCAgICAgICAjIOWNleasoei0n+mdouWFs+mUruivjeWRveS4reaJo+WIhgpNQVhfSElUU19QRVJfRVZFTlQgPSA1ICAjIOWNleevh+aWh+acrOWRveS4reiuoeWIhuS4iumZkCjpmLLljZXnr4fplb/mlofliLfliIYpCkdBSU5fQ0VJTElORyA9IDQ1LjAgICAgICMg5Yqg5YiG5LiK6ZmQKDUwKzQ1PTk1LOeVmeWHukxMTeeyvuWIpOepuumXtCkKR0FJTl9TQ0FMRSA9IDQwLjAgICAgICAgIyDovrnpmYXpgJLlh4/pgJ/njoc6cmF3X2dhaW49NDAg5pe25Yiw6L6+5LiK6ZmQ55qEIDYzJQoKCmRlZiBfZGVjYXkoZGF5c19hZ286IGZsb2F0LCBoYWxmX2xpZmU6IGZsb2F0KSAtPiBmbG9hdDoKICAgIHJldHVybiBtYXRoLnBvdygwLjUsIG1heChkYXlzX2FnbywgMCkgLyBoYWxmX2xpZmUpCgoKZGVmIHNjb3JlX3BvbGljeShldmVudHM6IGxpc3RbZGljdF0sIGtleXdvcmRzOiBsaXN0W3N0cl0sIG5lZ2F0aXZlX2tleXdvcmRzOiBsaXN0W3N0cl0sCiAgICAgICAgICAgICAgICAgdG9kYXk6IGR0LmRhdGUsIGhhbGZfbGlmZV9kYXlzOiBmbG9hdCA9IDMwLjApIC0+IGRpY3Q6CiAgICAiIiJldmVudHM6IFt7InB1Yl9kYXRlIjogIllZWVktTU0tREQiLCAidGl0bGUiOiBzdHIsICJyYXdfdGV4dCI6IHN0cn0sIC4uLl0KCiAgICDov5Tlm54geyJzY29yZSIsICJkZXRhaWwiOiB75ZG95Lit5piO57uGfSwgImF2YWlsYWJsZSJ944CCCiAgICAiIiIKICAgIGlmIG5vdCBldmVudHM6CiAgICAgICAgcmV0dXJuIHsic2NvcmUiOiA1MC4wLCAiYXZhaWxhYmxlIjogRmFsc2UsCiAgICAgICAgICAgICAgICAiZGV0YWlsIjogeyJub3RlIjogIuaXoOaUv+etluaWh+acrOaVsOaNriznu7TluqbkuI3orqHlhaXnu7zlkIjliIYifX0KICAgIGlmIG5vdCBrZXl3b3JkczoKICAgICAgICAjIOadv+Wdl+acqumFjee9ruWFs+mUruivjTrnu7TluqbnvLrlpLHogIzpnZ7kuK3mgKcgNTAg4oCU4oCUIDUwIOWIhuS8muiiq+W9kyLnnJ/lrp7mlL/nrZbpnaIiCiAgICAgICAgIyDku6UgMC4yMCDmnYPph43ov5vnu7zlkIjliIYs5LiO6YWN5LqG5YWz6ZSu6K+N55qE5p2/5Z2X5Lqn55Sf57qv6YWN572u5oCn5YGP5beuCiAgICAgICAgIyAo5a6h6K6h5a6e5rWLOuWMl+aWueWNjuWImyA1MCB2cyDkuK3oiq/lm73pmYUgOTQs5Y+q5Zug5YWz6ZSu6K+N6KGo5LiN5a+556ewKQogICAgICAgIHJldHVybiB7InNjb3JlIjogNTAuMCwgImF2YWlsYWJsZSI6IEZhbHNlLAogICAgICAgICAgICAgICAgImRldGFpbCI6IHsibm90ZSI6ICLor6Xmnb/lnZfmnKrphY3nva7mlL/nrZblhbPplK7or40s57u05bqm5LiN6K6h5YWl57u85ZCI5YiGIn19CgogICAgZ2FpbiwgbG9zcyA9IDAuMCwgMC4wCiAgICBoaXRzOiBsaXN0W2RpY3RdID0gW10KICAgIGZvciBldiBpbiBldmVudHM6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBkID0gZHQuZGF0ZS5mcm9taXNvZm9ybWF0KHN0cihldlsicHViX2RhdGUiXSlbOjEwXSkKICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBkZWNheSA9IF9kZWNheSgodG9kYXkgLSBkKS5kYXlzLCBoYWxmX2xpZmVfZGF5cykKICAgICAgICB0ZXh0ID0gKGV2LmdldCgidGl0bGUiKSBvciAiIikgKyAoZXYuZ2V0KCJyYXdfdGV4dCIpIG9yICIiKQogICAgICAgIGV2X2hpdHMgPSAwCiAgICAgICAgZm9yIGt3IGluIGtleXdvcmRzOgogICAgICAgICAgICBuID0gdGV4dC5jb3VudChrdykKICAgICAgICAgICAgaWYgbiBhbmQgZXZfaGl0cyA8IE1BWF9ISVRTX1BFUl9FVkVOVDoKICAgICAgICAgICAgICAgIHRha2UgPSBtaW4obiwgTUFYX0hJVFNfUEVSX0VWRU5UIC0gZXZfaGl0cykKICAgICAgICAgICAgICAgIGV2X2hpdHMgKz0gdGFrZQogICAgICAgICAgICAgICAgZ2FpbiArPSBISVRfUE9JTlRTICogdGFrZSAqIGRlY2F5CiAgICAgICAgICAgICAgICBoaXRzLmFwcGVuZCh7ImRhdGUiOiBzdHIoZCksICJrZXl3b3JkIjoga3csICJjb3VudCI6IHRha2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgImRlY2F5Ijogcm91bmQoZGVjYXksIDMpfSkKICAgICAgICBmb3Iga3cgaW4gbmVnYXRpdmVfa2V5d29yZHM6CiAgICAgICAgICAgIGlmIGt3IGluIHRleHQ6CiAgICAgICAgICAgICAgICBsb3NzICs9IE5FR19QT0lOVFMgKiBkZWNheQogICAgICAgICAgICAgICAgaGl0cy5hcHBlbmQoeyJkYXRlIjogc3RyKGQpLCAia2V5d29yZCI6IGYiLXtrd30iLCAiY291bnQiOiAxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICJkZWNheSI6IHJvdW5kKGRlY2F5LCAzKX0pCgogICAgIyDovrnpmYXpgJLlh4866auY6aKR5YWz6ZSu6K+NKOWmgiLkurrlt6Xmmbrog70iKeS4jeiHs+S6juaKiuaJgOacieebuOWFs+iCoemDveaOqOWIsOa7oeWIhgogICAgZ2Fpbl9jYXBwZWQgPSBHQUlOX0NFSUxJTkcgKiAoMS4wIC0gbWF0aC5leHAoLWdhaW4gLyBHQUlOX1NDQUxFKSkKICAgIHNjb3JlID0gY2xhbXAoNTAuMCArIGdhaW5fY2FwcGVkIC0gbG9zcykKICAgIHJldHVybiB7InNjb3JlIjogcm91bmQoc2NvcmUsIDIpLCAiYXZhaWxhYmxlIjogVHJ1ZSwKICAgICAgICAgICAgImRldGFpbCI6IHsiaGl0cyI6IGhpdHNbOjUwXSwgImdhaW4iOiByb3VuZChnYWluX2NhcHBlZCwgMiksICJyYXdfZ2FpbiI6IHJvdW5kKGdhaW4sIDIpLAogICAgICAgICAgICAgICAgICAgICAgICJsb3NzIjogcm91bmQobG9zcywgMiksCiAgICAgICAgICAgICAgICAgICAgICAgIm1ldGhvZCI6ICLmlrDpl7vogZTmkq3lhbPplK7or43lkb3kuK0rMzDml6XljYroobDmnJ8r6L656ZmF6YCS5YePO0xMTeebuOWFs+W6pueyvuWIpOW+heWQr+eUqCJ9fQo=
+"""政策面打分(权重20%):官方媒体政策文本的关键词命中 + 时间衰减。
+
+原型阶段用"新闻联播全文关键词命中"量化政策方向一致性(需求文档 7.2 第二项);
+"国家级政策直接受益度"的 LLM 相关度精判(强制 ClaudeScorer)在配置 API key 后启用。
+打分口径:基准 50 分,每次命中按时间衰减加分,负面监管关键词扣分,截断到 0-100。
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import math
+
+from .utils import clamp
+
+HIT_POINTS = 3.0        # 单次关键词命中的基础加分(衰减前)
+NEG_POINTS = 10.0       # 单次负面关键词命中扣分
+MAX_HITS_PER_EVENT = 5  # 单篇文本命中计分上限(防单篇长文刷分)
+GAIN_CEILING = 45.0     # 加分上限(50+45=95,留出LLM精判空间)
+GAIN_SCALE = 40.0       # 边际递减速率:raw_gain=40 时到达上限的 63%
+
+
+def _decay(days_ago: float, half_life: float) -> float:
+    return math.pow(0.5, max(days_ago, 0) / half_life)
+
+
+def score_policy(events: list[dict], keywords: list[str], negative_keywords: list[str],
+                 today: dt.date, half_life_days: float = 30.0) -> dict:
+    """events: [{"pub_date": "YYYY-MM-DD", "title": str, "raw_text": str}, ...]
+
+    返回 {"score", "detail": {命中明细}, "available"}。
+    """
+    if not events:
+        return {"score": 50.0, "available": False,
+                "detail": {"note": "无政策文本数据,维度不计入综合分"}}
+    if not keywords:
+        # 板块未配置关键词:维度缺失而非中性 50 —— 50 分会被当"真实政策面"
+        # 以 0.20 权重进综合分,与配了关键词的板块产生纯配置性偏差
+        # (审计实测:北方华创 50 vs 中芯国际 94,只因关键词表不对称)
+        return {"score": 50.0, "available": False,
+                "detail": {"note": "该板块未配置政策关键词,维度不计入综合分"}}
+
+    gain, loss = 0.0, 0.0
+    hits: list[dict] = []
+    for ev in events:
+        try:
+            d = dt.date.fromisoformat(str(ev["pub_date"])[:10])
+        except ValueError:
+            continue
+        decay = _decay((today - d).days, half_life_days)
+        text = (ev.get("title") or "") + (ev.get("raw_text") or "")
+        ev_hits = 0
+        for kw in keywords:
+            n = text.count(kw)
+            if n and ev_hits < MAX_HITS_PER_EVENT:
+                take = min(n, MAX_HITS_PER_EVENT - ev_hits)
+                ev_hits += take
+                gain += HIT_POINTS * take * decay
+                hits.append({"date": str(d), "keyword": kw, "count": take,
+                             "decay": round(decay, 3)})
+        for kw in negative_keywords:
+            if kw in text:
+                loss += NEG_POINTS * decay
+                hits.append({"date": str(d), "keyword": f"-{kw}", "count": 1,
+                             "decay": round(decay, 3)})
+
+    # 边际递减:高频关键词(如"人工智能")不至于把所有相关股都推到满分
+    gain_capped = GAIN_CEILING * (1.0 - math.exp(-gain / GAIN_SCALE))
+    score = clamp(50.0 + gain_capped - loss)
+    return {"score": round(score, 2), "available": True,
+            "detail": {"hits": hits[:50], "gain": round(gain_capped, 2), "raw_gain": round(gain, 2),
+                       "loss": round(loss, 2),
+                       "method": "新闻联播关键词命中+30日半衰期+边际递减;LLM相关度精判待启用"}}

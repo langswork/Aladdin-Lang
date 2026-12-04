@@ -1,1 +1,88 @@
-IiIi5omT5YiG6YCa55So5bel5YW3OueZvuWIhuS9jeOAgee8uuWkseWAvOWkhOeQhuOAgeaKgOacr+aMh+aghyhwYW5kYXMg6Ieq5a6e546wLOS4jeS+nei1liBUQS1MaWIp44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgbnVtcHkgYXMgbnAKaW1wb3J0IHBhbmRhcyBhcyBwZAoKCmRlZiBwb29sX3BlcmNlbnRpbGUodmFsdWVzOiBkaWN0W3N0ciwgZmxvYXQgfCBOb25lXSwgaGlnaGVyX2JldHRlcjogYm9vbCA9IFRydWUpIC0+IGRpY3Rbc3RyLCBmbG9hdCB8IE5vbmVdOgogICAgIiIi5oqK6IKh56Wo5rGg5YaF5ZCE6IKh55qE5oyH5qCH5YC86L2s5oiQIDAtMTAwIOeZvuWIhuS9jeWIhuOAggoKICAgIOe8uuWkseWAvOi/lOWbniBOb25lKOiwg+eUqOaWueaMiSLlj6/mr5TkuK3kvY3mlbDnmoQ4MCXmipjnrpfliIYi5aSE55CG5bm25qCH5rOoKeOAggogICAg5rGg5YaF5LuFIDEg5Y+q5pyJ5pWI5YC85pe257uZIDUwIOWIhijml6Dlj6/mr5TmgKcp44CCCiAgICAiIiIKICAgIHZhbGlkID0ge2s6IHYgZm9yIGssIHYgaW4gdmFsdWVzLml0ZW1zKCkgaWYgdiBpcyBub3QgTm9uZSBhbmQgbm90IChpc2luc3RhbmNlKHYsIGZsb2F0KSBhbmQgbnAuaXNuYW4odikpfQogICAgb3V0OiBkaWN0W3N0ciwgZmxvYXQgfCBOb25lXSA9IHtrOiBOb25lIGZvciBrIGluIHZhbHVlc30KICAgIG4gPSBsZW4odmFsaWQpCiAgICBpZiBuID09IDA6CiAgICAgICAgcmV0dXJuIG91dAogICAgaWYgbiA9PSAxOgogICAgICAgIG91dFtuZXh0KGl0ZXIodmFsaWQpKV0gPSA1MC4wCiAgICAgICAgcmV0dXJuIG91dAogICAgcyA9IHBkLlNlcmllcyh2YWxpZCkKICAgIHJhbmtzID0gcy5yYW5rKHBjdD1UcnVlLCBhc2NlbmRpbmc9aGlnaGVyX2JldHRlcikKICAgIGZvciBrLCByIGluIHJhbmtzLml0ZW1zKCk6CiAgICAgICAgb3V0W2tdID0gcm91bmQoZmxvYXQoKHIgLSAxIC8gKDIgKiBuKSkgKiAxMDApLCAyKQogICAgcmV0dXJuIG91dAoKCmRlZiBmaWxsX21pc3Npbmdfc2NvcmUoc2NvcmVzOiBkaWN0W3N0ciwgZmxvYXQgfCBOb25lXSkgLT4gdHVwbGVbZGljdFtzdHIsIGZsb2F0XSwgbGlzdFtzdHJdXToKICAgICIiIue8uuWkseWIhuaMieacieaViOWIhuS4reS9jeaVsOeahCA4MCUg5aGr5YWFLOi/lOWbnijloavlhYXlkI7liIbmlbAsIOiiq+Whq+WFheeahOiCoeelqOWIl+ihqCnjgIIiIiIKICAgIHZhbGlkID0gW3YgZm9yIHYgaW4gc2NvcmVzLnZhbHVlcygpIGlmIHYgaXMgbm90IE5vbmVdCiAgICBtZWRpYW4gPSBmbG9hdChucC5tZWRpYW4odmFsaWQpKSBpZiB2YWxpZCBlbHNlIDUwLjAKICAgIGZhbGxiYWNrID0gcm91bmQobWVkaWFuICogMC44LCAyKQogICAgZmlsbGVkID0ge30KICAgIG1pc3NpbmcgPSBbXQogICAgZm9yIGssIHYgaW4gc2NvcmVzLml0ZW1zKCk6CiAgICAgICAgaWYgdiBpcyBOb25lOgogICAgICAgICAgICBmaWxsZWRba10gPSBmYWxsYmFjawogICAgICAgICAgICBtaXNzaW5nLmFwcGVuZChrKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGZpbGxlZFtrXSA9IHYKICAgIHJldHVybiBmaWxsZWQsIG1pc3NpbmcKCgpkZWYgY2xhbXAoeDogZmxvYXQsIGxvOiBmbG9hdCA9IDAuMCwgaGk6IGZsb2F0ID0gMTAwLjApIC0+IGZsb2F0OgogICAgcmV0dXJuIG1heChsbywgbWluKGhpLCB4KSkKCgojIC0tLS0tLS0tLS0g5oqA5pyv5oyH5qCHIC0tLS0tLS0tLS0KCmRlZiBtYShjbG9zZTogcGQuU2VyaWVzLCBuOiBpbnQpIC0+IHBkLlNlcmllczoKICAgIHJldHVybiBjbG9zZS5yb2xsaW5nKG4pLm1lYW4oKQoKCmRlZiBtYWNkKGNsb3NlOiBwZC5TZXJpZXMsIGZhc3Q6IGludCA9IDEyLCBzbG93OiBpbnQgPSAyNiwgc2lnbmFsOiBpbnQgPSA5KToKICAgIGVtYV9mYXN0ID0gY2xvc2UuZXdtKHNwYW49ZmFzdCwgYWRqdXN0PUZhbHNlKS5tZWFuKCkKICAgIGVtYV9zbG93ID0gY2xvc2UuZXdtKHNwYW49c2xvdywgYWRqdXN0PUZhbHNlKS5tZWFuKCkKICAgIGRpZiA9IGVtYV9mYXN0IC0gZW1hX3Nsb3cKICAgIGRlYSA9IGRpZi5ld20oc3Bhbj1zaWduYWwsIGFkanVzdD1GYWxzZSkubWVhbigpCiAgICBoaXN0ID0gKGRpZiAtIGRlYSkgKiAyCiAgICByZXR1cm4gZGlmLCBkZWEsIGhpc3QKCgpkZWYgYXRyKGRmOiBwZC5EYXRhRnJhbWUsIG46IGludCA9IDE0KSAtPiBwZC5TZXJpZXM6CiAgICAiIiJkZiDpnIDlkKsgaGlnaC9sb3cvY2xvc2Ug5YiX44CCIiIiCiAgICBwcmV2X2Nsb3NlID0gZGZbImNsb3NlIl0uc2hpZnQoMSkKICAgIHRyID0gcGQuY29uY2F0KAogICAgICAgIFtkZlsiaGlnaCJdIC0gZGZbImxvdyJdLCAoZGZbImhpZ2giXSAtIHByZXZfY2xvc2UpLmFicygpLCAoZGZbImxvdyJdIC0gcHJldl9jbG9zZSkuYWJzKCldLAogICAgICAgIGF4aXM9MSwKICAgICkubWF4KGF4aXM9MSkKICAgIHJldHVybiB0ci5yb2xsaW5nKG4pLm1lYW4oKQoKCmRlZiBhbm51YWxpemVkX3ZvbGF0aWxpdHkoY2xvc2U6IHBkLlNlcmllcywgd2luZG93OiBpbnQgPSA2MCkgLT4gZmxvYXQgfCBOb25lOgogICAgcmV0ID0gY2xvc2UucGN0X2NoYW5nZSgpLmRyb3BuYSgpLnRhaWwod2luZG93KQogICAgaWYgbGVuKHJldCkgPCB3aW5kb3cgLy8gMjoKICAgICAgICByZXR1cm4gTm9uZQogICAgcmV0dXJuIGZsb2F0KHJldC5zdGQoKSAqIG5wLnNxcnQoMjUwKSAqIDEwMCkKCgpkZWYgbWF4X2RyYXdkb3duKGNsb3NlOiBwZC5TZXJpZXMsIHdpbmRvdzogaW50ID0gMjUwKSAtPiBmbG9hdCB8IE5vbmU6CiAgICBjID0gY2xvc2UudGFpbCh3aW5kb3cpCiAgICBpZiBsZW4oYykgPCAzMDoKICAgICAgICByZXR1cm4gTm9uZQogICAgcGVhayA9IGMuY3VtbWF4KCkKICAgIGRkID0gKGMgLyBwZWFrIC0gMSkubWluKCkKICAgIHJldHVybiBmbG9hdChhYnMoZGQpICogMTAwKQo=
+"""打分通用工具:百分位、缺失值处理、技术指标(pandas 自实现,不依赖 TA-Lib)。"""
+
+from __future__ import annotations
+
+import numpy as np
+import pandas as pd
+
+
+def pool_percentile(values: dict[str, float | None], higher_better: bool = True) -> dict[str, float | None]:
+    """把股票池内各股的指标值转成 0-100 百分位分。
+
+    缺失值返回 None(调用方按"可比中位数的80%折算分"处理并标注)。
+    池内仅 1 只有效值时给 50 分(无可比性)。
+    """
+    valid = {k: v for k, v in values.items() if v is not None and not (isinstance(v, float) and np.isnan(v))}
+    out: dict[str, float | None] = {k: None for k in values}
+    n = len(valid)
+    if n == 0:
+        return out
+    if n == 1:
+        out[next(iter(valid))] = 50.0
+        return out
+    s = pd.Series(valid)
+    ranks = s.rank(pct=True, ascending=higher_better)
+    for k, r in ranks.items():
+        out[k] = round(float((r - 1 / (2 * n)) * 100), 2)
+    return out
+
+
+def fill_missing_score(scores: dict[str, float | None]) -> tuple[dict[str, float], list[str]]:
+    """缺失分按有效分中位数的 80% 填充,返回(填充后分数, 被填充的股票列表)。"""
+    valid = [v for v in scores.values() if v is not None]
+    median = float(np.median(valid)) if valid else 50.0
+    fallback = round(median * 0.8, 2)
+    filled = {}
+    missing = []
+    for k, v in scores.items():
+        if v is None:
+            filled[k] = fallback
+            missing.append(k)
+        else:
+            filled[k] = v
+    return filled, missing
+
+
+def clamp(x: float, lo: float = 0.0, hi: float = 100.0) -> float:
+    return max(lo, min(hi, x))
+
+
+# ---------- 技术指标 ----------
+
+def ma(close: pd.Series, n: int) -> pd.Series:
+    return close.rolling(n).mean()
+
+
+def macd(close: pd.Series, fast: int = 12, slow: int = 26, signal: int = 9):
+    ema_fast = close.ewm(span=fast, adjust=False).mean()
+    ema_slow = close.ewm(span=slow, adjust=False).mean()
+    dif = ema_fast - ema_slow
+    dea = dif.ewm(span=signal, adjust=False).mean()
+    hist = (dif - dea) * 2
+    return dif, dea, hist
+
+
+def atr(df: pd.DataFrame, n: int = 14) -> pd.Series:
+    """df 需含 high/low/close 列。"""
+    prev_close = df["close"].shift(1)
+    tr = pd.concat(
+        [df["high"] - df["low"], (df["high"] - prev_close).abs(), (df["low"] - prev_close).abs()],
+        axis=1,
+    ).max(axis=1)
+    return tr.rolling(n).mean()
+
+
+def annualized_volatility(close: pd.Series, window: int = 60) -> float | None:
+    ret = close.pct_change().dropna().tail(window)
+    if len(ret) < window // 2:
+        return None
+    return float(ret.std() * np.sqrt(250) * 100)
+
+
+def max_drawdown(close: pd.Series, window: int = 250) -> float | None:
+    c = close.tail(window)
+    if len(c) < 30:
+        return None
+    peak = c.cummax()
+    dd = (c / peak - 1).min()
+    return float(abs(dd) * 100)

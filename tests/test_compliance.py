@@ -1,1 +1,106 @@
-IiIi5ZCI6KeE5qOA5p+l5qih5Z2XKOmcgOaxguesrCA5IOiKginnoa7lrprmgKfnlKjkvovjgIIiIiIKCmltcG9ydCBkYXRldGltZSBhcyBkdAoKZnJvbSBtaW5pX2FsYWRkaW4gaW1wb3J0IERJU0NMQUlNRVIKZnJvbSBtaW5pX2FsYWRkaW4uY29tcGxpYW5jZSBpbXBvcnQgcnVuX2NoZWNrcwoKQ0ZHID0gewogICAgInBvcnRmb2xpbyI6IHsidGFyZ2V0X2NhcGl0YWwiOiAxXzAwMF8wMDB9LAogICAgImNvbXBsaWFuY2UiOiB7ImJsYWNrbGlzdCI6IFsiNjAwMDAwIiwgIuWGheW5leiCoeS7vSJdLAogICAgICAgICAgICAgICAgICAgImRpc2Nsb3N1cmVfd2luZG93X2RheXMiOiAxMCwgIm1pbl9ob2xkaW5nX2RheXMiOiA1fSwKfQpUT0RBWSA9IGR0LmRhdGUoMjAyNiwgNywgNikgICMg5LiN5Zyo5oqr6Zyy56qX5Y+jCgoKZGVmIF9zdWdnZXN0aW9uKGNsb3NlPTEwMC4wLCBsbz1Ob25lLCBoaT1Ob25lLCBwb3NpdGlvbl9wY3Q9MC4xNSk6CiAgICByZXR1cm4geyJkaXJlY3Rpb24iOiAiYnV5IiwgImxhc3RfY2xvc2UiOiBjbG9zZSwKICAgICAgICAgICAgInByaWNlX2xvdyI6IGxvIGlmIGxvIGlzIG5vdCBOb25lIGVsc2Ugcm91bmQoY2xvc2UgKiAwLjk4LCAyKSwKICAgICAgICAgICAgInByaWNlX2hpZ2giOiBoaSBpZiBoaSBpcyBub3QgTm9uZSBlbHNlIHJvdW5kKGNsb3NlICogMS4wMiwgMiksCiAgICAgICAgICAgICJwb3NpdGlvbl9wY3QiOiBwb3NpdGlvbl9wY3QsCiAgICAgICAgICAgICJiYXRjaGVzIjogW3Bvc2l0aW9uX3BjdCAqIGIgZm9yIGIgaW4gKDAuNCwgMC4zLCAwLjMpXX0KCgpkZWYgdGVzdF9ub3JtYWxfYnV5X3Bhc3NlcygpOgogICAgciA9IHJ1bl9jaGVja3MoIjAwMDk3NyIsICLmtarmva7kv6Hmga8iLCBfc3VnZ2VzdGlvbigpLCBDRkcsIHN0b2NrX3N0YXR1cz0iYWN0aXZlIiwKICAgICAgICAgICAgICAgICAgIGxhc3RfdHJhZGVfZGF0ZT0iMjAyNi0wNy0wNiIsIG1hcmtldF9kYXRlPSIyMDI2LTA3LTA2IiwgdG9kYXk9VE9EQVkpCiAgICBhc3NlcnQgclsicGFzc2VkIl0gYW5kIHJbImJsb2NrZWRfcmVhc29ucyJdID09IFtdCiAgICBhc3NlcnQgclsiZGlzY2xhaW1lciJdID09IERJU0NMQUlNRVIKCgpkZWYgdGVzdF9zdF9zdG9ja19ibG9ja2VkKCk6CiAgICByID0gcnVuX2NoZWNrcygiNjAwMDAxIiwgIipTVOafkOafkCIsIF9zdWdnZXN0aW9uKCksIENGRywgdG9kYXk9VE9EQVkpCiAgICBhc3NlcnQgbm90IHJbInBhc3NlZCJdCiAgICBhc3NlcnQgYW55KCLpo47pmanorabnpLoiIGluIHggZm9yIHggaW4gclsiYmxvY2tlZF9yZWFzb25zIl0pCgoKZGVmIHRlc3Rfc3RfcHJlZml4X3ZhcmlhbnRzX2Jsb2NrZWQoKToKICAgIGZvciBuYW1lIGluICgiU1TmtbfoiKoiLCAiKlNU5rW36IiqIiwgIlMqU1TmtbfoiKoiLCAiU1NU5rW36IiqIik6CiAgICAgICAgciA9IHJ1bl9jaGVja3MoIjYwMDAwMSIsIG5hbWUsIF9zdWdnZXN0aW9uKCksIENGRywgdG9kYXk9VE9EQVkpCiAgICAgICAgYXNzZXJ0IG5vdCByWyJwYXNzZWQiXSwgbmFtZQogICAgICAgIGFzc2VydCBhbnkoIumjjumZqeitpuekuiIgaW4geCBmb3IgeCBpbiByWyJibG9ja2VkX3JlYXNvbnMiXSksIG5hbWUKCgpkZWYgdGVzdF9zdF9zdWJzdHJpbmdfaW5fbm9ybWFsX25hbWVfcGFzc2VzKCk6CiAgICAiIiLlkI3np7DlkKsgU1Qg5a2Q5Liy55qE5q2j5bi45YWs5Y+4KOWmgui0neaWr+eJuSnkuI3lupTooqvor6/liKTkuLrpo47pmanorabnpLrjgIIiIiIKICAgIHIgPSBydW5fY2hlY2tzKCIzMDA1ODAiLCAi6LSd5pav54m5IiwgX3N1Z2dlc3Rpb24oKSwgQ0ZHLCB0b2RheT1UT0RBWSkKICAgIGFzc2VydCByWyJwYXNzZWQiXSwgclsiYmxvY2tlZF9yZWFzb25zIl0KICAgIGFzc2VydCBub3QgYW55KCLpo47pmanorabnpLoiIGluIHggZm9yIHggaW4gclsiYmxvY2tlZF9yZWFzb25zIl0pCgoKZGVmIHRlc3RfZGVsaXN0X25hbWVfbWF0Y2hlc19vbmx5X3ByZWZpeF9vcl9zdWZmaXgoKToKICAgIGZvciBuYW1lIGluICgi6YCA5biC5rW36IiqIiwgIua1t+iIqumAgCIpOgogICAgICAgIHIgPSBydW5fY2hlY2tzKCI2MDAwMDEiLCBuYW1lLCBfc3VnZ2VzdGlvbigpLCBDRkcsIHRvZGF5PVRPREFZKQogICAgICAgIGFzc2VydCBub3QgclsicGFzc2VkIl0sIG5hbWUKICAgICAgICBhc3NlcnQgYW55KCLpgIDluILmlbTnkIYiIGluIHggZm9yIHggaW4gclsiYmxvY2tlZF9yZWFzb25zIl0pLCBuYW1lCiAgICAjICLpgIAi5Ye6546w5Zyo5ZCN56ew5Lit6Ze05LiN5piv6YCA5biC5qCH5b+XCiAgICByID0gcnVuX2NoZWNrcygiNjAwMDAxIiwgIua1t+mAgOenkeaKgCIsIF9zdWdnZXN0aW9uKCksIENGRywgdG9kYXk9VE9EQVkpCiAgICBhc3NlcnQgclsicGFzc2VkIl0sIHJbImJsb2NrZWRfcmVhc29ucyJdCgoKZGVmIHRlc3Rfc3VzcGVjdGVkX3N1c3BlbnNpb25fYmxvY2tlZCgpOgogICAgciA9IHJ1bl9jaGVja3MoIjAwMDk3NyIsICLmtarmva7kv6Hmga8iLCBfc3VnZ2VzdGlvbigpLCBDRkcsCiAgICAgICAgICAgICAgICAgICBsYXN0X3RyYWRlX2RhdGU9IjIwMjYtMDctMDEiLCBtYXJrZXRfZGF0ZT0iMjAyNi0wNy0wNiIsIHRvZGF5PVRPREFZKQogICAgYXNzZXJ0IG5vdCByWyJwYXNzZWQiXQogICAgYXNzZXJ0IGFueSgi5YGc54mMIiBpbiB4IGZvciB4IGluIHJbImJsb2NrZWRfcmVhc29ucyJdKQoKCmRlZiB0ZXN0X2JsYWNrbGlzdF9ibG9ja2VkX2J5X2NvZGVfYW5kX25hbWUoKToKICAgIGFzc2VydCBub3QgcnVuX2NoZWNrcygiNjAwMDAwIiwgIua1puWPkemTtuihjCIsIF9zdWdnZXN0aW9uKCksIENGRywgdG9kYXk9VE9EQVkpWyJwYXNzZWQiXQogICAgYXNzZXJ0IG5vdCBydW5fY2hlY2tzKCIwMDAwMDEiLCAi5YaF5bmV6IKh5Lu9IiwgX3N1Z2dlc3Rpb24oKSwgQ0ZHLCB0b2RheT1UT0RBWSlbInBhc3NlZCJdCgoKZGVmIHRlc3RfcHJpY2VfYmFuZF9tYWluX2JvYXJkX2Jsb2NrZWQoKToKICAgICMg5Li75p2/IMKxMTAlOnByaWNlX2hpZ2gg6LaF5Ye6CiAgICByID0gcnVuX2NoZWNrcygiMDAwOTc3IiwgIua1qua9ruS/oeaBryIsIF9zdWdnZXN0aW9uKGNsb3NlPTEwMCwgaGk9MTExLjApLCBDRkcsIHRvZGF5PVRPREFZKQogICAgYXNzZXJ0IG5vdCByWyJwYXNzZWQiXQogICAgYXNzZXJ0IGFueSgi5rao6LeM5bmFIiBpbiB4IGZvciB4IGluIHJbImJsb2NrZWRfcmVhc29ucyJdKQoKCmRlZiB0ZXN0X3ByaWNlX2JhbmRfc3Rhcl9tYXJrZXRfMjBwY3Rfb2soKToKICAgICMg5ZCM5qC355qE5Yy66Ze05Zyo56eR5Yib5p2/IMKxMjAlIOWGhSAtPiDpgJrov4cKICAgIHIgPSBydW5fY2hlY2tzKCI2ODgyNTYiLCAi5a+S5q2m57qqIiwgX3N1Z2dlc3Rpb24oY2xvc2U9MTAwLCBoaT0xMTEuMCksIENGRywgdG9kYXk9VE9EQVkpCiAgICBhc3NlcnQgclsicGFzc2VkIl0KICAgICMg5LiU5bim5p2/5Z2X5p2D6ZmQ5o+Q56S6CiAgICBub3RlcyA9IFtjWyJub3RlIl0gZm9yIGMgaW4gclsiY2hlY2tzIl0gaWYgY1siaXRlbSJdID09ICLmnb/lnZfmnYPpmZAv5Lu35qC856y85a2QIl0KICAgIGFzc2VydCAi56eR5Yib5p2/IiBpbiBub3Rlc1swXQoKCmRlZiB0ZXN0X21pbl9sb3RfYmxvY2tlZF9mb3JfdGlueV9wb3NpdGlvbigpOgogICAgIyAxMDDkuIcgKiAwLjA1JSAqIOacgOWwj+aJuTQwJSA9IDIwMOWFgyzkuI3otrMxMDDogqEqMTAw5YWDCiAgICByID0gcnVuX2NoZWNrcygiMDAwOTc3IiwgIua1qua9ruS/oeaBryIsIF9zdWdnZXN0aW9uKHBvc2l0aW9uX3BjdD0wLjAwMDUpLCBDRkcsIHRvZGF5PVRPREFZKQogICAgYXNzZXJ0IG5vdCByWyJwYXNzZWQiXQogICAgYXNzZXJ0IGFueSgiMTAwIOiCoSIgaW4geCBmb3IgeCBpbiByWyJibG9ja2VkX3JlYXNvbnMiXSkKCgpkZWYgdGVzdF9kaXNjbG9zdXJlX3dpbmRvd193YXJuc19idXRfcGFzc2VzKCk6CiAgICByID0gcnVuX2NoZWNrcygiMDAwOTc3IiwgIua1qua9ruS/oeaBryIsIF9zdWdnZXN0aW9uKCksIENGRywgdG9kYXk9ZHQuZGF0ZSgyMDI2LCA0LCAyNSkpCiAgICBhc3NlcnQgclsicGFzc2VkIl0KICAgIGFzc2VydCBhbnkoIuaKq+mcsuaIquatoiIgaW4gdyBmb3IgdyBpbiByWyJ3YXJuaW5ncyJdKQoKCmRlZiB0ZXN0X3Nob3J0X3N3aW5nX2J1eV9hZnRlcl9yZWNlbnRfc2VsbF93YXJucygpOgogICAgciA9IHJ1bl9jaGVja3MoIjAwMDk3NyIsICLmtarmva7kv6Hmga8iLCBfc3VnZ2VzdGlvbigpLCBDRkcsIHRvZGF5PVRPREFZLAogICAgICAgICAgICAgICAgICAgbGFzdF9maWxsPXsiZGlyZWN0aW9uIjogInNlbGwiLCAiZmlsbGVkX2F0IjogIjIwMjYtMDctMDQifSkKICAgIGFzc2VydCByWyJwYXNzZWQiXQogICAgYXNzZXJ0IGFueSgi55+t57q/5Y+N5ZCRIiBpbiB3IGZvciB3IGluIHJbIndhcm5pbmdzIl0pCg==
+"""合规检查模块(需求第 9 节)确定性用例。"""
+
+import datetime as dt
+
+from mini_aladdin import DISCLAIMER
+from mini_aladdin.compliance import run_checks
+
+CFG = {
+    "portfolio": {"target_capital": 1_000_000},
+    "compliance": {"blacklist": ["600000", "内幕股份"],
+                   "disclosure_window_days": 10, "min_holding_days": 5},
+}
+TODAY = dt.date(2026, 7, 6)  # 不在披露窗口
+
+
+def _suggestion(close=100.0, lo=None, hi=None, position_pct=0.15):
+    return {"direction": "buy", "last_close": close,
+            "price_low": lo if lo is not None else round(close * 0.98, 2),
+            "price_high": hi if hi is not None else round(close * 1.02, 2),
+            "position_pct": position_pct,
+            "batches": [position_pct * b for b in (0.4, 0.3, 0.3)]}
+
+
+def test_normal_buy_passes():
+    r = run_checks("000977", "浪潮信息", _suggestion(), CFG, stock_status="active",
+                   last_trade_date="2026-07-06", market_date="2026-07-06", today=TODAY)
+    assert r["passed"] and r["blocked_reasons"] == []
+    assert r["disclaimer"] == DISCLAIMER
+
+
+def test_st_stock_blocked():
+    r = run_checks("600001", "*ST某某", _suggestion(), CFG, today=TODAY)
+    assert not r["passed"]
+    assert any("风险警示" in x for x in r["blocked_reasons"])
+
+
+def test_st_prefix_variants_blocked():
+    for name in ("ST海航", "*ST海航", "S*ST海航", "SST海航"):
+        r = run_checks("600001", name, _suggestion(), CFG, today=TODAY)
+        assert not r["passed"], name
+        assert any("风险警示" in x for x in r["blocked_reasons"]), name
+
+
+def test_st_substring_in_normal_name_passes():
+    """名称含 ST 子串的正常公司(如贝斯特)不应被误判为风险警示。"""
+    r = run_checks("300580", "贝斯特", _suggestion(), CFG, today=TODAY)
+    assert r["passed"], r["blocked_reasons"]
+    assert not any("风险警示" in x for x in r["blocked_reasons"])
+
+
+def test_delist_name_matches_only_prefix_or_suffix():
+    for name in ("退市海航", "海航退"):
+        r = run_checks("600001", name, _suggestion(), CFG, today=TODAY)
+        assert not r["passed"], name
+        assert any("退市整理" in x for x in r["blocked_reasons"]), name
+    # "退"出现在名称中间不是退市标志
+    r = run_checks("600001", "海退科技", _suggestion(), CFG, today=TODAY)
+    assert r["passed"], r["blocked_reasons"]
+
+
+def test_suspected_suspension_blocked():
+    r = run_checks("000977", "浪潮信息", _suggestion(), CFG,
+                   last_trade_date="2026-07-01", market_date="2026-07-06", today=TODAY)
+    assert not r["passed"]
+    assert any("停牌" in x for x in r["blocked_reasons"])
+
+
+def test_blacklist_blocked_by_code_and_name():
+    assert not run_checks("600000", "浦发银行", _suggestion(), CFG, today=TODAY)["passed"]
+    assert not run_checks("000001", "内幕股份", _suggestion(), CFG, today=TODAY)["passed"]
+
+
+def test_price_band_main_board_blocked():
+    # 主板 ±10%:price_high 超出
+    r = run_checks("000977", "浪潮信息", _suggestion(close=100, hi=111.0), CFG, today=TODAY)
+    assert not r["passed"]
+    assert any("涨跌幅" in x for x in r["blocked_reasons"])
+
+
+def test_price_band_star_market_20pct_ok():
+    # 同样的区间在科创板 ±20% 内 -> 通过
+    r = run_checks("688256", "寒武纪", _suggestion(close=100, hi=111.0), CFG, today=TODAY)
+    assert r["passed"]
+    # 且带板块权限提示
+    notes = [c["note"] for c in r["checks"] if c["item"] == "板块权限/价格笼子"]
+    assert "科创板" in notes[0]
+
+
+def test_min_lot_blocked_for_tiny_position():
+    # 100万 * 0.05% * 最小批40% = 200元,不足100股*100元
+    r = run_checks("000977", "浪潮信息", _suggestion(position_pct=0.0005), CFG, today=TODAY)
+    assert not r["passed"]
+    assert any("100 股" in x for x in r["blocked_reasons"])
+
+
+def test_disclosure_window_warns_but_passes():
+    r = run_checks("000977", "浪潮信息", _suggestion(), CFG, today=dt.date(2026, 4, 25))
+    assert r["passed"]
+    assert any("披露截止" in w for w in r["warnings"])
+
+
+def test_short_swing_buy_after_recent_sell_warns():
+    r = run_checks("000977", "浪潮信息", _suggestion(), CFG, today=TODAY,
+                   last_fill={"direction": "sell", "filled_at": "2026-07-04"})
+    assert r["passed"]
+    assert any("短线反向" in w for w in r["warnings"])

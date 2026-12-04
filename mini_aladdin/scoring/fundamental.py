@@ -1,1 +1,71 @@
-IiIi5Z+65pys6Z2i5omT5YiGKOadg+mHjTMwJSk66KGM5Lia5YaF55m+5YiG5L2N5rOV44CCCgrljp/lnovpmLbmrrXku6Ui6IKh56Wo5rGg5YaF55m+5YiG5L2NIuS7o+abvyLnlLPkuIfooYzkuJrlhoXnmb7liIbkvY0iKOaxoOWwj+aXtuWZquWjsOWkpyzmiqXlkYrkuK3moIfms6gpOwrmjqXlhaXlhajooYzkuJrmlbDmja7lkI7lj6rpnIDmm7/mjaIgcG9vbF9wZXJjZW50aWxlIOeahOi+k+WFpembhuWQiOOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmZyb20gLnV0aWxzIGltcG9ydCBmaWxsX21pc3Npbmdfc2NvcmUsIHBvb2xfcGVyY2VudGlsZQoKIyDmjIfmoIcgLT4gKOWtkOadg+mHjSwg5pa55ZCRIGhpZ2hlcl9iZXR0ZXIpCk1FVFJJQ1MgPSB7CiAgICAicmV2ZW51ZV95b3kiOiAoMC4yMCwgVHJ1ZSksCiAgICAicHJvZml0X3lveSI6ICgwLjIwLCBUcnVlKSwKICAgICJncm9zc19tYXJnaW4iOiAoMC4xNSwgVHJ1ZSksCiAgICAicmRfaW50ZW5zaXR5IjogKDAuMTUsIFRydWUpLAogICAgIm9jZl90b19wcm9maXQiOiAoMC4xNSwgVHJ1ZSksCiAgICAiZGVidF9yYXRpbyI6ICgwLjE1LCBGYWxzZSksCn0KCgpkZWYgc2NvcmVfZnVuZGFtZW50YWxfcG9vbChmaW5hbmNpYWxzOiBkaWN0W3N0ciwgZGljdCB8IE5vbmVdKSAtPiBkaWN0W3N0ciwgZGljdF06CiAgICAiIiJmaW5hbmNpYWxzOiB7Y29kZTog5pyA5paw5LiA5pyf5qCH5YeG5YyW5oyH5qCHIGRpY3Qg5oiWIE5vbmV944CCCgogICAg6KaG55uW546H5Yik5o2uKDIwMjYtMDktMTgg5a6h6K6hKTrmsaDlhoXmnInmlYjlgLzljaDmr5QgPDMwJSDnmoTmjIfmoIflr7nlhajmsaDmmK/luLjmlbAsCiAgICDliZTpmaTlubbmiorlrZDmnYPph43mjInliankvZnpobnlvZLkuIAg4oCU4oCUIOabvuWboOavm+WIqeeOhy/noJTlj5HlvLrluqblhajmsaAgTlVMTCwKICAgIDMwJSDlrZDmnYPph43ooqvluLjmlbAgNDAg5YiG5Y2g5o2uKOatu+adg+mHjSzlubbmiornu7TluqbkuIrpmZDnu5PmnoTmgKfmiKrmlq0p44CCCiAgICDlhajpg6jmjIfmoIfkuI3lj6/nlKjml7YgYXZhaWxhYmxlPUZhbHNlLOaVtOe7tOWJlOmZpOiAjOmdnue7meS4reaAp+WIhuOAggogICAgIiIiCiAgICBjb2RlcyA9IGxpc3QoZmluYW5jaWFscykKICAgIGtlcHQ6IGRpY3Rbc3RyLCBmbG9hdF0gPSB7fQogICAgcGVyX21ldHJpY19zY29yZXM6IGRpY3Rbc3RyLCBkaWN0W3N0ciwgZmxvYXRdXSA9IHt9CiAgICBwZXJfbWV0cmljX21pc3Npbmc6IGRpY3Rbc3RyLCBsaXN0W3N0cl1dID0ge30KICAgIGNvdmVyYWdlOiBkaWN0W3N0ciwgZmxvYXRdID0ge30KCiAgICBmb3IgbWV0cmljLCAoX3csIGhpZ2hlcikgaW4gTUVUUklDUy5pdGVtcygpOgogICAgICAgIHZhbHVlcyA9IHtjOiAoZmluYW5jaWFsc1tjXSBvciB7fSkuZ2V0KG1ldHJpYykgZm9yIGMgaW4gY29kZXN9CiAgICAgICAgcGN0ID0gcG9vbF9wZXJjZW50aWxlKHZhbHVlcywgaGlnaGVyX2JldHRlcj1oaWdoZXIpCiAgICAgICAgbl92YWxpZCA9IHN1bSgxIGZvciB2IGluIHBjdC52YWx1ZXMoKSBpZiB2IGlzIG5vdCBOb25lKQogICAgICAgIGNvdiA9IG5fdmFsaWQgLyBsZW4oY29kZXMpIGlmIGNvZGVzIGVsc2UgMC4wCiAgICAgICAgY292ZXJhZ2VbbWV0cmljXSA9IGNvdgogICAgICAgIGlmIGNvdiA8IDAuMzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmaWxsZWQsIG1pc3NpbmcgPSBmaWxsX21pc3Npbmdfc2NvcmUocGN0KQogICAgICAgIHBlcl9tZXRyaWNfc2NvcmVzW21ldHJpY10gPSBmaWxsZWQKICAgICAgICBwZXJfbWV0cmljX21pc3NpbmdbbWV0cmljXSA9IG1pc3NpbmcKICAgICAgICBrZXB0W21ldHJpY10gPSBNRVRSSUNTW21ldHJpY11bMF0KICAgIHRvdGFsX3cgPSBzdW0oa2VwdC52YWx1ZXMoKSkKCiAgICBvdXQ6IGRpY3Rbc3RyLCBkaWN0XSA9IHt9CiAgICBmb3IgYyBpbiBjb2RlczoKICAgICAgICBpZiB0b3RhbF93IDw9IDA6CiAgICAgICAgICAgICMgVjIuNDphdmFpbGFibGU9RmFsc2Ug5pe2IHNjb3JlIOi/lOWbniBOb25lIOiAjOmdnuWNoOS9jSA1MC4w4oCU4oCUNTAg5Lya6KKr5b2T5oiQCiAgICAgICAgICAgICMgIuWPr+eUqOe7tOW6piLku6Xmu6HmnYPph43mi5bmi73nu7zlkIjliIYs6L+d5Y+NIue8uuWkseKJoOS4reaApyIo5Zub5a6h5p+l5oql5ZGKICM0KTsKICAgICAgICAgICAgIyBwaXBlbGluZSDljp/moLfmioogTm9uZSDkvKDnu5kgdjIyLOeUsSB2MjIg55qE57y65aSx6YeN5b2S5LiA5py65Yi255Sf5pWI44CCCiAgICAgICAgICAgIG91dFtjXSA9IHsic2NvcmUiOiBOb25lLCAiYXZhaWxhYmxlIjogRmFsc2UsICJkZXRhaWwiOiB7fSwKICAgICAgICAgICAgICAgICAgICAgICJub3RlIjogIuaXoOWPr+eUqOi0ouWKoeaMh+aghyjmsaDlhoXopobnm5bnjofkuI3otrMpLOe7tOW6puS4jeiuoeWFpee7vOWQiOWIhiJ9CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdG90YWwsIGRldGFpbCA9IDAuMCwge30KICAgICAgICBmb3IgbWV0cmljLCB3IGluIGtlcHQuaXRlbXMoKToKICAgICAgICAgICAgc3ViID0gcGVyX21ldHJpY19zY29yZXNbbWV0cmljXVtjXQogICAgICAgICAgICB0b3RhbCArPSBzdWIgKiAodyAvIHRvdGFsX3cpCiAgICAgICAgICAgIGRldGFpbFttZXRyaWNdID0gewogICAgICAgICAgICAgICAgInZhbHVlIjogKGZpbmFuY2lhbHNbY10gb3Ige30pLmdldChtZXRyaWMpLAogICAgICAgICAgICAgICAgInN1Yl9zY29yZSI6IHN1YiwKICAgICAgICAgICAgICAgICJmaWxsZWQiOiBjIGluIHBlcl9tZXRyaWNfbWlzc2luZy5nZXQobWV0cmljLCBbXSksCiAgICAgICAgICAgIH0KICAgICAgICBvdXRbY10gPSB7InNjb3JlIjogcm91bmQodG90YWwsIDIpLCAiYXZhaWxhYmxlIjogVHJ1ZSwgImRldGFpbCI6IGRldGFpbCwKICAgICAgICAgICAgICAgICAgImNvdmVyYWdlIjoge206IHJvdW5kKHYsIDMpIGZvciBtLCB2IGluIGNvdmVyYWdlLml0ZW1zKCl9LAogICAgICAgICAgICAgICAgICAibm90ZSI6ICLnmb7liIbkvY3ln7rlh4bkuLrmsaDlhoXlkIzliIbnsbvogqHnpags6Z2e5YWo6KGM5LiaO+imhueblueOhzwzMCXnmoTmjIfmoIflt7LliZTpmaQifQogICAgcmV0dXJuIG91dAo=
+"""基本面打分(权重30%):行业内百分位法。
+
+原型阶段以"股票池内百分位"代替"申万行业内百分位"(池小时噪声大,报告中标注);
+接入全行业数据后只需替换 pool_percentile 的输入集合。
+"""
+
+from __future__ import annotations
+
+from .utils import fill_missing_score, pool_percentile
+
+# 指标 -> (子权重, 方向 higher_better)
+METRICS = {
+    "revenue_yoy": (0.20, True),
+    "profit_yoy": (0.20, True),
+    "gross_margin": (0.15, True),
+    "rd_intensity": (0.15, True),
+    "ocf_to_profit": (0.15, True),
+    "debt_ratio": (0.15, False),
+}
+
+
+def score_fundamental_pool(financials: dict[str, dict | None]) -> dict[str, dict]:
+    """financials: {code: 最新一期标准化指标 dict 或 None}。
+
+    覆盖率判据(2026-09-18 审计):池内有效值占比 <30% 的指标对全池是常数,
+    剔除并把子权重按剩余项归一 —— 曾因毛利率/研发强度全池 NULL,
+    30% 子权重被常数 40 分占据(死权重,并把维度上限结构性截断)。
+    全部指标不可用时 available=False,整维剔除而非给中性分。
+    """
+    codes = list(financials)
+    kept: dict[str, float] = {}
+    per_metric_scores: dict[str, dict[str, float]] = {}
+    per_metric_missing: dict[str, list[str]] = {}
+    coverage: dict[str, float] = {}
+
+    for metric, (_w, higher) in METRICS.items():
+        values = {c: (financials[c] or {}).get(metric) for c in codes}
+        pct = pool_percentile(values, higher_better=higher)
+        n_valid = sum(1 for v in pct.values() if v is not None)
+        cov = n_valid / len(codes) if codes else 0.0
+        coverage[metric] = cov
+        if cov < 0.3:
+            continue
+        filled, missing = fill_missing_score(pct)
+        per_metric_scores[metric] = filled
+        per_metric_missing[metric] = missing
+        kept[metric] = METRICS[metric][0]
+    total_w = sum(kept.values())
+
+    out: dict[str, dict] = {}
+    for c in codes:
+        if total_w <= 0:
+            # V2.4:available=False 时 score 返回 None 而非占位 50.0——50 会被当成
+            # "可用维度"以满权重拖拽综合分,违反"缺失≠中性"(四审查报告 #4);
+            # pipeline 原样把 None 传给 v22,由 v22 的缺失重归一机制生效。
+            out[c] = {"score": None, "available": False, "detail": {},
+                      "note": "无可用财务指标(池内覆盖率不足),维度不计入综合分"}
+            continue
+        total, detail = 0.0, {}
+        for metric, w in kept.items():
+            sub = per_metric_scores[metric][c]
+            total += sub * (w / total_w)
+            detail[metric] = {
+                "value": (financials[c] or {}).get(metric),
+                "sub_score": sub,
+                "filled": c in per_metric_missing.get(metric, []),
+            }
+        out[c] = {"score": round(total, 2), "available": True, "detail": detail,
+                  "coverage": {m: round(v, 3) for m, v in coverage.items()},
+                  "note": "百分位基准为池内同分类股票,非全行业;覆盖率<30%的指标已剔除"}
+    return out

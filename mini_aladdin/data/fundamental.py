@@ -1,1 +1,257 @@
-IiIi6LSi5Yqh5pWw5o2u6YeH6ZuGOuaWsOa1qui0ouWKoeaMh+agh+S4uuS4uztUdXNoYXJlIFBybyjnlKjmiLfphY0gdG9rZW4g5ZCOKeihpeWFheaYjue7huOAggoK5paw5rWqIHN0b2NrX2ZpbmFuY2lhbF9hbmFseXNpc19pbmRpY2F0b3Ig5YiX5ZCN5Y+v6IO96ZqP5bm05bqm5Y+Y5YyWLOWBmuaooeeziuWIl+WMuemFjTsK5ou/5LiN5Yiw55qE5oyH5qCH572uIE5vbmUs5omT5YiG5bGC5oyJIuihjOS4muS4reS9jeaVsOeahDgwJSLop4TliJnlpITnkIblubbmoIfms6jjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQganNvbgppbXBvcnQgbG9nZ2luZwoKaW1wb3J0IGFrc2hhcmUgYXMgYWsKaW1wb3J0IHBhbmRhcyBhcyBwZAoKZnJvbSAuLmNvbmZpZyBpbXBvcnQgbG9hZF9jb25maWcKZnJvbSAuLmRiIGltcG9ydCBnZXRfZGIKZnJvbSAuX25ldCBpbXBvcnQgRklOQU5DSUFMX1RJTUVPVVQsIGNhbGxfd2l0aF90aW1lb3V0Cgpsb2cgPSBsb2dnaW5nLmdldExvZ2dlcihfX25hbWVfXykKCiMg55uu5qCH5oyH5qCHIC0+IOaWsOa1quaMh+agh+ihqOWIl+WQjeWFs+mUruivjSjmqKHns4rljLnphY0s5Y+W56ys5LiA5Liq5ZG95Lit5YiXKQpGSUVMRF9LRVlXT1JEUyA9IHsKICAgICJyZXZlbnVlX3lveSI6IFsi5Li76JCl5Lia5Yqh5pS25YWl5aKe6ZW/546HIl0sCiAgICAicHJvZml0X3lveSI6IFsi5YeA5Yip5ram5aKe6ZW/546HIl0sCiAgICAiZ3Jvc3NfbWFyZ2luIjogWyLplIDllK7mr5vliKnnjociXSwKICAgICJvY2ZfdG9fcHJvZml0IjogWyLnu4/okKXnjrDph5Hlh4DmtYHph4/kuI7lh4DliKnmtqbnmoTmr5TnjociXSwKICAgICJkZWJ0X3JhdGlvIjogWyLotYTkuqfotJ/lgLrnjociXSwKICAgICJyb2UiOiBbIuWHgOi1hOS6p+aUtuebiueOhyglKSIsICLliqDmnYPlh4DotYTkuqfmlLbnm4rnjociXSwKfQoKCmRlZiBfbWF0Y2hfY29sKGNvbHVtbnM6IGxpc3Rbc3RyXSwga2V5d29yZHM6IGxpc3Rbc3RyXSkgLT4gc3RyIHwgTm9uZToKICAgIGZvciBrdyBpbiBrZXl3b3JkczoKICAgICAgICBmb3IgY29sIGluIGNvbHVtbnM6CiAgICAgICAgICAgIGlmIGt3IGluIGNvbDoKICAgICAgICAgICAgICAgIHJldHVybiBjb2wKICAgIHJldHVybiBOb25lCgoKZGVmIF90b19mbG9hdCh2KSAtPiBmbG9hdCB8IE5vbmU6CiAgICB0cnk6CiAgICAgICAgZiA9IGZsb2F0KHYpCiAgICAgICAgcmV0dXJuIE5vbmUgaWYgcGQuaXNuYShmKSBlbHNlIGYKICAgIGV4Y2VwdCAoVHlwZUVycm9yLCBWYWx1ZUVycm9yKToKICAgICAgICByZXR1cm4gTm9uZQoKCiMgVjIuNDrmlrDmtarmupAgUk9FIOaYryLntK/orqHlj6PlvoQiKDYwMDkwMCDlrp7mtYsgUTEgMi45Ny9IMSA2LjgzL1EzIDExLjUzL0ZZIDE1LjU5KSwKIyDmjInmiqXlkYrmnJ/mnIjku73lubTljJY6M+aciMOXNOOAgTbmnIjDlzLjgIE55pyIw5c0LzPjgIExMuaciMOXMeOAggojIOWPquWvuSBB6IKh5paw5rWq5rqQ55Sf5pWIKOe+juiCoSB5ZmluYW5jZeOAgea4r+iCoeS4nOi0oiBST0VfQVZHIOW3suaYr+W5tOWMluWPo+W+hCzkuI3liqgp44CCCl9ST0VfQU5OVUFMSVpFX0JZX01PTlRIID0gezM6IDQuMCwgNjogMi4wLCA5OiA0LjAgLyAzLjAsIDEyOiAxLjB9CgoKZGVmIF9hbm51YWxpemVfc2luYV9yb2UocmVwb3J0X2RhdGU6IHN0ciwgcm9lOiBmbG9hdCB8IE5vbmUpIC0+IGZsb2F0IHwgTm9uZToKICAgICIiIuaWsOa1qua6kOe0r+iuoSBST0UgLT4g5bm05YyWO+aXoOazleino+aekOaKpeWRiuacn+aciOS7vSjmiJbpnZ4gMy82LzkvMTIg5pyIKeaXtuWOn+agt+i/lOWbnuOAgiIiIgogICAgaWYgcm9lIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHRyeToKICAgICAgICBtb250aCA9IGludChzdHIocmVwb3J0X2RhdGUpWzoxMF1bNTo3XSkKICAgIGV4Y2VwdCAoVmFsdWVFcnJvciwgVHlwZUVycm9yLCBJbmRleEVycm9yKToKICAgICAgICByZXR1cm4gcm9lCiAgICBmYWN0b3IgPSBfUk9FX0FOTlVBTElaRV9CWV9NT05USC5nZXQobW9udGgpCiAgICByZXR1cm4gcm91bmQocm9lICogZmFjdG9yLCAyKSBpZiBmYWN0b3IgZWxzZSByb2UKCgpkZWYgbWFwX3VzX2luZm9fdG9fZmluYW5jaWFscyhpbmZvOiBkaWN0KSAtPiBkaWN0OgogICAgIiIieWZpbmFuY2UgLmluZm8gLT4g5qCH5YeG5YyW6LSi5Yqh5oyH5qCHKOe6r+WHveaVsCzkvr/kuo7mtYvor5Up44CCCgogICAgWWFob28g5Y+j5b6EKDIwMjYtMDktMjAg5a6e5rWLKTpncm93dGgv5Yip5ram546H5a2X5q615pivKirlsI/mlbAqKigwLjE3NyA9IDE3LjclLAogICAgMS4wNTkgPSAxMDUuOSUpLOe7n+S4gCDDlzEwMCDovazmiJDkuI4gQSDogqHmupDnm7jlkIznmoQi55m+5YiG5pWw5pWw5YC8IjsKICAgIOWUr+S4gOS+i+WkluaYryBkZWJ0VG9FcXVpdHksWWFob28g57uZ55qE5piv55m+5YiG5pWwKDI5LjExOCA9IDI5LjExOCUpLOWOn+agt+S/neeVmeOAggogICAgcmV2ZW51ZV9ncm93dGgvZWFybmluZ3NfZ3Jvd3RoIOS4uuacgOi/keaKpeWRiuacn+WQjOavlCzkuI4gQSDogqHlj6PlvoTkuIDoh7TjgIIKICAgICIiIgogICAgcmV2ID0gX3RvX2Zsb2F0KGluZm8uZ2V0KCJ0b3RhbFJldmVudWUiKSkKICAgIGRlZiBfcGN0KHYpIC0+IGZsb2F0IHwgTm9uZTogICMg5bCP5pWwIC0+IOeZvuWIhuaVsAogICAgICAgIGYgPSBfdG9fZmxvYXQodikKICAgICAgICByZXR1cm4gTm9uZSBpZiBmIGlzIE5vbmUgZWxzZSByb3VuZChmICogMTAwLCAyKQogICAgZGVmIF9yYXRpbyhudW06IGZsb2F0IHwgTm9uZSwgZGVuOiBmbG9hdCB8IE5vbmUpIC0+IGZsb2F0IHwgTm9uZToKICAgICAgICByZXR1cm4gcm91bmQobnVtICogMTAwIC8gZGVuLCAyKSBpZiBudW0gaXMgbm90IE5vbmUgYW5kIGRlbiBlbHNlIE5vbmUKCiAgICBkdGUgPSBfdG9fZmxvYXQoaW5mby5nZXQoImRlYnRUb0VxdWl0eSIpKSAgIyDor6XlrZfmrrXlt7LmmK/nmb7liIbmlbAKICAgIGRlYnRfcmF0aW8gPSBOb25lCiAgICBpZiBkdGUgaXMgbm90IE5vbmUgYW5kIGR0ZSA+IDA6ICAjIOiCoeS4nOadg+ebiuS4uui0n+aXtiBEL0Ug5peg5oSP5LmJLOS4jeiuoeeulwogICAgICAgIGQgPSBkdGUgLyAxMDAKICAgICAgICBkZWJ0X3JhdGlvID0gcm91bmQoZCAvICgxICsgZCkgKiAxMDAsIDIpCgogICAgcmV0dXJuIHsKICAgICAgICAicmV2ZW51ZV95b3kiOiBfcGN0KGluZm8uZ2V0KCJyZXZlbnVlR3Jvd3RoIikpLAogICAgICAgICJwcm9maXRfeW95IjogX3BjdChpbmZvLmdldCgiZWFybmluZ3NHcm93dGgiKSksCiAgICAgICAgImdyb3NzX21hcmdpbiI6IF9wY3QoaW5mby5nZXQoImdyb3NzTWFyZ2lucyIpKSwKICAgICAgICAicmRfaW50ZW5zaXR5IjogX3JhdGlvKF90b19mbG9hdChpbmZvLmdldCgicmVzZWFyY2hEZXZlbG9wbWVudCIpKSwgcmV2KSwKICAgICAgICAib2NmX3RvX3Byb2ZpdCI6IF9yYXRpbyhfdG9fZmxvYXQoaW5mby5nZXQoIm9wZXJhdGluZ0Nhc2hmbG93IikpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIF90b19mbG9hdChpbmZvLmdldCgibmV0SW5jb21lVG9Db21tb24iKSkpLAogICAgICAgICJkZWJ0X3JhdGlvIjogZGVidF9yYXRpbywKICAgICAgICAicm9lIjogX3BjdChpbmZvLmdldCgicmV0dXJuT25FcXVpdHkiKSksCiAgICB9CgoKZGVmIF9mZXRjaF91c19maW5hbmNpYWxzKHRpY2tlcjogc3RyKSAtPiB0dXBsZVtwZC5EYXRhRnJhbWUsIHN0cl06CiAgICAiIiJ5ZmluYW5jZSDnvo7ogqEv5riv6IKh6LSi5YqhOuWNleacnyjmnIDov5HmiqXlkYrmnJ8pLOS4jiBBIOiCoeWkmuacn+ihqOe7k+aehOWvuem9kOWFpeW6k+OAggoKICAgIOazqOaEjzp5ZmluYW5jZSDlj6rlj5bmnIDov5HkuIDmnJ/lv6vnhacs5Y6G5Y+y5a2j5bqm5pqC5pyq5o6l5YWl4oCU4oCU5Zue5rWL55qE5pe254K56LSi5YqhCiAgICDlm6DmraTmiornvo7ogqEv5riv6IKh5o6S6Zmk5Zyo5qC35pys5aSWKGJhY2t0ZXN0IOWGheaMieW4guWcuui/h+a7pCks6YG/5YWN55So5b2T5pyf5pWw5o2u5Zue566X5Y6G5Y+y44CCCiAgICDmuK/ogqHnm7TmjqXkvKAgIi5ISyIg5ZCO57yA5Luj56CBLOS4jue+juiCoeWQjOi3r+W+hOOAggogICAgIiIiCiAgICBpbXBvcnQgeWZpbmFuY2UgYXMgeWYKCiAgICBkZWYgX3B1bGwoKToKICAgICAgICByZXR1cm4geWYuVGlja2VyKHRpY2tlcikuaW5mbwoKICAgIGluZm8gPSBjYWxsX3dpdGhfdGltZW91dChfcHVsbCwgdGltZW91dD1GSU5BTkNJQUxfVElNRU9VVCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aGF0PWYi576O6IKh6LSi5Yqhe3RpY2tlcn0iKQogICAgbSA9IG1hcF91c19pbmZvX3RvX2ZpbmFuY2lhbHMoaW5mbykKICAgIG1bInJhd19qc29uIl0gPSBqc29uLmR1bXBzKHtrOiBpbmZvLmdldChrKSBmb3IgayBpbiAoCiAgICAgICAgIm1vc3RSZWNlbnRRdWFydGVyIiwgInRvdGFsUmV2ZW51ZSIsICJyZXZlbnVlR3Jvd3RoIiwgImVhcm5pbmdzR3Jvd3RoIiwKICAgICAgICAiZ3Jvc3NNYXJnaW5zIiwgInJlc2VhcmNoRGV2ZWxvcG1lbnQiLCAib3BlcmF0aW5nQ2FzaGZsb3ciLAogICAgICAgICJuZXRJbmNvbWVUb0NvbW1vbiIsICJkZWJ0VG9FcXVpdHkiLCAicmV0dXJuT25FcXVpdHkiKX0sCiAgICAgICAgZW5zdXJlX2FzY2lpPUZhbHNlKQogICAgcXVhcnRlciA9IGluZm8uZ2V0KCJtb3N0UmVjZW50UXVhcnRlciIpCiAgICBpZiBpc2luc3RhbmNlKHF1YXJ0ZXIsIChpbnQsIGZsb2F0KSkgYW5kIHF1YXJ0ZXIgPiAwOgogICAgICAgIGltcG9ydCBkYXRldGltZSBhcyBfZHQKICAgICAgICBtWyJyZXBvcnRfZGF0ZSJdID0gX2R0LmRhdGV0aW1lLmZyb210aW1lc3RhbXAocXVhcnRlcikuc3RyZnRpbWUoIiVZLSVtLSVkIikKICAgIGVsc2U6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKGYieWZpbmFuY2Ug5pyq6L+U5ZueIHt0aWNrZXJ9IOeahOaKpeWRiuacnyzml6Dms5XlhaXlupMiKQogICAgcmV0dXJuIHBkLkRhdGFGcmFtZShbbV0pLCAieWZpbmFuY2UiCgoKZGVmIF9mZXRjaF9oa19maW5hbmNpYWxzX2VtKHRpY2tlcjogc3RyKSAtPiB0dXBsZVtwZC5EYXRhRnJhbWUsIHN0cl06CiAgICAiIiLkuJzotKLmuK/ogqHlubTluqbotKLliqHmjIfmoIcoeWZpbmFuY2Ug55qE5Zue6YCA5rqQKSzkuI4gX2ZldGNoX3VzX2ZpbmFuY2lhbHMg6L6T5Ye65ZCM5p6E44CCCgogICAgc3RvY2tfZmluYW5jaWFsX2hrX2FuYWx5c2lzX2luZGljYXRvcl9lbSDmjInlubTluqbov5Tlm57jgIHkuIDooYzkuIDkuKrmiqXlkYrmnJ87CiAgICBPUEVSQVRFX0lOQ09NRV9ZT1kvSE9MREVSX1BST0ZJVF9ZT1kvR1JPU1NfUFJPRklUX1JBVElPL1JPRV9BVkcvCiAgICBERUJUX0FTU0VUX1JBVElPIOW3suaYr+eZvuWIhuaVsOWPo+W+hCgzMDguNzYg5Y2zIDMwOC43NiUpLOWOn+agt+S/neeVmTsKICAgIG9jZl90b19wcm9maXQg55SxIE9DRl9TQUxFUyDDtyBORVRfUFJPRklUX1JBVElPIMOXIDEwMCDmjqjnrpco5YeA5Yip546HIOKJpDAKICAgIOaIlue8uuWkseaXtue9riBOb25lKTvmuK/ogqHmupDml6DnoJTlj5HlvLrluqblrZfmrrUscmRfaW50ZW5zaXR5IOe9riBOb25l44CCCiAgICAiIiIKICAgIHN5bWJvbCA9IHRpY2tlcls6LTNdLnpmaWxsKDUpCiAgICBkZiA9IGNhbGxfd2l0aF90aW1lb3V0KAogICAgICAgIGFrLnN0b2NrX2ZpbmFuY2lhbF9oa19hbmFseXNpc19pbmRpY2F0b3JfZW0sIHN5bWJvbD1zeW1ib2wsIGluZGljYXRvcj0i5bm05bqmIiwKICAgICAgICB0aW1lb3V0PUZJTkFOQ0lBTF9USU1FT1VULCB3aGF0PWYi5Lic6LSi5riv6IKh6LSi5Yqhe3RpY2tlcn0iKQogICAgaWYgZGYgaXMgTm9uZSBvciBkZi5lbXB0eToKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoZiLkuJzotKLmuK/ogqHotKLliqHmjqXlj6PmnKrov5Tlm54ge3RpY2tlcn0g5pWw5o2uIikKICAgIHJvd3MgPSBbXQogICAgZm9yIF8sIHIgaW4gZGYuaXRlcnJvd3MoKToKICAgICAgICByZCA9IHIuZ2V0KCJSRVBPUlRfREFURSIpCiAgICAgICAgcmVwb3J0X2RhdGUgPSBzdHIocmQpWzoxMF0gaWYgcGQubm90bmEocmQpIGVsc2UgTm9uZQogICAgICAgIGlmIG5vdCByZXBvcnRfZGF0ZToKICAgICAgICAgICAgY29udGludWUgICMg5peg5oql5ZGK5pyf55qE6KGM5peg5rOV5YWl5bqTKOS4u+mUriks6Lez6L+HCiAgICAgICAgbnBfcmF0aW8gPSBfdG9fZmxvYXQoci5nZXQoIk5FVF9QUk9GSVRfUkFUSU8iKSkKICAgICAgICBvY2Zfc2FsZXMgPSBfdG9fZmxvYXQoci5nZXQoIk9DRl9TQUxFUyIpKQogICAgICAgIG9jZl90b19wcm9maXQgPSBOb25lCiAgICAgICAgaWYgb2NmX3NhbGVzIGlzIG5vdCBOb25lIGFuZCBucF9yYXRpbyBpcyBub3QgTm9uZSBhbmQgbnBfcmF0aW8gPiAwOgogICAgICAgICAgICBvY2ZfdG9fcHJvZml0ID0gcm91bmQob2NmX3NhbGVzIC8gbnBfcmF0aW8gKiAxMDAsIDIpCiAgICAgICAgcm93cy5hcHBlbmQoewogICAgICAgICAgICAicmVwb3J0X2RhdGUiOiByZXBvcnRfZGF0ZSwKICAgICAgICAgICAgInJldmVudWVfeW95IjogX3RvX2Zsb2F0KHIuZ2V0KCJPUEVSQVRFX0lOQ09NRV9ZT1kiKSksCiAgICAgICAgICAgICJwcm9maXRfeW95IjogX3RvX2Zsb2F0KHIuZ2V0KCJIT0xERVJfUFJPRklUX1lPWSIpKSwKICAgICAgICAgICAgImdyb3NzX21hcmdpbiI6IF90b19mbG9hdChyLmdldCgiR1JPU1NfUFJPRklUX1JBVElPIikpLAogICAgICAgICAgICAicmRfaW50ZW5zaXR5IjogTm9uZSwKICAgICAgICAgICAgIm9jZl90b19wcm9maXQiOiBvY2ZfdG9fcHJvZml0LAogICAgICAgICAgICAiZGVidF9yYXRpbyI6IF90b19mbG9hdChyLmdldCgiREVCVF9BU1NFVF9SQVRJTyIpKSwKICAgICAgICAgICAgInJvZSI6IF90b19mbG9hdChyLmdldCgiUk9FX0FWRyIpKSwKICAgICAgICAgICAgInJhd19qc29uIjoganNvbi5kdW1wcygKICAgICAgICAgICAgICAgIHtjOiAoTm9uZSBpZiBwZC5pc25hKHJbY10pIGVsc2Ugc3RyKHJbY10pKSBmb3IgYyBpbiBkZi5jb2x1bW5zfSwKICAgICAgICAgICAgICAgIGVuc3VyZV9hc2NpaT1GYWxzZSksCiAgICAgICAgfSkKICAgIGlmIG5vdCByb3dzOgogICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihmIuS4nOi0oua4r+iCoei0ouWKoeaOpeWPo+acqui/lOWbniB7dGlja2VyfSDmnInmlYjmiqXlkYrmnJ8iKQogICAgcmV0dXJuIHBkLkRhdGFGcmFtZShyb3dzKSwgImVhc3Rtb25leV9oayIKCgpkZWYgZmV0Y2hfZmluYW5jaWFscyhjb2RlOiBzdHIsIHN0YXJ0X3llYXI6IHN0ciA9ICIyMDIzIikgLT4gcGQuRGF0YUZyYW1lOgogICAgIiIi6L+U5Zue5qCH5YeG5YyW6LSi5Yqh5oyH5qCHLOavj+ihjOS4gOS4quaKpeWRiuacn+OAgiIiIgogICAgcmF3ID0gY2FsbF93aXRoX3RpbWVvdXQoYWsuc3RvY2tfZmluYW5jaWFsX2FuYWx5c2lzX2luZGljYXRvciwgc3ltYm9sPWNvZGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydF95ZWFyPXN0YXJ0X3llYXIsIHRpbWVvdXQ9RklOQU5DSUFMX1RJTUVPVVQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aGF0PWYi6LSi5Yqh5oyH5qCHe2NvZGV9IikKICAgIGlmIHJhdyBpcyBOb25lIG9yIHJhdy5lbXB0eToKICAgICAgICAjIOaOpeWPo+i/lOWbnuepuuihqDpjb2xzWzBdIOS8miBJbmRleEVycm9yLOS4lOepuiBEYXRhRnJhbWUg5pegIHJlcG9ydF9kYXRlIOWIl+aXoOazleaOkuW6jwogICAgICAgIGxvZy53YXJuaW5nKCLmlrDmtarotKLliqHmjIfmoIfkuLrnqbogJXMiLCBjb2RlKQogICAgICAgIHJldHVybiBwZC5EYXRhRnJhbWUoY29sdW1ucz1bInJlcG9ydF9kYXRlIiwgKkZJRUxEX0tFWVdPUkRTLCAicmRfaW50ZW5zaXR5IiwgInJhd19qc29uIl0pCiAgICBjb2xzID0gbGlzdChyYXcuY29sdW1ucykKICAgIGRhdGVfY29sID0gX21hdGNoX2NvbChjb2xzLCBbIuaXpeacnyJdKSBvciBjb2xzWzBdCiAgICBvdXRfcm93cyA9IFtdCiAgICBmb3IgXywgcm93IGluIHJhdy5pdGVycm93cygpOgogICAgICAgIHJlYzogZGljdCA9IHsicmVwb3J0X2RhdGUiOiBzdHIocm93W2RhdGVfY29sXSl9CiAgICAgICAgZm9yIGZpZWxkLCBrd3MgaW4gRklFTERfS0VZV09SRFMuaXRlbXMoKToKICAgICAgICAgICAgY29sID0gX21hdGNoX2NvbChjb2xzLCBrd3MpCiAgICAgICAgICAgIHJlY1tmaWVsZF0gPSBfdG9fZmxvYXQocm93W2NvbF0pIGlmIGNvbCBlbHNlIE5vbmUKICAgICAgICAjIFYyLjQ65paw5rWqIFJPRSDntK/orqHlj6PlvoQgLT4g5bm05YyWKOingSBfYW5udWFsaXplX3NpbmFfcm9lO+WPquaUueacrOaWsOa1qui3r+W+hCwKICAgICAgICAjIHR1c2hhcmUveWZpbmFuY2UvZWFzdG1vbmV5X2hrIOeahOW5tOWMluWPo+W+hOWQhOiHquS/neaMgeS4jeWKqCkKICAgICAgICByZWNbInJvZSJdID0gX2FubnVhbGl6ZV9zaW5hX3JvZShyZWNbInJlcG9ydF9kYXRlIl0sIHJlY1sicm9lIl0pCiAgICAgICAgcmVjWyJyZF9pbnRlbnNpdHkiXSA9IE5vbmUgICMg56CU5Y+R5by65bqm6ZyA5bm05oqlL1R1c2hhcmUs5ZCO57ut6KGlCiAgICAgICAgcmVjWyJyYXdfanNvbiJdID0ganNvbi5kdW1wcygKICAgICAgICAgICAge2M6IChOb25lIGlmIHBkLmlzbmEocm93W2NdKSBlbHNlIHN0cihyb3dbY10pKSBmb3IgYyBpbiBjb2xzfSwgZW5zdXJlX2FzY2lpPUZhbHNlCiAgICAgICAgKQogICAgICAgIG91dF9yb3dzLmFwcGVuZChyZWMpCiAgICBkZiA9IHBkLkRhdGFGcmFtZShvdXRfcm93cykKICAgIHJldHVybiBkZi5zb3J0X3ZhbHVlcygicmVwb3J0X2RhdGUiKQoKCmRlZiBfZmV0Y2hfd2l0aF9mYWxsYmFjayhjb2RlOiBzdHIsIHVzZV90dXNoYXJlOiBib29sKSAtPiB0dXBsZVtwZC5EYXRhRnJhbWUsIHN0cl06CiAgICAiIiLkvJjlhYggVHVzaGFyZSh0b2tlbiDlt7LphY3ml7YpLOWksei0pS/nqbrooajpmY3nuqfmlrDmtarjgILov5Tlm54gKGRmLCDmnaXmupDmoIfor4Yp44CCIiIiCiAgICBpZiB1c2VfdHVzaGFyZToKICAgICAgICB0cnk6CiAgICAgICAgICAgIGZyb20gLiBpbXBvcnQgdHVzaGFyZV9zb3VyY2UKICAgICAgICAgICAgZGYgPSB0dXNoYXJlX3NvdXJjZS5mZXRjaF9maW5hbmNpYWxzKGNvZGUpCiAgICAgICAgICAgIGlmIGxlbihkZikgPT0gMDoKICAgICAgICAgICAgICAgICMgdHVzaGFyZSDlr7nml6DmnYPpmZAv5peg5pWw5o2u5Luj56CB6L+U5Zue56m66KGo6ICM6Z2e5oqb6ZSZKOWuoeiuoeWPkeeOsCk6CiAgICAgICAgICAgICAgICAjIOepuuihqOW9k+aIkOWKn+S8muWvvOiHtCByZXN1bHRbY29kZV09MCDkuJTml6fmlbDmja7msLjkuI3mm7TmlrAs6Z2Z6buY5YGc5Zyo5pen5oql5ZGK5pyfCiAgICAgICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoIlR1c2hhcmUg6L+U5Zue56m66KGoIikKICAgICAgICAgICAgcmV0dXJuIGRmLCAidHVzaGFyZSIKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMSAtIOmZjee6p+WIsOaWsOa1qgogICAgICAgICAgICBsb2cud2FybmluZygiVHVzaGFyZSDotKLliqHmi4nlj5blpLHotKUgJXMs6ZmN57qn5paw5rWqOiAlcyIsIGNvZGUsIGUpCiAgICByZXR1cm4gZmV0Y2hfZmluYW5jaWFscyhjb2RlKSwgInNpbmEiCgoKZGVmIHN5bmNfcG9vbF9maW5hbmNpYWxzKGNmZzogZGljdCB8IE5vbmUgPSBOb25lKSAtPiBkaWN0W3N0ciwgaW50XToKICAgIGNmZyA9IGNmZyBvciBsb2FkX2NvbmZpZygpCiAgICB1c2VfdHVzaGFyZSA9IGJvb2woY2ZnWyJkYXRhIl0uZ2V0KCJ0dXNoYXJlX3Rva2VuIikpCiAgICB3aXRoIGdldF9kYigpIGFzIGNvbm46CiAgICAgICAgcmVzdWx0OiBkaWN0W3N0ciwgaW50XSA9IHt9CiAgICAgICAgZm9yIHN0b2NrIGluIGNmZ1sic3RvY2tfcG9vbCJdOgogICAgICAgICAgICBjb2RlID0gc3RvY2tbImNvZGUiXQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBpZiBzdG9jay5nZXQoIm1hcmtldCIpID09ICJ1cyI6CiAgICAgICAgICAgICAgICAgICAgZGYsIHNvdXJjZSA9IF9mZXRjaF91c19maW5hbmNpYWxzKGNvZGUpCiAgICAgICAgICAgICAgICBlbGlmIHN0b2NrLmdldCgibWFya2V0IikgPT0gImhrIjoKICAgICAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgICAgIGRmLCBzb3VyY2UgPSBfZmV0Y2hfdXNfZmluYW5jaWFscyhjb2RlKQogICAgICAgICAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogICMgbm9xYTogQkxFMDAxIC0geWZpbmFuY2Ug5aSx6LSl5Zue6YCA5Lic6LSiCiAgICAgICAgICAgICAgICAgICAgICAgIGxvZy53YXJuaW5nKCJ5ZmluYW5jZSDmuK/ogqHotKLliqHmi4nlj5blpLHotKUgJXMs5Zue6YCA5Lic6LSiOiAlcyIsIGNvZGUsIGUpCiAgICAgICAgICAgICAgICAgICAgICAgIGRmLCBzb3VyY2UgPSBfZmV0Y2hfaGtfZmluYW5jaWFsc19lbShjb2RlKQogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBkZiwgc291cmNlID0gX2ZldGNoX3dpdGhfZmFsbGJhY2soY29kZSwgdXNlX3R1c2hhcmUpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZTogICMgbm9xYTogQkxFMDAxIC0g5Y2V56Wo5aSx6LSl5LiN6Zi75pat5YWo5rGgCiAgICAgICAgICAgICAgICBsb2cud2FybmluZygi6LSi5Yqh5pWw5o2u5ouJ5Y+W5aSx6LSlICVzOiAlcyIsIGNvZGUsIGUpCiAgICAgICAgICAgICAgICByZXN1bHRbY29kZV0gPSAwCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICByb3dzID0gWwogICAgICAgICAgICAgICAgKGNvZGUsIHJbInJlcG9ydF9kYXRlIl0sIHJbInJldmVudWVfeW95Il0sIHJbInByb2ZpdF95b3kiXSwgclsiZ3Jvc3NfbWFyZ2luIl0sCiAgICAgICAgICAgICAgICAgclsicmRfaW50ZW5zaXR5Il0sIHJbIm9jZl90b19wcm9maXQiXSwgclsiZGVidF9yYXRpbyJdLCByLmdldCgicm9lIiksIHJbInJhd19qc29uIl0sIHNvdXJjZSkKICAgICAgICAgICAgICAgIGZvciBfLCByIGluIGRmLml0ZXJyb3dzKCkKICAgICAgICAgICAgXQogICAgICAgICAgICBjb25uLmV4ZWN1dGVtYW55KCJJTlNFUlQgT1IgUkVQTEFDRSBJTlRPIGZpbmFuY2lhbHMgVkFMVUVTKD8sPyw/LD8sPyw/LD8sPyw/LD8sPykiLCByb3dzKQogICAgICAgICAgICBjb25uLmNvbW1pdCgpICAjIOmAkOiCoeaPkOS6pDrkuI4gbWFya2V0LnN5bmNfcG9vbF9xdW90ZXMg5ZCM55CGLOWGmemUgeS4jeiDvei3qOS4i+S4gOasoee9kee7nOaLieWPluaMgeaciQogICAgICAgICAgICByZXN1bHRbY29kZV0gPSBsZW4ocm93cykKICAgICAgICAgICAgbG9nLmluZm8oIiVzIOi0ouWKoeaMh+agh+WFpeW6kyAlZCDmnJ8iLCBjb2RlLCBsZW4ocm93cykpCiAgICByZXR1cm4gcmVzdWx0CgoKZGVmIGxvYWRfbGF0ZXN0X2ZpbmFuY2lhbHMoY29kZTogc3RyKSAtPiBkaWN0IHwgTm9uZToKICAgICIiIuWPluacgOi/keS4gOS4quaKpeWRiuacn+eahOagh+WHhuWMluaMh+agh+OAgiIiIgogICAgd2l0aCBnZXRfZGIoKSBhcyBjb25uOgogICAgICAgIHJvdyA9IGNvbm4uZXhlY3V0ZSgKICAgICAgICAgICAgIlNFTEVDVCAqIEZST00gZmluYW5jaWFscyBXSEVSRSBjb2RlPT8gT1JERVIgQlkgcmVwb3J0X2RhdGUgREVTQyBMSU1JVCAxIiwgKGNvZGUsKQogICAgICAgICkuZmV0Y2hvbmUoKQogICAgcmV0dXJuIGRpY3Qocm93KSBpZiByb3cgZWxzZSBOb25lCg==
+"""财务数据采集:新浪财务指标为主;Tushare Pro(用户配 token 后)补充明细。
+
+新浪 stock_financial_analysis_indicator 列名可能随年度变化,做模糊列匹配;
+拿不到的指标置 None,打分层按"行业中位数的80%"规则处理并标注。
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+
+import akshare as ak
+import pandas as pd
+
+from ..config import load_config
+from ..db import get_db
+from ._net import FINANCIAL_TIMEOUT, call_with_timeout
+
+log = logging.getLogger(__name__)
+
+# 目标指标 -> 新浪指标表列名关键词(模糊匹配,取第一个命中列)
+FIELD_KEYWORDS = {
+    "revenue_yoy": ["主营业务收入增长率"],
+    "profit_yoy": ["净利润增长率"],
+    "gross_margin": ["销售毛利率"],
+    "ocf_to_profit": ["经营现金净流量与净利润的比率"],
+    "debt_ratio": ["资产负债率"],
+    "roe": ["净资产收益率(%)", "加权净资产收益率"],
+}
+
+
+def _match_col(columns: list[str], keywords: list[str]) -> str | None:
+    for kw in keywords:
+        for col in columns:
+            if kw in col:
+                return col
+    return None
+
+
+def _to_float(v) -> float | None:
+    try:
+        f = float(v)
+        return None if pd.isna(f) else f
+    except (TypeError, ValueError):
+        return None
+
+
+# V2.4:新浪源 ROE 是"累计口径"(600900 实测 Q1 2.97/H1 6.83/Q3 11.53/FY 15.59),
+# 按报告期月份年化:3月×4、6月×2、9月×4/3、12月×1。
+# 只对 A股新浪源生效(美股 yfinance、港股东财 ROE_AVG 已是年化口径,不动)。
+_ROE_ANNUALIZE_BY_MONTH = {3: 4.0, 6: 2.0, 9: 4.0 / 3.0, 12: 1.0}
+
+
+def _annualize_sina_roe(report_date: str, roe: float | None) -> float | None:
+    """新浪源累计 ROE -> 年化;无法解析报告期月份(或非 3/6/9/12 月)时原样返回。"""
+    if roe is None:
+        return None
+    try:
+        month = int(str(report_date)[:10][5:7])
+    except (ValueError, TypeError, IndexError):
+        return roe
+    factor = _ROE_ANNUALIZE_BY_MONTH.get(month)
+    return round(roe * factor, 2) if factor else roe
+
+
+def map_us_info_to_financials(info: dict) -> dict:
+    """yfinance .info -> 标准化财务指标(纯函数,便于测试)。
+
+    Yahoo 口径(2026-09-20 实测):growth/利润率字段是**小数**(0.177 = 17.7%,
+    1.059 = 105.9%),统一 ×100 转成与 A 股源相同的"百分数数值";
+    唯一例外是 debtToEquity,Yahoo 给的是百分数(29.118 = 29.118%),原样保留。
+    revenue_growth/earnings_growth 为最近报告期同比,与 A 股口径一致。
+    """
+    rev = _to_float(info.get("totalRevenue"))
+    def _pct(v) -> float | None:  # 小数 -> 百分数
+        f = _to_float(v)
+        return None if f is None else round(f * 100, 2)
+    def _ratio(num: float | None, den: float | None) -> float | None:
+        return round(num * 100 / den, 2) if num is not None and den else None
+
+    dte = _to_float(info.get("debtToEquity"))  # 该字段已是百分数
+    debt_ratio = None
+    if dte is not None and dte > 0:  # 股东权益为负时 D/E 无意义,不计算
+        d = dte / 100
+        debt_ratio = round(d / (1 + d) * 100, 2)
+
+    return {
+        "revenue_yoy": _pct(info.get("revenueGrowth")),
+        "profit_yoy": _pct(info.get("earningsGrowth")),
+        "gross_margin": _pct(info.get("grossMargins")),
+        "rd_intensity": _ratio(_to_float(info.get("researchDevelopment")), rev),
+        "ocf_to_profit": _ratio(_to_float(info.get("operatingCashflow")),
+                                _to_float(info.get("netIncomeToCommon"))),
+        "debt_ratio": debt_ratio,
+        "roe": _pct(info.get("returnOnEquity")),
+    }
+
+
+def _fetch_us_financials(ticker: str) -> tuple[pd.DataFrame, str]:
+    """yfinance 美股/港股财务:单期(最近报告期),与 A 股多期表结构对齐入库。
+
+    注意:yfinance 只取最近一期快照,历史季度暂未接入——回测的时点财务
+    因此把美股/港股排除在样本外(backtest 内按市场过滤),避免用当期数据回算历史。
+    港股直接传 ".HK" 后缀代码,与美股同路径。
+    """
+    import yfinance as yf
+
+    def _pull():
+        return yf.Ticker(ticker).info
+
+    info = call_with_timeout(_pull, timeout=FINANCIAL_TIMEOUT,
+                             what=f"美股财务{ticker}")
+    m = map_us_info_to_financials(info)
+    m["raw_json"] = json.dumps({k: info.get(k) for k in (
+        "mostRecentQuarter", "totalRevenue", "revenueGrowth", "earningsGrowth",
+        "grossMargins", "researchDevelopment", "operatingCashflow",
+        "netIncomeToCommon", "debtToEquity", "returnOnEquity")},
+        ensure_ascii=False)
+    quarter = info.get("mostRecentQuarter")
+    if isinstance(quarter, (int, float)) and quarter > 0:
+        import datetime as _dt
+        m["report_date"] = _dt.datetime.fromtimestamp(quarter).strftime("%Y-%m-%d")
+    else:
+        raise RuntimeError(f"yfinance 未返回 {ticker} 的报告期,无法入库")
+    return pd.DataFrame([m]), "yfinance"
+
+
+def _fetch_hk_financials_em(ticker: str) -> tuple[pd.DataFrame, str]:
+    """东财港股年度财务指标(yfinance 的回退源),与 _fetch_us_financials 输出同构。
+
+    stock_financial_hk_analysis_indicator_em 按年度返回、一行一个报告期;
+    OPERATE_INCOME_YOY/HOLDER_PROFIT_YOY/GROSS_PROFIT_RATIO/ROE_AVG/
+    DEBT_ASSET_RATIO 已是百分数口径(308.76 即 308.76%),原样保留;
+    ocf_to_profit 由 OCF_SALES ÷ NET_PROFIT_RATIO × 100 推算(净利率 ≤0
+    或缺失时置 None);港股源无研发强度字段,rd_intensity 置 None。
+    """
+    symbol = ticker[:-3].zfill(5)
+    df = call_with_timeout(
+        ak.stock_financial_hk_analysis_indicator_em, symbol=symbol, indicator="年度",
+        timeout=FINANCIAL_TIMEOUT, what=f"东财港股财务{ticker}")
+    if df is None or df.empty:
+        raise RuntimeError(f"东财港股财务接口未返回 {ticker} 数据")
+    rows = []
+    for _, r in df.iterrows():
+        rd = r.get("REPORT_DATE")
+        report_date = str(rd)[:10] if pd.notna(rd) else None
+        if not report_date:
+            continue  # 无报告期的行无法入库(主键),跳过
+        np_ratio = _to_float(r.get("NET_PROFIT_RATIO"))
+        ocf_sales = _to_float(r.get("OCF_SALES"))
+        ocf_to_profit = None
+        if ocf_sales is not None and np_ratio is not None and np_ratio > 0:
+            ocf_to_profit = round(ocf_sales / np_ratio * 100, 2)
+        rows.append({
+            "report_date": report_date,
+            "revenue_yoy": _to_float(r.get("OPERATE_INCOME_YOY")),
+            "profit_yoy": _to_float(r.get("HOLDER_PROFIT_YOY")),
+            "gross_margin": _to_float(r.get("GROSS_PROFIT_RATIO")),
+            "rd_intensity": None,
+            "ocf_to_profit": ocf_to_profit,
+            "debt_ratio": _to_float(r.get("DEBT_ASSET_RATIO")),
+            "roe": _to_float(r.get("ROE_AVG")),
+            "raw_json": json.dumps(
+                {c: (None if pd.isna(r[c]) else str(r[c])) for c in df.columns},
+                ensure_ascii=False),
+        })
+    if not rows:
+        raise RuntimeError(f"东财港股财务接口未返回 {ticker} 有效报告期")
+    return pd.DataFrame(rows), "eastmoney_hk"
+
+
+def fetch_financials(code: str, start_year: str = "2023") -> pd.DataFrame:
+    """返回标准化财务指标,每行一个报告期。"""
+    raw = call_with_timeout(ak.stock_financial_analysis_indicator, symbol=code,
+                            start_year=start_year, timeout=FINANCIAL_TIMEOUT,
+                            what=f"财务指标{code}")
+    if raw is None or raw.empty:
+        # 接口返回空表:cols[0] 会 IndexError,且空 DataFrame 无 report_date 列无法排序
+        log.warning("新浪财务指标为空 %s", code)
+        return pd.DataFrame(columns=["report_date", *FIELD_KEYWORDS, "rd_intensity", "raw_json"])
+    cols = list(raw.columns)
+    date_col = _match_col(cols, ["日期"]) or cols[0]
+    out_rows = []
+    for _, row in raw.iterrows():
+        rec: dict = {"report_date": str(row[date_col])}
+        for field, kws in FIELD_KEYWORDS.items():
+            col = _match_col(cols, kws)
+            rec[field] = _to_float(row[col]) if col else None
+        # V2.4:新浪 ROE 累计口径 -> 年化(见 _annualize_sina_roe;只改本新浪路径,
+        # tushare/yfinance/eastmoney_hk 的年化口径各自保持不动)
+        rec["roe"] = _annualize_sina_roe(rec["report_date"], rec["roe"])
+        rec["rd_intensity"] = None  # 研发强度需年报/Tushare,后续补
+        rec["raw_json"] = json.dumps(
+            {c: (None if pd.isna(row[c]) else str(row[c])) for c in cols}, ensure_ascii=False
+        )
+        out_rows.append(rec)
+    df = pd.DataFrame(out_rows)
+    return df.sort_values("report_date")
+
+
+def _fetch_with_fallback(code: str, use_tushare: bool) -> tuple[pd.DataFrame, str]:
+    """优先 Tushare(token 已配时),失败/空表降级新浪。返回 (df, 来源标识)。"""
+    if use_tushare:
+        try:
+            from . import tushare_source
+            df = tushare_source.fetch_financials(code)
+            if len(df) == 0:
+                # tushare 对无权限/无数据代码返回空表而非抛错(审计发现):
+                # 空表当成功会导致 result[code]=0 且旧数据永不更新,静默停在旧报告期
+                raise RuntimeError("Tushare 返回空表")
+            return df, "tushare"
+        except Exception as e:  # noqa: BLE001 - 降级到新浪
+            log.warning("Tushare 财务拉取失败 %s,降级新浪: %s", code, e)
+    return fetch_financials(code), "sina"
+
+
+def sync_pool_financials(cfg: dict | None = None) -> dict[str, int]:
+    cfg = cfg or load_config()
+    use_tushare = bool(cfg["data"].get("tushare_token"))
+    with get_db() as conn:
+        result: dict[str, int] = {}
+        for stock in cfg["stock_pool"]:
+            code = stock["code"]
+            try:
+                if stock.get("market") == "us":
+                    df, source = _fetch_us_financials(code)
+                elif stock.get("market") == "hk":
+                    try:
+                        df, source = _fetch_us_financials(code)
+                    except Exception as e:  # noqa: BLE001 - yfinance 失败回退东财
+                        log.warning("yfinance 港股财务拉取失败 %s,回退东财: %s", code, e)
+                        df, source = _fetch_hk_financials_em(code)
+                else:
+                    df, source = _fetch_with_fallback(code, use_tushare)
+            except Exception as e:  # noqa: BLE001 - 单票失败不阻断全池
+                log.warning("财务数据拉取失败 %s: %s", code, e)
+                result[code] = 0
+                continue
+            rows = [
+                (code, r["report_date"], r["revenue_yoy"], r["profit_yoy"], r["gross_margin"],
+                 r["rd_intensity"], r["ocf_to_profit"], r["debt_ratio"], r.get("roe"), r["raw_json"], source)
+                for _, r in df.iterrows()
+            ]
+            conn.executemany("INSERT OR REPLACE INTO financials VALUES(?,?,?,?,?,?,?,?,?,?,?)", rows)
+            conn.commit()  # 逐股提交:与 market.sync_pool_quotes 同理,写锁不能跨下一次网络拉取持有
+            result[code] = len(rows)
+            log.info("%s 财务指标入库 %d 期", code, len(rows))
+    return result
+
+
+def load_latest_financials(code: str) -> dict | None:
+    """取最近一个报告期的标准化指标。"""
+    with get_db() as conn:
+        row = conn.execute(
+            "SELECT * FROM financials WHERE code=? ORDER BY report_date DESC LIMIT 1", (code,)
+        ).fetchone()
+    return dict(row) if row else None
